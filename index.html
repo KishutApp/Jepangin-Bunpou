@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fda4af" />
+  <title>Jepangin Bunpou — JLPT N5–N1 PWA</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Latar belakang gelembung 3D -->
+  <div class="bg-bubbles" aria-hidden="true">
+    <span class="bubble b1"></span>
+    <span class="bubble b2"></span>
+    <span class="bubble b3"></span>
+    <span class="bubble b4"></span>
+  </div>
+
+  <div class="app-shell">
+    <header class="glass-header">
+      <div class="brand">
+        <span class="brand-badge">文法</span>
+        <div>
+          <h1>Jepangin Bunpou</h1>
+          <p class="subtitle">Kamus &amp; Latihan Tata Bahasa JLPT N5–N1</p>
+        </div>
+      </div>
+      <div class="header-stats">
+        <span id="activeLevelBadge" class="level-pill">N5</span>
+        <span id="totalCountBadge" class="count-pill">0 Bunpou</span>
+      </div>
+    </header>
+
+    <!-- Navigasi Level JLPT + Latihan Soal -->
+    <nav class="level-nav" aria-label="Pilih Level JLPT atau Latihan Soal">
+      <button type="button" class="level-btn active" data-level="n5">JLPT N5</button>
+      <button type="button" class="level-btn" data-level="n4">JLPT N4</button>
+      <button type="button" class="level-btn" data-level="n3">JLPT N3</button>
+      <button type="button" class="level-btn" data-level="n2">JLPT N2</button>
+      <button type="button" class="level-btn" data-level="n1">JLPT N1</button>
+      <button type="button" class="level-btn practice-btn" data-level="latihan">Latihan Soal</button>
+    </nav>
+
+    <!-- Kolom Pencarian Cepat -->
+    <section class="search-section" aria-label="Pencarian Bunpou">
+      <div class="search-bar-wrap" role="search">
+        <label for="bunpouSearchInput" class="sr-only">Cari pola bunpou</label>
+        <input
+          type="search"
+          id="bunpouSearchInput"
+          class="search-input"
+          placeholder="Cari bunpou, romaji, arti, atau contoh kalimat..."
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button
+          type="button"
+          id="clearSearchBtn"
+          class="search-clear-btn"
+          aria-label="Hapus pencarian"
+          hidden
+        >
+          ✕
+        </button>
+      </div>
+      <p id="searchResultInfo" class="search-result-info" aria-live="polite"></p>
+    </section>
+
+    <!-- Mode Latihan Soal (Data Terpisah: 5 Soal / Bunpou) -->
+    <section id="practiceSection" class="practice-section" aria-label="Mode Latihan Soal" hidden>
+      <div class="glass-card practice-toolbar">
+        <div class="practice-filter-group" role="group" aria-label="Filter Level Soal">
+          <button type="button" class="practice-chip active" data-practice-level="all">Semua</button>
+          <button type="button" class="practice-chip" data-practice-level="n5">N5</button>
+          <button type="button" class="practice-chip" data-practice-level="n4">N4</button>
+          <button type="button" class="practice-chip" data-practice-level="n3">N3</button>
+          <button type="button" class="practice-chip" data-practice-level="n2">N2</button>
+          <button type="button" class="practice-chip" data-practice-level="n1">N1</button>
+        </div>
+
+        <div class="practice-score-box">
+          <span id="practiceProgressText">Soal 0 / 0</span>
+          <span id="practiceScoreText" class="score-pill">Skor: 0</span>
+        </div>
+      </div>
+
+      <div id="practiceStage" class="glass-card practice-card" aria-live="polite">
+        <p class="empty-state">Menyiapkan soal latihan...</p>
+      </div>
+
+      <div class="practice-actions">
+        <button type="button" id="shufflePracticeBtn" class="action-btn secondary">Acak Soal</button>
+        <button type="button" id="nextPracticeBtn" class="action-btn primary">Soal Berikutnya →</button>
+      </div>
+    </section>
+
+    <!-- Daftar Kartu Bunpou -->
+    <main id="bunpouListContainer" class="bunpou-grid" aria-live="polite">
+      <div class="glass-card empty-state">Memuat data bunpou...</div>
+    </main>
+  </div>
+
+  <!-- Modal Detail & Kuis Singkat Flashcard -->
+  <div id="detailModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalBunpouTitle" hidden>
+    <div class="modal-glass">
+      <button type="button" id="closeModalBtn" class="modal-close-btn" aria-label="Tutup detail">✕</button>
+
+      <div class="modal-head">
+        <span id="modalIdBadge" class="id-chip">n5-01</span>
+        <div class="modal-title-row">
+          <h2 id="modalBunpouTitle" class="modal-title"></h2>
+          <button type="button" id="speakBunpouBtn" class="audio-btn" aria-label="Putar suara pola bunpou">
+            🔊 Bunpou
+          </button>
+        </div>
+        <p id="modalRomaji" class="modal-romaji"></p>
+        <p id="modalMeaning" class="modal-meaning"></p>
+      </div>
+
+      <div class="detail-block">
+        <h3>Pola &amp; Penggunaan</h3>
+        <p id="modalUsage"></p>
+      </div>
+
+      <div class="detail-block example-box">
+        <div class="block-head-row">
+          <h3>Contoh Kalimat</h3>
+          <div class="audio-controls">
+            <button type="button" id="speakExampleBtn" class="audio-btn" aria-label="Putar suara contoh kalimat">
+              🔊 Putar
+            </button>
+            <button type="button" id="stopAudioBtn" class="audio-btn secondary" aria-label="Hentikan suara">
+              ⏹ Stop
+            </button>
+          </div>
+        </div>
+        <p id="exJp" class="ex-jp"></p>
+        <p id="exKana" class="ex-kana"></p>
+        <p id="exRomaji" class="ex-romaji"></p>
+        <p id="exId" class="ex-id"></p>
+        <p id="audioStatus" class="audio-status" aria-live="polite"></p>
+      </div>
+
+      <div id="quizSection" class="detail-block quiz-box">
+        <h3>Kuis Singkat</h3>
+        <p id="quizQuestion" class="quiz-question"></p>
+        <div id="quizOptions" class="quiz-options"></div>
+        <p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="furigana.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

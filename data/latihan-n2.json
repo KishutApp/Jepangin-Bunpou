@@ -1,0 +1,1402 @@
+[
+  {
+    "bunpouId": "n2-01",
+    "questions": [
+      {
+        "id": "n2-01-q1",
+        "question": "子どもの ころは、夏休みが とても 長く 感じられた（ ）。",
+        "kana": "こどもの ころは、なつやすみが とても ながく かんじられた（ ）。",
+        "options": [
+          "ことだ",
+          "ものだ",
+          "わけだ",
+          "はずだ"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ものだ. Mengenang masa lalu dengan perasaan nostalgia atau haru memakai [Bentuk Lampau] + ものだ."
+      },
+      {
+        "id": "n2-01-q2",
+        "question": "借りた ものは、必ず 期限までに 返す（ ）。",
+        "kana": "かりた ものは、かならず きげんまでに かえす（ ）。",
+        "options": [
+          "わけだ",
+          "はずだ",
+          "ものだ",
+          "ところだ"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: ものだ. Menyatakan aturan moral atau hal yang sewajarnya dilakukan memakai [Bentuk Kamus] + ものだ."
+      },
+      {
+        "id": "n2-01-q3",
+        "question": "学生時代は 毎晩 遅くまで 友だちと 語り合った（ ）。",
+        "kana": "がくせいじだいは まいばん おそくまで ともだちと かたりあった（ ）。",
+        "options": [
+          "はずだ",
+          "わけだ",
+          "ところだ",
+          "ものだ"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: ものだ. 語り合ったものだ mengungkapkan kenangan masa sekolah yang teringat kembali."
+      },
+      {
+        "id": "n2-01-q4",
+        "question": "親に 心配を かけては いけない（ ）。",
+        "kana": "おやに しんぱいを かけては いけない（ ）。",
+        "options": [
+          "ものだ",
+          "わけだ",
+          "ところだ",
+          "ばかりだ"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: ものだ. Nasihat umum tentang sikap yang seharusnya dijaga memakai 〜てはいけないものだ."
+      },
+      {
+        "id": "n2-01-q5",
+        "question": "昔は この 町も 今より ずっと 静かだった（ ）。",
+        "kana": "むかしは この まちも いまより ずっと しずかだった（ ）。",
+        "options": [
+          "わけだ",
+          "ものだ",
+          "はずだ",
+          "ところだ"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ものだ. 静かだったものだ menyatakan kenangan suasana kota pada masa lampau."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-02",
+    "questions": [
+      {
+        "id": "n2-02-q1",
+        "question": "毎日 運動して いるからといって、絶対に 風邪を ひかない（ ）。",
+        "kana": "まいにち うんどうして いるからといって、ぜったいに かぜを ひかない（ ）。",
+        "options": [
+          "はずがない",
+          "わけではない",
+          "わけがない",
+          "ものはない"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: わけではない. Menyatakan tidak sepenuhnya demikian ('bukan berarti pasti tidak masuk angin') memakai 〜わけではない."
+      },
+      {
+        "id": "n2-02-q2",
+        "question": "値段が 高いからといって、必ずしも 品質が よい（ ）。",
+        "kana": "ねだんが たかいからといって、かならずしも ひんしつが よい（ ）。",
+        "options": [
+          "はずだ",
+          "ものだ",
+          "わけではない",
+          "ところだ"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: わけではない. よいわけではない berarti tidak selalu berkualitas bagus hanya karena harganya mahal."
+      },
+      {
+        "id": "n2-02-q3",
+        "question": "日本語が 話せないからといって、日本文化に 興味が ない（ ）。",
+        "kana": "にほんごが はなせないからといって、にほんぶんかに きょうみが ない（ ）。",
+        "options": [
+          "はずがない",
+          "わけがない",
+          "ものだ",
+          "わけではない"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: わけではない. 興味がないわけではない berarti bukan berarti tidak tertarik pada budaya Jepang."
+      },
+      {
+        "id": "n2-02-q4",
+        "question": "彼が 連絡を しないのは、怒って いる（ ）。",
+        "kana": "かれが れんらくを しないのは、おこって いる（ ）。",
+        "options": [
+          "わけではない",
+          "わけがない",
+          "はずだ",
+          "ものだ"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: わけではない. 怒っているわけではない berarti bukan berarti ia sedang marah."
+      },
+      {
+        "id": "n2-02-q5",
+        "question": "この 仕事が 簡単だと 思って いる（ ）。",
+        "kana": "この しごとが かんたんだと おもって いる（ ）。",
+        "options": [
+          "わけがない",
+          "わけではない",
+          "はずがない",
+          "ものだ"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: わけではない. 思っているわけではない berarti bukan berarti menganggap pekerjaan ini mudah."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-03",
+    "questions": [
+      {
+        "id": "n2-03-q1",
+        "question": "雨が 降って いる（ ）にもかかわらず、多くの 人が 並んで いた。",
+        "kana": "あめが ふって いる（ ）にもかかわらず、おおくの ひとが ならんで いた。",
+        "options": [
+          "のに",
+          "こと",
+          "ため",
+          "はず"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: こと. Pola 〜にもかかわらず memakai bentuk biasa atau [Nomina/Bentuk Kamus + こと] + にもかかわらず ('meskipun hujan')."
+      },
+      {
+        "id": "n2-03-q2",
+        "question": "何度も 注意した（ ）にもかかわらず、彼は 同じ 間違いを 繰り返した。",
+        "kana": "なんども ちゅういした（ ）にもかかわらず、かれは おなじ まちがいを くりかえした。",
+        "options": [
+          "はず",
+          "ため",
+          "こと",
+          "わけ"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: こと. 注意したことにもかかわらず berarti meskipun sudah berkali-kali diingatkan."
+      },
+      {
+        "id": "n2-03-q3",
+        "question": "悪天候（ ）にもかかわらず、予定通り フェリーが 出航した。",
+        "kana": "あくてんこう（ ）にもかかわらず、よていどおり フェリーが しゅっこうした。",
+        "options": [
+          "が",
+          "を",
+          "に",
+          "（不要・そのまま）"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: （不要・そのまま）. Kata benda 悪天候 langsung diikuti にもかかわらず tanpa partikel."
+      },
+      {
+        "id": "n2-03-q4",
+        "question": "反対が あった（ ）にもかかわらず、その 計画は 実行された。",
+        "kana": "はんたいが あった（ ）にもかかわらず、その けいかくは じっこうされた。",
+        "options": [
+          "こと",
+          "ため",
+          "はず",
+          "わけ"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: こと. 反対があったことにもかかわらず berarti meskipun ada penolakan."
+      },
+      {
+        "id": "n2-03-q5",
+        "question": "体調が すぐれない（ ）にもかかわらず、彼女は 出社した。",
+        "kana": "たいちょうが すぐれない（ ）にもかかわらず、かのじょは しゅっしゃした。",
+        "options": [
+          "ため",
+          "こと",
+          "はず",
+          "わけ"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: こと. すぐれないことにもかかわらず berarti meskipun kondisi tubuh kurang fit."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-04",
+    "questions": [
+      {
+        "id": "n2-04-q1",
+        "question": "調査の 結果、（ ）ことが 明らかになった。",
+        "kana": "ちょうさの けっか、（ ）ことが あきらかになった。",
+        "options": [
+          "わかった",
+          "判明した",
+          "迷った",
+          "疑った"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: 判明した. 判明する berarti terungkap atau diketahui secara jelas berdasarkan penyelidikan."
+      },
+      {
+        "id": "n2-04-q2",
+        "question": "環境問題を 解決する（ ）、国際協力が 不可欠だ。",
+        "kana": "かんきょうもんだいを かいけつする（ ）、こくさいきょうりょくが ふかけつだ。",
+        "options": [
+          "せいで",
+          "わりに",
+          "にあたって",
+          "くせに"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: にあたって. 〜にあたって dipakai pada situasi resmi/penting ('pada saat/dalam rangka menyelesaikan...')."
+      },
+      {
+        "id": "n2-04-q3",
+        "question": "新しい プロジェクトを 始める（ ）、まず 市場調査を 行った。",
+        "kana": "あたらしい プロジェクトを はじめる（ ）、まず しじょうちょうさを おこなった。",
+        "options": [
+          "せいで",
+          "わりに",
+          "くせに",
+          "にあたり"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: にあたり. Bentuk penghubung formal dari 〜にあたって adalah にあたり."
+      },
+      {
+        "id": "n2-04-q4",
+        "question": "卒業（ ）あたり、先生方に 心から お礼を 申し上げます。",
+        "kana": "そつぎょう（ ）あたり、せんせいがたに こころから おれいを もうしあげます。",
+        "options": [
+          "に",
+          "を",
+          "で",
+          "と"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: に. Setelah nomina (卒業) dipakai にあたり."
+      },
+      {
+        "id": "n2-04-q5",
+        "question": "試験を 実施する（ ）、注意事項を よく 読んで ください。",
+        "kana": "しけんを じっしする（ ）、ちゅういじこうを よく よんで ください。",
+        "options": [
+          "わりに",
+          "にあたって",
+          "せいで",
+          "くせに"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: にあたって. 実施するにあたって berarti pada saat melaksanakan ujian."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-05",
+    "questions": [
+      {
+        "id": "n2-05-q1",
+        "question": "この 薬は 副作用が 少ない（ ）、効果も 穏やかだ。",
+        "kana": "この くすりは ふくさようが すくない（ ）、こうかも おだやかだ。",
+        "options": [
+          "くせに",
+          "反面",
+          "わりに",
+          "末に"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: 反面. 〜反面 menunjukkan dua sisi/aspek yang berlawanan atau saling melengkapi dari suatu hal."
+      },
+      {
+        "id": "n2-05-q2",
+        "question": "SNSは 情報を すぐ 拡散できる（ ）、誤情報も 広がりやすい。",
+        "kana": "SNSは じょうほうを すぐ かくさんできる（ ）、ごじょうほうも ひろがりやすい。",
+        "options": [
+          "わりに",
+          "くせに",
+          "反面",
+          "末に"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: 反面. 〜反面 membandingkan sisi positif dan sisi risiko dari penggunaan SNS."
+      },
+      {
+        "id": "n2-05-q3",
+        "question": "都会での 生活は 便利な（ ）、人付き合いが 希薄になりがちだ。",
+        "kana": "とかいでの せいかつは べんりな（ ）、ひとづきあいが きはくになりがちだ。",
+        "options": [
+          "わりに",
+          "くせに",
+          "たびに",
+          "反面"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: 反面. Kata sifat-na 便利 dihubungkan dengan な + 反面 (便利な反面)."
+      },
+      {
+        "id": "n2-05-q4",
+        "question": "車通勤は 自由度が 高い（ ）、渋滞に 巻き込まれる ことも ある。",
+        "kana": "くるまつうきんは じゆうどが たかい（ ）、じゅうたいに まきこまれる ことも ある。",
+        "options": [
+          "反面",
+          "わりに",
+          "くせに",
+          "末に"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: 反面. 高い反面 menunjukkan sisi lain yang kurang menguntungkan."
+      },
+      {
+        "id": "n2-05-q5",
+        "question": "在宅勤務の（ ）、通勤時間が なくなる メリットが ある。",
+        "kana": "ざいたくきんむの（ ）、つうきんじかんが なくなる メリットが ある。",
+        "options": [
+          "わりに",
+          "反面",
+          "くせに",
+          "たびに"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: 反面. Setelah nomina (在宅勤務) dipakai の反面."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-06",
+    "questions": [
+      {
+        "id": "n2-06-q1",
+        "question": "最近の 若者は テレビを 見ない（ ）、動画サイトを よく 見る。",
+        "kana": "さいきんの わかものは テレビを みない（ ）、どうがサイトを よく みる。",
+        "options": [
+          "わりに",
+          "どころか",
+          "くせに",
+          "末に"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: どころか. 〜どころか menyangkal hal sebelumnya dan menegaskan hal yang jauh lebih/berbeda ('bahkan...')."
+      },
+      {
+        "id": "n2-06-q2",
+        "question": "休む（ ）、夜遅くまで 仕事を 続けて いた。",
+        "kana": "やすむ（ ）、よるおそくまで しごとを つづけて いた。",
+        "options": [
+          "わりに",
+          "くせに",
+          "どころか",
+          "たびに"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: どころか. 休むどころか berarti boro-boro beristirahat, justru terus bekerja sampai larut malam."
+      },
+      {
+        "id": "n2-06-q3",
+        "question": "その 漢字は 読めない（ ）、書く ことも できない。",
+        "kana": "その かんじは よめない（ ）、かく ことも できない。",
+        "options": [
+          "わりに",
+          "くせに",
+          "うちに",
+          "どころか"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: どころか. 読めないどころか menegaskan tingkat kesulitan yang lebih jauh."
+      },
+      {
+        "id": "n2-06-q4",
+        "question": "貯金が できる（ ）、毎月 赤字に なって いる。",
+        "kana": "ちょきんが できる（ ）、まいつき あかじに なって いる。",
+        "options": [
+          "どころか",
+          "わりに",
+          "くせに",
+          "たびに"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: どころか. できるどころか berarti jangankan menabung, malah defisit tiap bulan."
+      },
+      {
+        "id": "n2-06-q5",
+        "question": "感謝される（ ）、かえって 怒られて しまった。",
+        "kana": "かんしゃされる（ ）、かえって おこられて しまった。",
+        "options": [
+          "わりに",
+          "どころか",
+          "くせに",
+          "うちに"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: どころか. 感謝されるどころか menunjukkan hasil yang berbalik dari harapan."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-07",
+    "questions": [
+      {
+        "id": "n2-07-q1",
+        "question": "この 書類は 明日までに 提出（ ）ことになっている。",
+        "kana": "この しょるいは あしたまでに ていしゅつ（ ）ことになっている。",
+        "options": [
+          "する",
+          "すること",
+          "した",
+          "して"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: すること. Pola 〜ことになっている memakai bentuk kamus 提出することになっている."
+      },
+      {
+        "id": "n2-07-q2",
+        "question": "努力したからといって、必ず 成功する（ ）限らない。",
+        "kana": "どりょくしたからといって、かならず せいこうする（ ）かぎらない。",
+        "options": [
+          "はずと",
+          "ものと",
+          "とは",
+          "わけと"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: とは. 〜とは限らない berarti tidak selalu/belum tentu demikian."
+      },
+      {
+        "id": "n2-07-q3",
+        "question": "ベテラン社員だからといって、ミスを しない（ ）限らない。",
+        "kana": "ベテランしゃいんだからといって、ミスを しない（ ）かぎらない。",
+        "options": [
+          "ものと",
+          "はずと",
+          "わけと",
+          "とは"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: とは. しないとは限らない berarti belum tentu tidak melakukan kesalahan."
+      },
+      {
+        "id": "n2-07-q4",
+        "question": "一番 高い ものが 一番 いい（ ）限らない。",
+        "kana": "いちばん たかい ものが いちばん いい（ ）かぎらない。",
+        "options": [
+          "とは",
+          "ものと",
+          "はずと",
+          "わけと"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: とは. いいとは限らない berarti tidak selalu yang paling mahal adalah yang terbaik."
+      },
+      {
+        "id": "n2-07-q5",
+        "question": "外国人が みんな 寿司が 好きだ（ ）限らない。",
+        "kana": "がいこくじんが みんな すしが すきだ（ ）かぎらない。",
+        "options": [
+          "ものと",
+          "とは",
+          "はずと",
+          "わけと"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: とは. 好きだとは限らない berarti belum tentu semua orang asing menyukai sushi."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-08",
+    "questions": [
+      {
+        "id": "n2-08-q1",
+        "question": "あの 人は 見た目（ ）違って、とても 優しい。",
+        "kana": "あの ひとは みため（ ）ちがって、とても やさしい。",
+        "options": [
+          "を",
+          "に",
+          "が",
+          "で"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: に. Pola 〜に反して / 〜に違って memakai partikel に pada 見た目に違って ('berbeda dari penampilannya')."
+      },
+      {
+        "id": "n2-08-q2",
+        "question": "予想（ ）反して、試験は かなり 難しかった。",
+        "kana": "よそう（ ）はんして、しけんは かなり むずかしかった。",
+        "options": [
+          "を",
+          "が",
+          "に",
+          "で"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: に. 予想に反して berarti bertentangan dengan perkiraan."
+      },
+      {
+        "id": "n2-08-q3",
+        "question": "親の 期待（ ）反して、彼は 別の 道へ 進んだ。",
+        "kana": "おやの きたい（ ）はんして、かれは べつの みちへ すすんだ。",
+        "options": [
+          "を",
+          "が",
+          "で",
+          "に"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: に. 期待に反して berarti berlawanan dengan harapan orang tua."
+      },
+      {
+        "id": "n2-08-q4",
+        "question": "天気予報（ ）反して、一日中 雨が 降った。",
+        "kana": "てんきよほう（ ）はんして、いちにちじゅう あめが ふった。",
+        "options": [
+          "に",
+          "を",
+          "が",
+          "で"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: に. 天気予報に反して berarti tidak sesuai dengan prakiraan cuaca."
+      },
+      {
+        "id": "n2-08-q5",
+        "question": "噂（ ）違って、静かで 住みやすい 街だ。",
+        "kana": "うわさ（ ）ちがって、しずかで すみやすい まちだ。",
+        "options": [
+          "を",
+          "に",
+          "が",
+          "で"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: に. 噂に違って berarti berbeda dari rumor yang beredar."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-09",
+    "questions": [
+      {
+        "id": "n2-09-q1",
+        "question": "締め切りが 迫って いるのに、まだ 何も 手を つけて（ ）。",
+        "kana": "しめきりが せまって いるのに、まだ なにも てを つけて（ ）。",
+        "options": [
+          "いる",
+          "いない",
+          "ある",
+          "おく"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: いない. 手をつけていない berarti belum mulai mengerjakan sama sekali."
+      },
+      {
+        "id": "n2-09-q2",
+        "question": "この 問題は 誰にでも 解ける（ ）ものだ。",
+        "kana": "この もんだいは だれにでも とける（ ）ものだ。",
+        "options": [
+          "ような",
+          "そうな",
+          "ような",
+          "はずの"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: ような. 解けるようなものだ berarti sekadar/seperti hal yang bisa dipecahkan siapa saja."
+      },
+      {
+        "id": "n2-09-q3",
+        "question": "一度 失敗したからといって、諦めて しまう（ ）ない。",
+        "kana": "いちど しっぱいしたからといって、あきらめて しまう（ ）ない。",
+        "options": [
+          "ことは",
+          "はずは",
+          "ことは",
+          "ことは"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: ことは. 〜ことはない berarti tidak perlu/tidak ada alasan untuk melakukan hal tersebut."
+      },
+      {
+        "id": "n2-09-q4",
+        "question": "そんなに 急ぐ（ ）ない。まだ 時間は ある。",
+        "kana": "そんなに いそぐ（ ）ない。まだ じかんは ある。",
+        "options": [
+          "ことは",
+          "はずは",
+          "わけは",
+          "ものは"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: ことは. 急ぐことはない berarti tidak perlu terburu-buru."
+      },
+      {
+        "id": "n2-09-q5",
+        "question": "もう 終わった ことを、いつまでも 後悔する（ ）ない。",
+        "kana": "もう おわった ことを、いつまでも こうかいする（ ）ない。",
+        "options": [
+          "はずは",
+          "ことは",
+          "わけは",
+          "ものは"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ことは. 後悔することはない berarti tidak perlu terus menyesali hal yang sudah berlalu."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-10",
+    "questions": [
+      {
+        "id": "n2-10-q1",
+        "question": "先生に 指導して（ ）、論文を 完成させた。",
+        "kana": "せんせいに しどうして（ ）、ろんぶんを かんせいさせた。",
+        "options": [
+          "あげて",
+          "いただき",
+          "くれて",
+          "やって"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: いただき. Bentuk sopan/merendah dari 〜てもらう untuk guru adalah 〜ていただく / 〜ていただき."
+      },
+      {
+        "id": "n2-10-q2",
+        "question": "お忙しい ところ、ご参加（ ）ありがとうございます。",
+        "kana": "おいそがしい ところ、ごさんか（ ）ありがとうございます。",
+        "options": [
+          "して",
+          "なり",
+          "いただき",
+          "くださり"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: いただき. ご参加いただきありがとうございます adalah ungkapan terima kasih sopan atas partisipasi peserta."
+      },
+      {
+        "id": "n2-10-q3",
+        "question": "資料を 送って（ ）、助かりました。",
+        "kana": "しりょうを おくって（ ）、たすかりました。",
+        "options": [
+          "あげて",
+          "やって",
+          "くれて",
+          "いただき"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: いただき. 送っていただき助かりました menyatakan rasa terima kasih karena sudah dikirimi materi."
+      },
+      {
+        "id": "n2-10-q4",
+        "question": "不明な 点が ありましたら、お問い合わせ（ ）。",
+        "kana": "ふめいな てんが ありましたら、おといあわせ（ ）。",
+        "options": [
+          "ください",
+          "しましょう",
+          "あげましょう",
+          "いきましょう"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: ください. Pola sopan お＋［Bentuk Masu tanpa ます］＋ください digunakan untuk meminta tindakan."
+      },
+      {
+        "id": "n2-10-q5",
+        "question": "本日は お足元の 悪い 中、お越し（ ）誠に ありがとうございます。",
+        "kana": "ほんじつは おあしもとの わるい なか、おこし（ ）まことに ありがとうございます。",
+        "options": [
+          "して",
+          "いただき",
+          "あげて",
+          "やって"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: いただき. お越しいただき berarti sudah berkenan datang."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-11",
+    "questions": [
+      {
+        "id": "n2-11-q1",
+        "question": "残業が 続いて いたせいか、今日は 朝から 頭が（ ）。",
+        "kana": "ざんぎょうが つづいて いたせいか、きょうは あさから あたまが（ ）。",
+        "options": [
+          "さえていた",
+          "ぼんやりしている",
+          "すっきりした",
+          "軽やかだった"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ぼんやりしている. 〜せいか menyatakan dugaan sebab ('mungkin karena lembur terus...'), sehingga kondisi kepala terasa kurang fokus/mengawang (ぼんやりしている)."
+      },
+      {
+        "id": "n2-11-q2",
+        "question": "昨日 よく 眠れた（ ）、今朝は とても 気分が いい。",
+        "kana": "きのう よく ねむれた（ ）、けさは とても きぶんが いい。",
+        "options": [
+          "せいか",
+          "わけか",
+          "おかげか",
+          "はずか"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: おかげか. 〜おかげか dipakai untuk menduga penyebab dari hasil atau perasaan yang positif ('mungkin berkat semalam bisa tidur nyenyak...')."
+      },
+      {
+        "id": "n2-11-q3",
+        "question": "道が 混んで いた（ ）、約束の 時間に 15分 遅れて しまった。",
+        "kana": "みちが こんで いた（ ）、やくそくの じかんに じゅうごふん おくれて しまった。",
+        "options": [
+          "おかげか",
+          "はずか",
+          "わけか",
+          "せいか"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: せいか. Jalan macet menjadi dugaan penyebab keterlambatan (hasil negatif), sehingga memakai 〜せいか."
+      },
+      {
+        "id": "n2-11-q4",
+        "question": "春休みの（ ）、観光地は 家族連れで にぎわって いた。",
+        "kana": "はるやすみの（ ）、かんこうちは かぞくづれで にぎわって いた。",
+        "options": [
+          "せいか",
+          "わけか",
+          "はずか",
+          "ところか"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: せいか. Setelah nomina (春休み) dipakai のせいか."
+      },
+      {
+        "id": "n2-11-q5",
+        "question": "新しい 教材が わかりやすい（ ）、単語が どんどん 覚えられる。",
+        "kana": "あたらしい きょうざいが わかりやすい（ ）、たんごが どんどん おぼえられる。",
+        "options": [
+          "せいか",
+          "おかげか",
+          "わけか",
+          "はずか"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: おかげか. Hasil positif (kosakata cepat hafal) yang diduga berasal dari materi yang mudah dipahami memakai 〜おかげか."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-12",
+    "questions": [
+      {
+        "id": "n2-12-q1",
+        "question": "この 書類は 明日までに 提出しなければならない（ ）、急いで 確認しよう。",
+        "kana": "この しょるいは あしたまでに ていしゅつしなければならない（ ）、いそいで かくにんしよう。",
+        "options": [
+          "ものの",
+          "わけだから",
+          "くせに",
+          "どころか"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: わけだから. 〜わけだから menyatakan kesimpulan yang wajar ('karena memang harus dikumpulkan besok...')."
+      },
+      {
+        "id": "n2-12-q2",
+        "question": "彼は 日本に 10年 住んで いる（ ）、漢字の 読み書きは まだ 苦手だ。",
+        "kana": "かれは にほんに じゅうねん すんで いる（ ）、かんじの よみかきは まだ にがてだ。",
+        "options": [
+          "わけだから",
+          "おかげで",
+          "ものの",
+          "ために"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: ものの. 〜ものの berarti 'meskipun/walaupun' dan diikuti fakta yang tidak sepenuhnya sejalan ('meski sudah 10 tahun tinggal di Jepang...')."
+      },
+      {
+        "id": "n2-12-q3",
+        "question": "電車が 止まって いる（ ）、歩いて 行く しかない。",
+        "kana": "でんしゃが とまって いる（ ）、あるいて いく しかない。",
+        "options": [
+          "ものの",
+          "くせに",
+          "どころか",
+          "わけだから"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: わけだから. 止まっているわけだから menegaskan alasan yang sudah jelas sehingga harus berjalan kaki."
+      },
+      {
+        "id": "n2-12-q4",
+        "question": "部屋を 片付けた（ ）、どこに 何が あるか わかりにくい。",
+        "kana": "へやを かたづけた（ ）、どこに なにが あるか わかりにくい。",
+        "options": [
+          "ものの",
+          "わけだから",
+          "ために",
+          "おかげで"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: ものの. 片付けたものの berarti meski kamar sudah dirapikan, barang tetap sulit dicari."
+      },
+      {
+        "id": "n2-12-q5",
+        "question": "予約を して おいた（ ）、満席で 30分 待つ ことに なった。",
+        "kana": "よやくを して おいた（ ）、まんせきで さんじゅっぷん まつ ことに なった。",
+        "options": [
+          "わけだから",
+          "ものの",
+          "ために",
+          "おかげで"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ものの. しておいたものの menyatakan kenyataan yang bertolak belakang dengan ekspektasi reservasi."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-13",
+    "questions": [
+      {
+        "id": "n2-13-q1",
+        "question": "この 問題は とても 複雑で、一朝一夕には（ ）。",
+        "kana": "この もんだいは とても ふくざつで、いっちょういっせきには（ ）。",
+        "options": [
+          "解決できた",
+          "解決しそうにない",
+          "解決しやすい",
+          "解決したばかりだ"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: 解決しそうにない. 一朝一夕には（〜ない） berarti tidak bisa diselesaikan dalam waktu singkat/sekejap."
+      },
+      {
+        "id": "n2-13-q2",
+        "question": "一度 失った 信頼を 取り戻すのは、容易な（ ）。",
+        "kana": "いちど うしなった しんらいを とりもどすのは、よういな（ ）。",
+        "options": [
+          "はずだ",
+          "ものだ",
+          "ことではない",
+          "ところだ"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: ことではない. 〜ことではない menyatakan hal yang tidak mudah/tidak sederhana untuk dilakukan."
+      },
+      {
+        "id": "n2-13-q3",
+        "question": "外国語を 流暢に 話すには、日々の 積み重ねが（ ）。",
+        "kana": "がいこくごを りゅうちょうに はなすには、ひびの つみかさねが（ ）。",
+        "options": [
+          "むだだ",
+          "不要だ",
+          "まれだ",
+          "欠かせない"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: 欠かせない. 欠かせない berarti sangat diperlukan atau tidak boleh terlewatkan."
+      },
+      {
+        "id": "n2-13-q4",
+        "question": "今回の 企画は、若い 世代の 意見が 大きく（ ）。",
+        "kana": "こんかいの きかくは、わかい せだいの いけんが おおきく（ ）。",
+        "options": [
+          "反映されている",
+          "妨げられている",
+          "無視されている",
+          "奪われている"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: 反映されている. 反映される berarti tercermin atau terakomodasi ke dalam hasil/rencana."
+      },
+      {
+        "id": "n2-13-q5",
+        "question": "この 地域では、高齢化に 伴って 医療サービスの 充実が（ ）。",
+        "kana": "この ちいきでは、こうれいか に ともなって いりょうサービスの じゅうじつが（ ）。",
+        "options": [
+          "薄れている",
+          "求められている",
+          "控えられている",
+          "遅れている"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: 求められている. 〜に伴って ('seiring dengan...') diikuti kebutuhan peningkatan layanan medis (求められている)."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-14",
+    "questions": [
+      {
+        "id": "n2-14-q1",
+        "question": "試験前だからといって、無理をして 徹夜する（ ）は ない。",
+        "kana": "しけんまえだからといって、むりを して てつやすする（ ）は ない。",
+        "options": [
+          "はず",
+          "ことは",
+          "わけ",
+          "もの"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ことは. 〜ことはない berarti tidak perlu begadang hingga memaksakan diri."
+      },
+      {
+        "id": "n2-14-q2",
+        "question": "彼は 説明を 聞いた（ ）、納得した 様子では なかった。",
+        "kana": "かれは せつめいを きいた（ ）、なっとくした ようすでは なかった。",
+        "options": [
+          "ものの",
+          "せいか",
+          "ものの",
+          "おかげで"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: ものの. 聞いたものの berarti meskipun sudah mendengarkan penjelasan."
+      },
+      {
+        "id": "n2-14-q3",
+        "question": "その 情報は まだ 公式発表されて いない（ ）、SNSで 広まって いる。",
+        "kana": "その じょうほうは まだ こうしきはっぴょうされて いない（ ）、SNSで ひろまって いる。",
+        "options": [
+          "おかげで",
+          "わけだから",
+          "にもかかわらず",
+          "せいか"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: にもかかわらず. されていないにもかかわらず berarti meskipun belum diumumkan secara resmi."
+      },
+      {
+        "id": "n2-14-q4",
+        "question": "冬に なると、この 地方は 雪が 多く 降る（ ）。",
+        "kana": "ふゆに なると、この ちほうは ゆきが おおく ふる（ ）。",
+        "options": [
+          "わけだ",
+          "はずだ",
+          "ものだ",
+          "ところだ"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: ものだ. Menyatakan sifat/kecenderungan umum atau alami memakai 降るものだ."
+      },
+      {
+        "id": "n2-14-q5",
+        "question": "最初は 緊張して いたが、話し始めたら 意外と（ ）。",
+        "kana": "さいしょは きんちょうして いたが、はなしはじめたら いがいと（ ）。",
+        "options": [
+          "こわくなった",
+          "スムーズに 進んだ",
+          "わからなくなった",
+          "あきらめた"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: スムーズに 進んだ. Setelah mulai berbicara, jalannya ternyata lancar (スムーズに進んだ)."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-15",
+    "questions": [
+      {
+        "id": "n2-15-q1",
+        "question": "この 薬は 眠く なる ことが ある（ ）、運転前は 控えて ください。",
+        "kana": "この くすりは ねむく なる ことが ある（ ）、うんてんまえは ひかえて ください。",
+        "options": [
+          "ものの",
+          "ため",
+          "くせに",
+          "どころか"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ため. 〜ため menyatakan alasan peringatan agar menahan diri berkendara sebelum minum obat."
+      },
+      {
+        "id": "n2-15-q2",
+        "question": "台風が 接近して いる（ ）、午後の イベントは 中止と なった。",
+        "kana": "たいふうが せっきんして いる（ ）、ごごの イベントは ちゅうしと なった。",
+        "options": [
+          "ものの",
+          "くせに",
+          "ことから",
+          "どころか"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: ことから. 〜ことから ('dari fakta bahwa...') dipakai untuk menyatakan dasar/alasan suatu keputusan."
+      },
+      {
+        "id": "n2-15-q3",
+        "question": "駅前の 商店街は 閉店する 店が 増えて いる（ ）、活気も 残って いる。",
+        "kana": "えきまえの しょうてんがいは へいてんする みせが ふえて いる（ ）、かっきも のこって いる。",
+        "options": [
+          "ことから",
+          "わけだから",
+          "くせに",
+          "反面"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: 反面. 〜反面 menunjukkan dua sisi keadaan yang berdampingan."
+      },
+      {
+        "id": "n2-15-q4",
+        "question": "何度も 練習した（ ）、本番では 緊張して 失敗して しまった。",
+        "kana": "なんども れんしゅうした（ ）、ほんばんでは きんちょうして しっぱいして しまった。",
+        "options": [
+          "にもかかわらず",
+          "わけだから",
+          "ことから",
+          "おかげで"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: にもかかわらず. 練習したにもかかわらず berarti meskipun sudah berlatih berkali-kali."
+      },
+      {
+        "id": "n2-15-q5",
+        "question": "彼は 休日でも 図書館に 通って いる（ ）、相当 意欲が 高い。",
+        "kana": "かれは きゅうじつでも としょかんに かよって いる（ ）、そうとう いよくが たかい。",
+        "options": [
+          "ものの",
+          "ことから",
+          "くせに",
+          "どころか"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ことから. 通っていることから menunjukkan dasar kesimpulan bahwa motivasinya sangat tinggi."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-16",
+    "questions": [
+      {
+        "id": "n2-16-q1",
+        "question": "説明を 聞いて みないと、本当に 理解できたかどうか（ ）。",
+        "kana": "せつめいを きいて みないと、ほんとうに りかいできたかどうか（ ）。",
+        "options": [
+          "わかるはずだ",
+          "わからない",
+          "わかるものだ",
+          "わかるわけだ"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: わからない. Kalimat tanya tidak langsung 〜かどうか diikuti わからない."
+      },
+      {
+        "id": "n2-16-q2",
+        "question": "明日の 会議に 田中さんが 出席するかどうか、まだ（ ）。",
+        "kana": "あしたの かいぎに たなかさんが しゅっせきするかどうか、まだ（ ）。",
+        "options": [
+          "決まった",
+          "終わった",
+          "未定だ",
+          "始まった"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: 未定だ. 未定だ berarti belum ditentukan/belum dipastikan."
+      },
+      {
+        "id": "n2-16-q3",
+        "question": "この 方法で うまく いくかどうか、一度 試して（ ）。",
+        "kana": "この ほうほうで うまく いくかどうか、いちど ためして（ ）。",
+        "options": [
+          "しまおう",
+          "おこう",
+          "いこう",
+          "みよう"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: みよう. 試してみよう berarti mari kita coba dulu untuk melihat hasilnya."
+      },
+      {
+        "id": "n2-16-q4",
+        "question": "間に合うかどうか 心配だったが、なんとか（ ）。",
+        "kana": "まにあうかどうか しんぱいだったが、なんとか（ ）。",
+        "options": [
+          "間に合った",
+          "遅刻した",
+          "諦めた",
+          "中止した"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: 間に合った. なんとか間に合った berarti bagaimanapun caranya akhirnya sempat/keburu."
+      },
+      {
+        "id": "n2-16-q5",
+        "question": "その 案が 採用されるかどうかは、来週の 会議で（ ）。",
+        "kana": "その あんが さいようされるかどうかは、らいしゅうの かいぎで（ ）。",
+        "options": [
+          "忘れる",
+          "決まる",
+          "消える",
+          "逃げる"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: 決まる. 会議で決まる berarti akan diputuskan dalam rapat minggu depan."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-17",
+    "questions": [
+      {
+        "id": "n2-17-q1",
+        "question": "健康を 維持する（ ）、適度な 運動が 欠かせない。",
+        "kana": "けんこうを いじする（ ）、てきどな うんどうが かかせない。",
+        "options": [
+          "せいで",
+          "には",
+          "くせに",
+          "どころか"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: には. 〜には ('untuk [tujuan/syarat]') dipakai di depan kata sifat/predikat kondisi seperti 欠かせない."
+      },
+      {
+        "id": "n2-17-q2",
+        "question": "この 機械を 正しく 操作する（ ）、説明書を 読む 必要がある。",
+        "kana": "この きかいを ただしく そうさする（ ）、せつめいしょを よむ ひつようがある。",
+        "options": [
+          "くせに",
+          "せいで",
+          "には",
+          "どころか"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: には. 操作するには berarti untuk mengoperasikan mesin ini dengan benar."
+      },
+      {
+        "id": "n2-17-q3",
+        "question": "N2に 合格する（ ）、語彙と 読解の 両方を 鍛える べきだ。",
+        "kana": "N2に ごうかくする（ ）、ごいと どっかいの りょうほうを きたえる べきだ。",
+        "options": [
+          "せいで",
+          "くせに",
+          "どころか",
+          "には"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: には. 合格するには menunjukkan syarat/tujuan untuk lulus N2."
+      },
+      {
+        "id": "n2-17-q4",
+        "question": "約束を 守る（ ）、相手の 信頼が 得られない。",
+        "kana": "やくそくを まもる（ ）、あいての しんらいが えられない。",
+        "options": [
+          "には",
+          "せいで",
+          "くせに",
+          "どころか"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: には. 守るには menunjukkan syarat untuk memperoleh kepercayaan lawan bicara."
+      },
+      {
+        "id": "n2-17-q5",
+        "question": "予算内に 収める（ ）、計画を 一部 見直す 必要がある。",
+        "kana": "よさんないに おさめる（ ）、けいかくを いちぶ みなおす ひつようがある。",
+        "options": [
+          "せいで",
+          "には",
+          "くせに",
+          "どころか"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: には. 収めるには berarti agar tetap masuk dalam batas anggaran."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-18",
+    "questions": [
+      {
+        "id": "n2-18-q1",
+        "question": "雨の 日は 特に、足元に 気をつける（ ）。",
+        "kana": "あめの ひは とくに、あしもとに きをつける（ ）。",
+        "options": [
+          "わけだ",
+          "べきだ",
+          "せいだ",
+          "どころだ"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: べきだ. 〜べきだ menyatakan kewajiban atau hal yang sepatutnya dilakukan ('seharusnya berhati-hati...')."
+      },
+      {
+        "id": "n2-18-q2",
+        "question": "間違った 情報は 拡散する（ ）ない。",
+        "kana": "まちがった じょうほうは かくさんする（ ）ない。",
+        "options": [
+          "はずは",
+          "わけは",
+          "べきでは",
+          "ものは"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: べきでは. Larangan yang sewajarnya dihindari memakai 〜べきではない (拡散するべきではない)."
+      },
+      {
+        "id": "n2-18-q3",
+        "question": "問題が 起きた ときは、一人で 抱え込まずに 相談する（ ）。",
+        "kana": "もんだいが おきた ときは、ひとりで かかえこまずに そうだんする（ ）。",
+        "options": [
+          "わけだ",
+          "せいだ",
+          "ところだ",
+          "べきだ"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: べきだ. 相談するべきだ menyatakan saran/kewajiban moral untuk berdiskusi."
+      },
+      {
+        "id": "n2-18-q4",
+        "question": "公共の 場では、マナーを 守る（ ）と 思う。",
+        "kana": "こうきょうの ばでは、マナーを まもる（ ）と おもう。",
+        "options": [
+          "べきだ",
+          "わけだ",
+          "せいだ",
+          "ところだ"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: べきだ. 守るべきだと思う menyatakan pendapat bahwa menjaga tata krama di tempat umum adalah hal yang semestinya."
+      },
+      {
+        "id": "n2-18-q5",
+        "question": "事実を 確認せずに 批判する（ ）ではない。",
+        "kana": "じじつを かくにんせずに ひはんする（ ）ではない。",
+        "options": [
+          "はず",
+          "べき",
+          "わけ",
+          "もの"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: べき. 批判するべきではない berarti tidak sepatutnya mengkritik tanpa mengecek fakta terlebih dahulu."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-19",
+    "questions": [
+      {
+        "id": "n2-19-q1",
+        "question": "部長の ご意向に（ ）、来月の 企画を 修正します。",
+        "kana": "ぶちょうの ごいこうに（ ）、らいげつの きかくを しゅうせいします。",
+        "options": [
+          "反して",
+          "沿って",
+          "比べて",
+          "代わって"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: 沿って. 〜に沿って ('sesuai dengan/mengikuti arah...') dipakai di depan ご意向にそって."
+      },
+      {
+        "id": "n2-19-q2",
+        "question": "ガイドラインに（ ）、個人情報は 適切に 管理される。",
+        "kana": "ガイドラインに（ ）、こじんじょうほうは てきせつに かんりされる。",
+        "options": [
+          "反して",
+          "代わって",
+          "沿って",
+          "比べて"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: 沿って. ガイドラインに沿って berarti sesuai dengan pedoman/aturan yang berlaku."
+      },
+      {
+        "id": "n2-19-q3",
+        "question": "事実（ ）基づいて、報告書を 作成して ください。",
+        "kana": "じじつ（ ）もとづいて、ほうこくしょを さくせいして ください。",
+        "options": [
+          "を",
+          "が",
+          "で",
+          "に"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: に. Pola 〜に基づいて ('berdasarkan...') memakai partikel に pada 事実に基づいて."
+      },
+      {
+        "id": "n2-19-q4",
+        "question": "調査データに（ ）、今後の 戦略を 立てる。",
+        "kana": "ちょうさデータに（ ）、こんごの せんりゃくを たてる。",
+        "options": [
+          "基づいて",
+          "反して",
+          "代わって",
+          "比べて"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: 基づいて. データに基づいて berarti berdasarkan data hasil survei."
+      },
+      {
+        "id": "n2-19-q5",
+        "question": "実際の 体験に（ ）書かれた 記事なので、説得力が ある。",
+        "kana": "じっさいの たいけんに（ ）かかれた きじなので、せっとくりょくが ある。",
+        "options": [
+          "反して",
+          "基づいて",
+          "代わって",
+          "比べて"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: 基づいて. 体験に基づいて berarti ditulis berdasarkan pengalaman nyata."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n2-20",
+    "questions": [
+      {
+        "id": "n2-20-q1",
+        "question": "新製品の 発売に（ ）、全国各地で イベントが 開かれる。",
+        "kana": "しんせいひんの はつばいに（ ）、ぜんこくかくちで イベントが ひらかれる。",
+        "options": [
+          "反して",
+          "伴い",
+          "比べて",
+          "代わって"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: 伴い. 〜に伴い / 〜に伴って ('seiring dengan...') menyatakan peristiwa yang menyertai peluncuran produk baru."
+      },
+      {
+        "id": "n2-20-q2",
+        "question": "人口減少に（ ）、地域の 学校統合が 議論されて いる。",
+        "kana": "じんこうげんしょうに（ ）、ちいきの がっこうとうごうが ぎろんされて いる。",
+        "options": [
+          "反して",
+          "比べて",
+          "伴い",
+          "代わって"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: 伴い. 人口減少に伴い berarti seiring dengan menurunnya jumlah penduduk."
+      },
+      {
+        "id": "n2-20-q3",
+        "question": "景気の 回復に（ ）、企業の 採用意欲も 高まって きた。",
+        "kana": "けいきの かいふくに（ ）、きぎょうの さいよういよくも たかまって きた。",
+        "options": [
+          "反して",
+          "比べて",
+          "代わって",
+          "伴って"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: 伴って. 回復に伴って berarti seiring dengan pemulihan ekonomi."
+      },
+      {
+        "id": "n2-20-q4",
+        "question": "年齢を 重ねるに（ ）、健康管理の 重要性を 実感する。",
+        "kana": "ねんれいを かさねるに（ ）、けんこうかんりの じゅうようせいを じっかんする。",
+        "options": [
+          "連れて",
+          "反して",
+          "比べて",
+          "代わって"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: 連れて. 〜につれて ('seiring bertambahnya...') menyatakan perubahan bertahap sejalan dengan pertambahan usia."
+      },
+      {
+        "id": "n2-20-q5",
+        "question": "季節が 移り変わるに（ ）、街の 景色も 変化する。",
+        "kana": "きせつが うつりかわるに（ ）、まちの けしきも へんかする。",
+        "options": [
+          "反して",
+          "連れて",
+          "比べて",
+          "代わって"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: 連れて. 移り変わるにつれて berarti seiring bergantinya musim."
+      }
+    ]
+  }
+]

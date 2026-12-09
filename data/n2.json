@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "n2-1",
+    "bunpou": "〜ものの",
+    "romaji": "~mono no",
+    "meaning": "Meskipun ~ / walaupun ~ (kontras tak terduga)",
+    "usage": "Bentuk Biasa (Na-adj: 〜な / 〜である, KB: 〜である) + ものの. Mengungkapkan fakta bertentangan setelah mengakui situasi sebelumnya.",
+    "example": {
+      "jp": "アプリを作ってみたものの、まだ改善点が多い。",
+      "kana": "アプリを つくってみたものの、まだ かいぜんてんが おおい。",
+      "romaji": "Apuri o tsukuttemita mono no, mada kaizonten ga ooi.",
+      "id": "Meskipun sudah mencoba membuat aplikasinya, masih banyak hal yang perlu diperbaiki."
+    },
+    "quiz": {
+      "question": "Lengkapi kalimat berikut: 留学した____、あまり話せるようにならなかった。",
+      "options": [
+        "ものの",
+        "おかげで",
+        "どころか",
+        "うえで"
+      ],
+      "answer": 0,
+      "explanation": "〜ものの dipakai untuk menyatakan hasil yang bertolak belakang dari harapan awal."
+    }
+  },
+  {
+    "id": "n2-2",
+    "bunpou": "〜ことから",
+    "romaji": "~koto kara",
+    "meaning": "Berdasarkan fakta / alasan bahwa ~",
+    "usage": "Bentuk Biasa + ことから. Menunjukkan dasar atau alasan logis suatu penamaan, kesimpulan, atau penilaian.",
+    "example": {
+      "jp": "形が富士山に似ていることから、郷土富士と呼ばれている。",
+      "kana": "かたちが ふじさんに にていることから、きょうどふじと よばれている。",
+      "romaji": "Katachi ga Fujisan ni nite iru koto kara, kyoudofuji to yobarete iru.",
+      "id": "Karena bentuknya mirip Gunung Fuji, gunung ini disebut sebagai Fuji daerah setempat."
+    },
+    "quiz": {
+      "question": "〜ことから paling sering muncul ketika menjelaskan...",
+      "options": [
+        "Alasan penamaan atau dasar penilaian",
+        "Perintah langsung kepada lawan bicara",
+        "Keinginan masa depan yang belum pasti",
+        "Larangan keras"
+      ],
+      "answer": 0,
+      "explanation": "〜ことから sering digunakan untuk menerangkan alasan asal-usul nama, julukan, atau kesimpulan."
+    }
+  },
+  {
+    "id": "n2-3",
+    "bunpou": "〜わりに（は）",
+    "romaji": "~wari ni (wa)",
+    "meaning": "Dibandingkan dengan ~ / padahal ~ (tidak sebanding)",
+    "usage": "Bentuk Biasa / KB + の + わりに（は）. Menunjukkan hasil atau keadaan yang tidak sesuai dengan standar, usia, atau usaha sebelumnya.",
+    "example": {
+      "jp": "日本語を勉強し始めたばかりなのに、話せるわりに読めない漢字が多い。",
+      "kana": "にほんごを べんきょうし はじめた ばかりなのに、はなせる わりに よめない かんじが おおい。",
+      "romaji": "Nihongo o benkyou shi hajimeta bakari na no ni, hanaseru wari ni yomenai kanji ga ooi.",
+      "id": "Dibandingkan kemampuan bicaranya, masih banyak kanji yang belum bisa dibaca."
+    },
+    "quiz": {
+      "question": "この店は安い____、味もとてもおいしい。",
+      "options": [
+        "わりに",
+        "せいで",
+        "おかげで",
+        "たびに"
+      ],
+      "answer": 0,
+      "explanation": "〜わりに dipakai untuk membandingkan sesuatu dengan ekspektasi atau kondisi yang menyertainya."
+    }
+  },
+  {
+    "id": "n2-4",
+    "bunpou": "〜どころか",
+    "romaji": "~dokoro ka",
+    "meaning": "Jangankan ~, bahkan ~ / bukan hanya ~, malah ~",
+    "usage": "KB / KK / KS + どころか. Menyangkal hal yang lebih ringan atau diharapkan, lalu beralih ke hal ekstrem atau berlawanan.",
+    "example": {
+      "jp": "休むどころか、深夜まで残業が続いた。",
+      "kana": "やすむ どころか、しんやまで ざんぎょうが つづいた。",
+      "romaji": "Yasumu dokoro ka, shinya made zangyou ga tsuzuita.",
+      "id": "Jangankan beristirahat, lembur malah berlanjut sampai tengah malam."
+    },
+    "quiz": {
+      "question": "漢字を書く____、ひらがなもまだ少しあやしい。",
+      "options": [
+        "どころか",
+        "うえで",
+        "につれて",
+        "ように"
+      ],
+      "answer": 0,
+      "explanation": "〜どころか menekankan kontras bertingkat dari hal yang lebih mudah/diharapkan ke kondisi sebaliknya."
+    }
+  },
+  {
+    "id": "n2-5",
+    "bunpou": "〜あげく（に）",
+    "romaji": "~ageku (ni)",
+    "meaning": "Pada akhirnya ~ / setelah berlarut-larut akhirnya ~ (hasil buruk)",
+    "usage": "KK Bentuk Lampau（〜た） / KB + の + あげく（に）. Menunjukkan akhir dari proses panjang yang berujung pada hasil negatif atau mengecewakan.",
+    "example": {
+      "jp": "さんざん迷ったあげく、結局どちらも買わなかった。",
+      "kana": "さんざん まよった あげく、けっきょく どちらも かわなかった。",
+      "romaji": "Sanzan mayotta ageku, kekkyoku dochira mo kawanakatta.",
+      "id": "Setelah lama bimbang, pada akhirnya tidak satu pun yang dibeli."
+    },
+    "quiz": {
+      "question": "長時間話し合った____、結論は出なかった。",
+      "options": [
+        "あげく",
+        "おかげで",
+        "うちに",
+        "ながら"
+      ],
+      "answer": 0,
+      "explanation": "〜あげく biasanya menyertai proses panjang dan berujung pada hasil yang kurang memuaskan."
+    }
+  },
+  {
+    "id": "n2-6",
+    "bunpou": "〜につれて",
+    "romaji": "~ni tsurete",
+    "meaning": "Seiring dengan ~ / semakin ~ maka semakin ~",
+    "usage": "KK Bentuk Kamus / KB + につれて. Menunjukkan perubahan bertahap pada satu hal yang diikuti perubahan sebanding pada hal lain.",
+    "example": {
+      "jp": "季節が変わるにつれて、日差しも柔らかくなる。",
+      "kana": "きせつが かわるに つれて、ひざしも やわらかく なる。",
+      "romaji": "Kisetsu ga kawaru ni tsurete, hizashi mo yawarakaku naru.",
+      "id": "Seiring bergantinya musim, sinar matahari pun menjadi lebih lembut."
+    },
+    "quiz": {
+      "question": "北へ行く____、気温が下がっていく。",
+      "options": [
+        "につれて",
+        "わりに",
+        "どころか",
+        "くせに"
+      ],
+      "answer": 0,
+      "explanation": "〜につれて menyatakan perubahan bertahap yang saling berkaitan."
+    }
+  },
+  {
+    "id": "n2-7",
+    "bunpou": "〜にしたがって",
+    "romaji": "~ni shitagatte",
+    "meaning": "Sejalan dengan ~ / mengikuti ~",
+    "usage": "KK Bentuk Kamus / KB + にしたがって. Menggambarkan perubahan bertahap atau tindakan yang mengikuti aturan/perkembangan tertentu.",
+    "example": {
+      "jp": "技術が進歩するにしたがって、便利なツールが増えている。",
+      "kana": "ぎじゅつが しんぽするに したがって、べんりな ツールが ふえて いる。",
+      "romaji": "Gijutsu ga shinpo suru ni shitagatte, benri na tsuuru ga fuete iru.",
+      "id": "Seiring kemajuan teknologi, alat-alat praktis pun semakin bertambah."
+    },
+    "quiz": {
+      "question": "係員の案内に____、前へお進みください。",
+      "options": [
+        "したがって",
+        "ものの",
+        "くせに",
+        "あげく"
+      ],
+      "answer": 0,
+      "explanation": "〜にしたがって dapat berarti seiring perubahan bertahap maupun mengikuti arahan/aturan."
+    }
+  },
+  {
+    "id": "n2-8",
+    "bunpou": "〜くせに",
+    "romaji": "~kuse ni",
+    "meaning": "Padahal ~ / meskipun ~ (nada mengkritik atau menyindir)",
+    "usage": "Bentuk Biasa / KB + の + くせに. Mengungkapkan pertentangan sikap atau kemampuan dengan nada menyalahkan/mencela.",
+    "example": {
+      "jp": "自分はよく知っているくせに、教えてくれない。",
+      "kana": "じぶんは よく しっている くせに、おしえて くれない。",
+      "romaji": "Jibun wa yoku shitte iru kuse ni, oshiete kurenai.",
+      "id": "Padahal dia sendiri tahu betul, tapi tidak mau memberi tahu."
+    },
+    "quiz": {
+      "question": "いつも約束を破る____、文句ばかり言う。",
+      "options": [
+        "くせに",
+        "につれて",
+        "うえで",
+        "ように"
+      ],
+      "answer": 0,
+      "explanation": "〜くせに dipakai untuk menyoroti kontras dengan nuansa kritik atau kekesalan."
+    }
+  },
+  {
+    "id": "n2-9",
+    "bunpou": "〜うえで（は）",
+    "romaji": "~ue de (wa)",
+    "meaning": "Setelah ~ / dari sudut pandang ~",
+    "usage": "KK Bentuk Lampau（〜た） / KB + の + うえで. Dipakai untuk menyatakan tindakan setelah menyelesaikan tahap sebelumnya atau sudut pandang tertentu.",
+    "example": {
+      "jp": "よく相談したうえで、最終決定をしましょう。",
+      "kana": "よく そうだんした うえで、さいしゅうけっていを しましょう。",
+      "romaji": "Yoku soudan shita ue de, saishuu kettei o shimashou.",
+      "id": "Setelah berdiskusi matang, mari kita buat keputusan akhir."
+    },
+    "quiz": {
+      "question": "内容をよく確認した____、署名してください。",
+      "options": [
+        "うえで",
+        "くせに",
+        "あげく",
+        "どころか"
+      ],
+      "answer": 0,
+      "explanation": "KK Bentuk Lampau + うえで berarti melakukan sesuatu setelah menyelesaikan tahap penting terlebih dahulu."
+    }
+  },
+  {
+    "id": "n2-10",
+    "bunpou": "〜うちに",
+    "romaji": "~uchi ni",
+    "meaning": "Selama ~ / mumpung masih ~ (sebelum keadaan berubah)",
+    "usage": "KK Bentuk Berlangsung（〜ている） / Bentuk Nai / KS / KB + の + うちに. Melakukan sesuatu selagi kondisi atau waktu tertentu masih berlangsung.",
+    "example": {
+      "jp": "熱いうちに、スープを飲んでください。",
+      "kana": "あついうちに、スープを のんで ください。",
+      "romaji": "Atsui uchi ni, suupu o nonde kudasai.",
+      "id": "Silakan minum supnya mumpung masih panas."
+    },
+    "quiz": {
+      "question": "雨が降り出さない____、洗濯物を取り込もう。",
+      "options": [
+        "うちに",
+        "あげく",
+        "わりに",
+        "ことから"
+      ],
+      "answer": 0,
+      "explanation": "Bentuk Nai + うちに berarti bertindak sebelum keadaan yang tidak diinginkan terjadi."
+    }
+  },
+  {
+    "id": "n2-11",
+    "bunpou": "〜最中に",
+    "romaji": "~saichuu ni",
+    "meaning": "Tepat di tengah-tengah ~ / sedang asyik-asyiknya ~",
+    "usage": "KB + の / KK Bentuk Berlangsung（〜ている） + 最中に. Menunjukkan suatu kejadian muncul saat aktivitas lain sedang berlangsung.",
+    "example": {
+      "jp": "会議の最中に、スマホが鳴ってしまった。",
+      "kana": "かいぎの さいちゅうに、スマホが なってしまった。",
+      "romaji": "Kaigi no saichuu ni, sumaho ga natte shimatta.",
+      "id": "Tepat di tengah rapat, ponselnya malah berbunyi."
+    },
+    "quiz": {
+      "question": "料理を作っている____、停電になった。",
+      "options": [
+        "最中に",
+        "うえで",
+        "ものの",
+        "にしたがって"
+      ],
+      "answer": 0,
+      "explanation": "〜最中に menekankan momen puncak atau saat sesuatu sedang berlangsung intens."
+    }
+  },
+  {
+    "id": "n2-12",
+    "bunpou": "〜ことはない",
+    "romaji": "~koto wa nai",
+    "meaning": "Tidak perlu ~ / tidak ada alasan untuk ~",
+    "usage": "KK Bentuk Kamus + ことはない. Menyatakan bahwa suatu tindakan atau kekhawatiran tidak diperlukan.",
+    "example": {
+      "jp": "そんなに心配することはないよ。",
+      "kana": "そんなに しんぱいする ことは ないよ。",
+      "romaji": "Sonna ni shinpai suru koto wa nai yo.",
+      "id": "Tidak perlu khawatir sampai segitunya kok."
+    },
+    "quiz": {
+      "question": "まだ時間があるから、急ぐ____。",
+      "options": [
+        "ことはない",
+        "あげくだ",
+        "どころか",
+        "くせに"
+      ],
+      "answer": 0,
+      "explanation": "〜ことはない digunakan untuk menenangkan atau menyatakan sesuatu tidak perlu dilakukan."
+    }
+  },
+  {
+    "id": "n2-13",
+    "bunpou": "〜わけにはいかない",
+    "romaji": "~wake ni wa ikanai",
+    "meaning": "Tidak bisa ~ / tidak boleh ~ (karena alasan moral/situasi)",
+    "usage": "KK Bentuk Kamus / Bentuk Nai + わけにはいかない. Menyatakan halangan batin, etika, atau keadaan yang membuat sesuatu tidak bisa dilakukan.",
+    "example": {
+      "jp": "大切な約束があるから、今日は休むわけにはいかない。",
+      "kana": "たいせつな やくそくが あるから、きょうは やすむ わけには いかない。",
+      "romaji": "Taisetsu na yakusoku ga aru kara, kyou wa yasumu wake ni wa ikanai.",
+      "id": "Karena ada janji penting, hari ini saya tidak bisa bolos."
+    },
+    "quiz": {
+      "question": "秘密を漏らす____。",
+      "options": [
+        "わけにはいかない",
+        "ことがある",
+        "ことにする",
+        "ようになる"
+      ],
+      "answer": 0,
+      "explanation": "〜わけにはいかない menunjukkan ketidakmungkinan karena alasan tanggung jawab atau aturan."
+    }
+  },
+  {
+    "id": "n2-14",
+    "bunpou": "〜わけではない",
+    "romaji": "~wake de wa nai",
+    "meaning": "Bukan berarti ~ / tidak sepenuhnya ~",
+    "usage": "Bentuk Biasa + わけではない. Menolak kesimpulan mutlak atau kesalahpahaman terhadap suatu pernyataan.",
+    "example": {
+      "jp": "嫌いになったわけではないけれど、少し距離を置きたい。",
+      "kana": "きらいに なった わけではない けれど、すこし きょりを おきたい。",
+      "romaji": "Kirai ni natta wake de wa nai keredo, sukoshi kyori o okitai.",
+      "id": "Bukan berarti jadi benci, tapi saya ingin menjaga jarak sebentar."
+    },
+    "quiz": {
+      "question": "日本語がペラペラな____、ニュースは時々難しい。",
+      "options": [
+        "わけではないが",
+        "わけにはいかず",
+        "ことから",
+        "うちに"
+      ],
+      "answer": 0,
+      "explanation": "〜わけではない meluruskan anggapan yang terlalu menyamaratakan."
+    }
+  },
+  {
+    "id": "n2-15",
+    "bunpou": "〜に違いない",
+    "romaji": "~ni chigainai",
+    "meaning": "Pasti ~ / tidak salah lagi ~",
+    "usage": "Bentuk Biasa + に違いない. Mengungkapkan keyakinan kuat pembicara berdasarkan bukti atau petunjuk.",
+    "example": {
+      "jp": "明日はきっと晴れるに違いない。",
+      "kana": "あしたは きっと はれるに ちがいない。",
+      "romaji": "Ashita wa kitto hareru ni chigainai.",
+      "id": "Besok pasti cuacanya cerah."
+    },
+    "quiz": {
+      "question": "これだけ練習したのだから、うまくいく____。",
+      "options": [
+        "に違いない",
+        "わけがない",
+        "くせに",
+        "どころか"
+      ],
+      "answer": 0,
+      "explanation": "〜に違いない menyatakan dugaan yang sangat kuat dan meyakinkan."
+    }
+  },
+  {
+    "id": "n2-16",
+    "bunpou": "〜わけがない",
+    "romaji": "~wake ga nai",
+    "meaning": "Tidak mungkin ~ / mana mungkin ~",
+    "usage": "Bentuk Biasa + わけがない. Menolak kemungkinan terjadinya sesuatu secara logis atau berdasarkan fakta.",
+    "example": {
+      "jp": "一度も練習していないのに、すぐ上手くなるわけがない。",
+      "kana": "いちども れんしゅう していないのに、すぐ うまく なる わけが ない。",
+      "romaji": "Ichido mo renshuu shite inai no ni, sugu umaku naru wake ga nai.",
+      "id": "Padahal belum pernah latihan sama sekali, tidak mungkin langsung jago."
+    },
+    "quiz": {
+      "question": "その値段で新品が買える____。",
+      "options": [
+        "わけがない",
+        "に違いない",
+        "うえで",
+        "にしたがって"
+      ],
+      "answer": 0,
+      "explanation": "〜わけがない menyangkal kemungkinan suatu hal secara tegas."
+    }
+  },
+  {
+    "id": "n2-17",
+    "bunpou": "〜はずがない",
+    "romaji": "~hazu ga nai",
+    "meaning": "Seharusnya tidak mungkin ~ / mustahil ~",
+    "usage": "Bentuk Biasa + はずがない. Menyatakan ketidakmungkinan berdasarkan pertimbangan atau rencana yang sudah diketahui.",
+    "example": {
+      "jp": "彼が遅刻するはずがない。いつも早めに来るから。",
+      "kana": "かれが ちこくする はずが ない。いつも はやめに くるから。",
+      "romaji": "Kare ga chikoku suru hazu ga nai. Itsumo hayame ni kuru kara.",
+      "id": "Mustahil dia terlambat, karena biasanya selalu datang lebih awal."
+    },
+    "quiz": {
+      "question": "鍵をかけた____。開いたままになっている。",
+      "options": [
+        "はずがないのに",
+        "うちに",
+        "ものの",
+        "わりに"
+      ],
+      "answer": 0,
+      "explanation": "〜はずがない mengacu pada ekspektasi/rencana yang bertolak belakang dengan kenyataan."
+    }
+  },
+  {
+    "id": "n2-18",
+    "bunpou": "〜ものの（kontras lisan/tulis）",
+    "romaji": "~kagiri da",
+    "meaning": "Sangat ~ / batasnya sudah ~ (perasaan mendalam)",
+    "usage": "KS-i / KS-na（〜な） + 限りだ. Mengungkapkan rasa syukur, sedih, senang, atau kagum yang sangat besar.",
+    "example": {
+      "jp": "皆さまのご協力に、感謝の気持ちでいっぱいで、嬉しい限りです。",
+      "kana": "みなさまの ごきょうりょくに、かんしゃの きもちで いっぱいで、うれしい かぎりです。",
+      "romaji": "Minasama no gokyouryoku ni, kansha no kimochi de ippai de, ureshii kagiri desu.",
+      "id": "Atas kerja sama semuanya, saya penuh rasa syukur dan sangat berbahagia."
+    },
+    "quiz": {
+      "question": "無事に帰ってきてくれて、安心した____。",
+      "options": [
+        "限りだ",
+        "くせに",
+        "どころか",
+        "あげくだ"
+      ],
+      "answer": 0,
+      "explanation": "〜限りだ dipakai setelah kata sifat emosi untuk menekankan betapa dalamnya perasaan tersebut."
+    }
+  },
+  {
+    "id": "n2-19",
+    "bunpou": "〜に反して",
+    "romaji": "~ni hanshite",
+    "meaning": "Bertentangan dengan ~ / berlawanan dari ~",
+    "usage": "KB + に反して. Menunjukkan fakta atau hasil yang berlawanan dengan harapan, prediksi, atau aturan.",
+    "example": {
+      "jp": "天気予報に反して、朝から強い雨が降っている。",
+      "kana": "てんきよほうに はんして、あさから つよい あめが ふって いる。",
+      "romaji": "Tenki yohou ni hanshite, asa kara tsuyoi ame ga futte iru.",
+      "id": "Bertentangan dengan prakiraan cuaca, hujan deras turun sejak pagi."
+    },
+    "quiz": {
+      "question": "両親の期待に____、別の道を選んだ。",
+      "options": [
+        "反して",
+        "そって",
+        "つれて",
+        "とって"
+      ],
+      "answer": 0,
+      "explanation": "〜に反して menyatakan hal yang berlawanan dengan harapan atau ketentuan."
+    }
+  },
+  {
+    "id": "n2-20",
+    "bunpou": "〜に反して（〜に沿って）",
+    "romaji": "~ni sotte",
+    "meaning": "Sesuai sepanjang ~ / selaras dengan ~",
+    "usage": "KB + に沿って. Mengikuti garis/alur fisik atau mengikuti rencana, kebijakan, maupun pedoman.",
+    "example": {
+      "jp": "計画に沿って、プロジェクトを進めている。",
+      "kana": "けいかくに そって、プロジェクトを すすめて いる。",
+      "romaji": "Keikaku ni sotte, purojekuto o susumete iru.",
+      "id": "Kami menjalankan proyek sesuai dengan rencana."
+    },
+    "quiz": {
+      "question": "川____歩いていくと、駅に着く。",
+      "options": [
+        "に沿って",
+        "に反して",
+        "を問わず",
+        "わりに"
+      ],
+      "answer": 0,
+      "explanation": "〜に沿って bisa berarti menyusuri jalur/sungai maupun mengikuti rencana/aturan."
+    }
+  },
+  {
+    "id": "n2-21",
+    "bunpou": "〜をめぐって",
+    "romaji": "~o megutte",
+    "meaning": "Terkait / seputar ~ (perdebatan, masalah, atau perebutan)",
+    "usage": "KB + をめぐって. Menunjukkan topik diskusi, perdebatan, atau perselisihan yang menjadi pusat perhatian.",
+    "example": {
+      "jp": "新しいルールをめぐって、活発な意見交換が行われた。",
+      "kana": "あたらしい ルールを めぐって、かっぱつな いけんこうかんが おこなわれた。",
+      "romaji": "Atarashii ruuru o megutte, kappatsu na iken koukan ga okonawareta.",
+      "id": "Pertukaran pendapat yang aktif berlangsung seputar aturan baru."
+    },
+    "quiz": {
+      "question": "予算の使い道を____、メンバーの間で議論になった。",
+      "options": [
+        "めぐって",
+        "とって",
+        "うえで",
+        "うちに"
+      ],
+      "answer": 0,
+      "explanation": "〜をめぐって digunakan ketika suatu isu memicu perdebatan atau pembahasan bersama."
+    }
+  },
+  {
+    "id": "n2-22",
+    "bunpou": "〜にかけては",
+    "romaji": "~ni kakete wa",
+    "meaning": "Dalam hal ~ / urusan ~ (keahlian atau keunggulan khusus)",
+    "usage": "KB + にかけては. Menekankan bidang tertentu di mana seseorang atau sesuatu sangat menonjol.",
+    "example": {
+      "jp": "料理の腕前にかけては、誰にも負けない。",
+      "kana": "りょうりの うでまえに かけては、だれにも まけない。",
+      "romaji": "Ryouri no udemae ni kakete wa, dare ni mo makenai.",
+      "id": "Dalam hal keterampilan memasak, dia tidak kalah dari siapa pun."
+    },
+    "quiz": {
+      "question": "早起き____、彼が一番だ。",
+      "options": [
+        "にかけては",
+        "につれて",
+        "どころか",
+        "あげく"
+      ],
+      "answer": 0,
+      "explanation": "〜にかけては menyoroti keunggulan spesifik pada suatu bidang atau sifat."
+    }
+  },
+  {
+    "id": "n2-23",
+    "bunpou": "〜にかかわらず",
+    "romaji": "~ni kakawarazu",
+    "meaning": "Terlepas dari ~ / tidak peduli ~",
+    "usage": "KB / KK Bentuk Kamus / Bentuk Nai + にかかわらず. Menyatakan suatu hal tetap berlaku tanpa dipengaruhi faktor tertentu.",
+    "example": {
+      "jp": "雨天にかかわらず、大会は予定通り開催される。",
+      "kana": "うてんに かかわらず、たいかいは よていどおり かいさい される。",
+      "romaji": "Uten ni kakawarazu, taikai wa yoteidoori kaisai sareru.",
+      "id": "Terlepas dari cuaca hujan, turnamen tetap digelar sesuai jadwal."
+    },
+    "quiz": {
+      "question": "経験の有無____、どなたでも応募できます。",
+      "options": [
+        "にかかわらず",
+        "にそって",
+        "うちに",
+        "わりに"
+      ],
+      "answer": 0,
+      "explanation": "〜にかかわらず menunjukkan keputusan tidak bergantung pada syarat tersebut."
+    }
+  },
+  {
+    "id": "n2-24",
+    "bunpou": "〜を踏まえて",
+    "romaji": "~o fumaete",
+    "meaning": "Dengan mempertimbangkan ~ / berlandaskan ~",
+    "usage": "KB + を踏まえて. Menjadikan pengalaman, hasil evaluasi, atau fakta sebelumnya sebagai dasar langkah berikutnya.",
+    "example": {
+      "jp": "前回の反省を踏まえて、今回は準備を早めた。",
+      "kana": "ぜんかいの はんせいを ふまえて、こんかいは じゅんびを はやめた。",
+      "romaji": "Zenkai no hansei o fumaete, konkai wa junbi o hayameta.",
+      "id": "Dengan mempertimbangkan evaluasi sebelumnya, kali ini persiapan dipercepat."
+    },
+    "quiz": {
+      "question": "調査結果を____、今後の対策を考える。",
+      "options": [
+        "踏まえて",
+        "めぐって",
+        "くせに",
+        "どころか"
+      ],
+      "answer": 0,
+      "explanation": "〜を踏まえて berarti menyusun langkah lanjutan berdasarkan fakta atau pelajaran yang ada."
+    }
+  },
+  {
+    "id": "n2-25",
+    "bunpou": "〜をきっかけに（して）",
+    "romaji": "~o kikkake ni (shite)",
+    "meaning": "Berawal dari ~ / sebagai pemicu ~",
+    "usage": "KB + をきっかけに（して）. Menunjukkan peristiwa awal yang memicu perubahan atau minat baru.",
+    "example": {
+      "jp": "旅行をきっかけに、写真撮影にハマった。",
+      "kana": "りょこうを きっかけに、しゃしんさつえいに ハマった。",
+      "romaji": "Ryokou o kikkake ni, shashin satsuei ni hamatta.",
+      "id": "Berawal dari perjalanan wisata, saya jadi ketagihan memotret."
+    },
+    "quiz": {
+      "question": "アニメを見たことを____、日本語に興味を持った。",
+      "options": [
+        "きっかけに",
+        "わりに",
+        "最中に",
+        "わけがない"
+      ],
+      "answer": 0,
+      "explanation": "〜をきっかけに menunjukkan titik mula atau pemicu terjadinya sesuatu."
+    }
+  },
+  {
+    "id": "n2-26",
+    "bunpou": "〜にとって",
+    "romaji": "~ni totte",
+    "meaning": "Bagi ~ / menurut sudut pandang ~",
+    "usage": "KB + にとって. Menunjukkan pihak yang merasakan nilai, dampak, atau penilaian terhadap sesuatu.",
+    "example": {
+      "jp": "健康管理は、誰にとっても大切なテーマだ。",
+      "kana": "けんこうかんりは、だれに とっても たいせつな テーマだ。",
+      "romaji": "Kenkou kanri wa, dare ni tottemo taisetsu na teema da.",
+      "id": "Menjaga kesehatan adalah topik penting bagi siapa pun."
+    },
+    "quiz": {
+      "question": "このアプリは、初学者____使いやすい。",
+      "options": [
+        "にとって",
+        "につれて",
+        "にかかわらず",
+        "めぐって"
+      ],
+      "answer": 0,
+      "explanation": "〜にとって menandai pihak yang menilai atau mengalami dampak suatu hal."
+    }
+  },
+  {
+    "id": "n2-27",
+    "bunpou": "〜につけ",
+    "romaji": "~ni tsuke",
+    "meaning": "Setiap kali ~ / baik ketika ~ maupun ~",
+    "usage": "KB / KK Bentuk Kamus + につけ. Sering muncul dalam ungkapan tetap atau menunjukkan perasaan yang muncul setiap kali mengalami sesuatu.",
+    "example": {
+      "jp": "この写真を見るにつけ、学生時代を思い出す。",
+      "kana": "この しゃしんを みるに つけ、がくせいじだいを おもいだす。",
+      "romaji": "Kono shashin o miru ni tsuke, gakusei jidai o omoidasu.",
+      "id": "Setiap kali melihat foto ini, saya teringat masa kuliah."
+    },
+    "quiz": {
+      "question": "いいにつけ悪い____、連絡をください。",
+      "options": [
+        "につけ",
+        "うえで",
+        "わりに",
+        "くせに"
+      ],
+      "answer": 0,
+      "explanation": "いいにつけ悪いにつけ berarti baik dalam hal yang menyenangkan maupun yang kurang menyenangkan."
+    }
+  },
+  {
+    "id": "n2-28",
+    "bunpou": "〜てたまらない",
+    "romaji": "~te tamaranai",
+    "meaning": "Sangat ~ sampai tidak tertahankan (perasaan/keinginan)",
+    "usage": "KK Bentuk-TE / KS + てたまらない. Mengungkapkan emosi atau keinginan kuat yang muncul secara alami.",
+    "example": {
+      "jp": "早く結果が知りたくてたまらない。",
+      "kana": "はやく けっかが しりたくて たまらない。",
+      "romaji": "Hayaku kekka ga shiritakute tamaranai.",
+      "id": "Saya ingin sekali cepat mengetahui hasilnya."
+    },
+    "quiz": {
+      "question": "家族に会いたくて____。",
+      "options": [
+        "たまらない",
+        "わけがない",
+        "にしたがって",
+        "をめぐって"
+      ],
+      "answer": 0,
+      "explanation": "〜てたまらない menyatakan perasaan atau hasrat yang sangat kuat dan sulit ditahan."
+    }
+  },
+  {
+    "id": "n2-29",
+    "bunpou": "〜がちだ",
+    "romaji": "~gachi da",
+    "meaning": "Cenderung ~ / gampang sekali ~ (kecenderungan negatif)",
+    "usage": "KB / KK Bentuk Masu（stem） + がちだ. Menunjukkan kecenderungan yang sering terjadi dan umumnya kurang diinginkan.",
+    "example": {
+      "jp": "忙しい日は、食事が簡単になりがちだ。",
+      "kana": "いそがしい ひは、しょくじが かんたんに なりがちだ。",
+      "romaji": "Isogashii hi wa, shokuji ga kantan ni narigachi da.",
+      "id": "Di hari yang sibuk, makan cenderung jadi serba praktis/seadanya."
+    },
+    "quiz": {
+      "question": "夜更かしをすると、朝寝坊し____。",
+      "options": [
+        "がちだ",
+        "どころか",
+        "ことから",
+        "に違いない"
+      ],
+      "answer": 0,
+      "explanation": "〜がちだ dipakai untuk kecenderungan yang sering terjadi pada situasi tertentu."
+    }
+  },
+  {
+    "id": "n2-30",
+    "bunpou": "〜っぽい",
+    "romaji": "~ppoi",
+    "meaning": "Seperti ~ / berbau ~ / mudah sekali ~ (nuansa kasual)",
+    "usage": "KB / KK Bentuk Masu（stem） / KS + っぽい. Menunjukkan kemiripan sifat, rasa, atau kecenderungan perilaku dalam bahasa sehari-hari.",
+    "example": {
+      "jp": "彼はすぐ怒りっぽいところがある。",
+      "kana": "かれは すぐ おこりっぽい ところが ある。",
+      "romaji": "Kare wa sugu okorippoi tokoro ga aru.",
+      "id": "Dia punya sifat yang mudah sekali marah."
+    },
+    "quiz": {
+      "question": "このスープは少し油____。",
+      "options": [
+        "っぽい",
+        "に違いない",
+        "うえで",
+        "をもとに"
+      ],
+      "answer": 0,
+      "explanation": "油っぽい berarti berminyak atau terasa berlemak."
+    }
+  },
+  {
+    "id": "n2-31",
+    "bunpou": "〜ものなら",
+    "romaji": "~mono nara",
+    "meaning": "Kalau bisa ~ / seandainya mampu ~ (sulit dilakukan)",
+    "usage": "KK Bentuk Kamus / Potensial + ものなら. Menyatakan keinginan atau pengandaian melakukan sesuatu yang sebenarnya sulit dicapai.",
+    "example": {
+      "jp": "できるものなら、もう一度あの頃に戻りたい。",
+      "kana": "できる ものなら、もういちど あの ころに もどりたい。",
+      "romaji": "Dekiru mono nara, mou ichido ano koro ni modoritai.",
+      "id": "Kalau bisa dilakukan, saya ingin kembali ke masa itu sekali lagi."
+    },
+    "quiz": {
+      "question": "頼める____、今すぐ手伝ってほしい。",
+      "options": [
+        "ものなら",
+        "ばかりに",
+        "あげく",
+        "どころか"
+      ],
+      "answer": 0,
+      "explanation": "〜ものなら dipakai untuk pengandaian melakukan hal yang sulit atau penuh tantangan."
+    }
+  },
+  {
+    "id": "n2-32",
+    "bunpou": "〜ばかりに",
+    "romaji": "~bakari ni",
+    "meaning": "Hanya karena ~ / semata-mata karena ~ (akibat buruk)",
+    "usage": "KK Bentuk Kamus / Bentuk Lampau / KS-na（〜な） / KB（である・な） + ばかりに. Menyatakan satu tindakan/alasan saja berujung pada hasil negatif.",
+    "example": {
+      "jp": "一言余計なことを言ったばかりに、気まずくなった。",
+      "kana": "ひとこと よけいな ことを いった ばかりに、きまずく なった。",
+      "romaji": "Hitokoto yokei na koto o itta bakari ni, kimazuku natta.",
+      "id": "Hanya karena mengucapkan satu kalimat yang tidak perlu, suasananya jadi canggung."
+    },
+    "quiz": {
+      "question": "嘘をついた____、信頼を失ってしまった。",
+      "options": [
+        "ばかりに",
+        "ものなら",
+        "おかげで",
+        "ように"
+      ],
+      "answer": 0,
+      "explanation": "〜ばかりに menekankan sebab tunggal yang memicu akibat buruk."
+    }
+  },
+  {
+    "id": "n2-33",
+    "bunpou": "〜あげく（〜あげくに）",
+    "romaji": "~ageku (ni)",
+    "meaning": "Pada akhirnya ~ / setelah berlarut-larut ~ (hasil buruk)",
+    "usage": "KK Bentuk Lampau（〜た） / KB + の + あげく（に）. Menyatakan hasil akhir yang kurang memuaskan setelah melalui proses panjang atau melelahkan.",
+    "example": {
+      "jp": "散々迷ったあげく、結局どちらも買わなかった。",
+      "kana": "さんざん まよった あげく、けっきょく どちらも かわなかった。",
+      "romaji": "Sanzan mayotta ageku, kekkyoku dochira mo kawanakatta.",
+      "id": "Setelah bimbang panjang lebar, pada akhirnya keduanya pun tidak jadi dibeli."
+    },
+    "quiz": {
+      "question": "長時間話し合った____、結論は出なかった。",
+      "options": [
+        "あげく",
+        "ものなら",
+        "たびに",
+        "うちに"
+      ],
+      "answer": 0,
+      "explanation": "〜あげく dipakai untuk penutup dari proses panjang yang berujung hasil kurang baik."
+    }
+  },
+  {
+    "id": "n2-34",
+    "bunpou": "〜どころか",
+    "romaji": "~dokoro ka",
+    "meaning": "Jangankan ~, bahkan sebaliknya ~",
+    "usage": "KB / KK / KS + どころか. Menolak atau melampaui ekspektasi dasar, lalu memunculkan keadaan yang justru jauh berbeda atau ekstrem.",
+    "example": {
+      "jp": "漢字どころか、ひらがなもまだ全部は読めない。",
+      "kana": "かんじ どころか、ひらがなも まだ ぜんぶは よめない。",
+      "romaji": "Kanji dokoro ka, hiragana mo mada zenbu wa yomenai.",
+      "id": "Jangankan kanji, hiragana pun masih belum bisa dibaca semuanya."
+    },
+    "quiz": {
+      "question": "節約する____、かえって無駄遣いが増えた。",
+      "options": [
+        "どころか",
+        "ばかりに",
+        "あげく",
+        "ために"
+      ],
+      "answer": 0,
+      "explanation": "〜どころか menyatakan hal yang diharapkan tidak terjadi, malah kebalikannya yang muncul."
+    }
+  },
+  {
+    "id": "n2-35",
+    "bunpou": "〜にかけては",
+    "romaji": "~ni kakete wa",
+    "meaning": "Dalam hal ~ / soal bidang ~",
+    "usage": "KB + にかけては. Menekankan keunggulan atau reputasi seseorang/sesuatu pada suatu bidang atau keahlian tertentu.",
+    "example": {
+      "jp": "料理の腕にかけては、彼にかなう人はいない。",
+      "kana": "りょうりの うでに かけては、かれに かなう ひとは いない。",
+      "romaji": "Ryouri no ude ni kakete wa, kare ni kanau hito wa inai.",
+      "id": "Dalam hal keterampilan memasak, tidak ada yang menandinginya."
+    },
+    "quiz": {
+      "question": "データ分析____、このチームが一番強い。",
+      "options": [
+        "にかけては",
+        "にわたって",
+        "に反して",
+        "に代わって"
+      ],
+      "answer": 0,
+      "explanation": "〜にかけては menyoroti keahlian atau keunggulan pada bidang tertentu."
+    }
+  },
+  {
+    "id": "n2-36",
+    "bunpou": "〜にわたって",
+    "romaji": "~ni watatte",
+    "meaning": "Sepanjang ~ / meliputi rentang ~ (waktu, tempat, bidang)",
+    "usage": "KB（期間・地域・分野） + にわたって / 〜にわたる + KB. Menunjukkan cakupan yang luas atau berlangsung lama.",
+    "example": {
+      "jp": "調査は三年間にわたって行われた。",
+      "kana": "ちょうさは さんねんかんに わたって おこなわれた。",
+      "romaji": "Chousa wa sannenkan ni watatte okonawareta.",
+      "id": "Survei tersebut dilakukan sepanjang tiga tahun."
+    },
+    "quiz": {
+      "question": "台風は広い地域____被害をもたらした。",
+      "options": [
+        "にわたって",
+        "にかけては",
+        "に反して",
+        "をもとに"
+      ],
+      "answer": 0,
+      "explanation": "〜にわたって menyatakan cakupan wilayah atau jangka waktu yang luas."
+    }
+  },
+  {
+    "id": "n2-37",
+    "bunpou": "〜に反して",
+    "romaji": "~ni hanshite",
+    "meaning": "Berlawanan dengan ~ / bertentangan dari ~",
+    "usage": "KB + に反して / 〜に反する + KB. Menyatakan hasil atau tindakan yang berlawanan dengan harapan, aturan, atau perkiraan.",
+    "example": {
+      "jp": "みんなの予想に反して、彼は優勝した。",
+      "kana": "みんなの よそうに はんして、かれは ゆうしょうした。",
+      "romaji": "Minna no yosou ni hanshite, kare wa yuushou shita.",
+      "id": "Berlawanan dengan dugaan semua orang, dia menjuarai kompetisi."
+    },
+    "quiz": {
+      "question": "天気予報____、朝から強い雨が降っている。",
+      "options": [
+        "に反して",
+        "にわたって",
+        "をもとに",
+        "に沿って"
+      ],
+      "answer": 0,
+      "explanation": "〜に反して menunjukkan kejadian yang bertentangan dengan ekspektasi atau informasi awal."
+    }
+  },
+  {
+    "id": "n2-38",
+    "bunpou": "〜をもとに（〜をもとにして）",
+    "romaji": "~o moto ni",
+    "meaning": "Berdasarkan ~ / bertumpu pada ~",
+    "usage": "KB + をもとに / 〜をもとにして + KK. Menunjukkan dasar, sumber data, atau bahan acuan pembuatan sesuatu.",
+    "example": {
+      "jp": "実際の体験をもとに、この物語を書いた。",
+      "kana": "じっさいの たいけんを もとに、この ものがたりを かいた。",
+      "romaji": "Jissai no taiken o moto ni, kono monogatari o kaita.",
+      "id": "Berdasarkan pengalaman nyata, cerita ini ditulis."
+    },
+    "quiz": {
+      "question": "アンケートの結果____、新しいプランを作った。",
+      "options": [
+        "をもとに",
+        "に反して",
+        "にかけては",
+        "どころか"
+      ],
+      "answer": 0,
+      "explanation": "〜をもとに menyatakan dasar atau sumber informasi yang dipakai."
+    }
+  },
+  {
+    "id": "n2-39",
+    "bunpou": "〜に沿って",
+    "romaji": "~ni sotte",
+    "meaning": "Menyusuri ~ / sesuai dengan ~ (arah, rencana, aturan)",
+    "usage": "KB + に沿って / 〜に沿った + KB. Mengikuti jalur fisik (sungai/jalan) atau mengikuti kebijakan/rencana yang ada.",
+    "example": {
+      "jp": "川に沿って、ゆっくり散歩した。",
+      "kana": "かわに そって、ゆっくり さんぽした。",
+      "romaji": "Kawa ni sotte, yukkuri sanpo shita.",
+      "id": "Menyusuri sungai, saya berjalan santai."
+    },
+    "quiz": {
+      "question": "ガイドライン____、システムを設計した。",
+      "options": [
+        "に沿って",
+        "に反して",
+        "どころか",
+        "あげく"
+      ],
+      "answer": 0,
+      "explanation": "〜に沿って dapat berarti mengikuti arah atau mengikuti pedoman/aturan."
+    }
+  },
+  {
+    "id": "n2-40",
+    "bunpou": "〜をめぐって",
+    "romaji": "~o megutte",
+    "meaning": "Seputar ~ / menyangkut isu ~",
+    "usage": "KB + をめぐって / 〜をめぐる + KB. Menunjukkan topik perdebatan, diskusi, atau persaingan yang diperebutkan.",
+    "example": {
+      "jp": "新しい条例をめぐって、活発な議論が行われた。",
+      "kana": "あたらしい じょうれいを めぐって、かっぱつな ぎろんが おこなわれた。",
+      "romaji": "Atarashii jourei o megutte, kappatsu na giron ga okonawareta.",
+      "id": "Seputar peraturan baru tersebut, diskusi yang aktif pun berlangsung."
+    },
+    "quiz": {
+      "question": "予算の配分____、意見が分かれた。",
+      "options": [
+        "をめぐって",
+        "に沿って",
+        "にわたって",
+        "にかけては"
+      ],
+      "answer": 0,
+      "explanation": "〜をめぐって dipakai untuk isu atau perdebatan yang menjadi pusat perhatian."
+    }
+  },
+  {
+    "id": "n2-41",
+    "bunpou": "〜ざるを得ない",
+    "romaji": "~zaru o enai",
+    "meaning": "Terpaksa ~ / tidak punya pilihan lain selain ~",
+    "usage": "KK Bentuk Nai（する → せざるを得ない / その他: 〜ない → 〜ざるを得ない）. Menyatakan keharusan karena keadaan, meski enggan.",
+    "example": {
+      "jp": "悪天候のため、予定を変更せざるを得ない。",
+      "kana": "あくてんこうの ため、よていを へんこうせざるを えない。",
+      "romaji": "Akutenkou no tame, yotei o henkou sezaru o enai.",
+      "id": "Karena cuaca buruk, rencana terpaksa diubah."
+    },
+    "quiz": {
+      "question": "証拠がある以上、認める____。",
+      "options": [
+        "ざるを得ない",
+        "ものなら",
+        "ばかりに",
+        "どころか"
+      ],
+      "answer": 0,
+      "explanation": "〜ざるを得ない berarti terpaksa melakukan sesuatu karena situasi mendesak."
+    }
+  },
+  {
+    "id": "n2-42",
+    "bunpou": "〜わけにはいかない",
+    "romaji": "~wake ni wa ikanai",
+    "meaning": "Tidak bisa begitu saja ~ / tidak boleh ~ (karena alasan moral/situasi)",
+    "usage": "KK Bentuk Kamus / Bentuk Nai + わけにはいかない. Menyatakan hal yang tidak bisa dilakukan karena pertimbangan tanggung jawab atau perasaan.",
+    "example": {
+      "jp": "大切な会議があるので、休むわけにはいかない。",
+      "kana": "たいせつな かいぎが あるので、やすむ わけには いかない。",
+      "romaji": "Taisetsu na kaigi ga aru node, yasumu wake ni wa ikanai.",
+      "id": "Karena ada rapat penting, tidak bisa begitu saja libur."
+    },
+    "quiz": {
+      "question": "借りたお金を返さない____。",
+      "options": [
+        "わけにはいかない",
+        "ものなら",
+        "ばかりに",
+        "あげく"
+      ],
+      "answer": 0,
+      "explanation": "〜わけにはいかない menunjukkan batasan moral atau kewajiban yang mencegah suatu tindakan."
+    }
+  },
+  {
+    "id": "n2-43",
+    "bunpou": "〜ことになっている",
+    "romaji": "~koto ni natte iru",
+    "meaning": "Sudah diatur/ditetapkan bahwa ~ / kebiasaannya ~",
+    "usage": "KK Bentuk Kamus / Bentuk Nai + ことになっている. Menyatakan aturan, jadwal tetap, atau kebiasaan yang berlaku.",
+    "example": {
+      "jp": "この建物の中は禁煙ということになっている。",
+      "kana": "この たてものの なかは きんえん と いう ことに なって いる。",
+      "romaji": "Kono tatemono no naka wa kin'en to iu koto ni natte iru.",
+      "id": "Di dalam gedung ini sudah ditetapkan bebas rokok."
+    },
+    "quiz": {
+      "question": "毎朝9時に朝礼を始める____。",
+      "options": [
+        "ことになっている",
+        "ものなら",
+        "ばかりに",
+        "どころか"
+      ],
+      "answer": 0,
+      "explanation": "〜ことになっている menyatakan jadwal atau aturan tetap yang sudah disepakati."
+    }
+  },
+  {
+    "id": "n2-44",
+    "bunpou": "〜ことだ",
+    "romaji": "~koto da",
+    "meaning": "Hal yang penting adalah ~ / sebaiknya ~",
+    "usage": "KK Bentuk Kamus / Bentuk Nai + ことだ. Memberikan nasihat atau poin utama yang perlu dilakukan.",
+    "example": {
+      "jp": "健康のためには、よく寝てよく食べることだ。",
+      "kana": "けんこうの ためには、よく ねて よく たべる ことだ。",
+      "romaji": "Kenkou no tame ni wa, yoku nete yoku taberu koto da.",
+      "id": "Demi kesehatan, yang penting adalah cukup tidur dan makan dengan baik."
+    },
+    "quiz": {
+      "question": "上達したいなら、毎日続ける____。",
+      "options": [
+        "ことだ",
+        "ばかりに",
+        "あげく",
+        "どころか"
+      ],
+      "answer": 0,
+      "explanation": "KK Bentuk Kamus + ことだ dipakai untuk menyampaikan saran atau kunci keberhasilan."
+    }
+  },
+  {
+    "id": "n2-45",
+    "bunpou": "〜つつある",
+    "romaji": "~tsutsu aru",
+    "meaning": "Sedang berada dalam proses ~ / mulai ~",
+    "usage": "KK Bentuk Masu（hapus ます） + つつある. Menyatakan perubahan atau tren yang sedang berlangsung secara bertahap (gaya tulis/berita).",
+    "example": {
+      "jp": "働き方が大きく変わりつつある。",
+      "kana": "はたらきかたが おおきく かわりつつ ある。",
+      "romaji": "Hatarakikata ga ookiku kawaritsutsu aru.",
+      "id": "Cara bekerja sedang mengalami perubahan besar."
+    },
+    "quiz": {
+      "question": "再生可能エネルギーの利用が広がり____。",
+      "options": [
+        "つつある",
+        "ものなら",
+        "ばかりに",
+        "わけにはいかない"
+      ],
+      "answer": 0,
+      "explanation": "〜つつある menggambarkan proses perubahan yang tengah berjalan."
+    }
+  },
+  {
+    "id": "n2-46",
+    "bunpou": "〜つつも",
+    "romaji": "~tsutsu mo",
+    "meaning": "Meskipun ~ / sambil tetap ~",
+    "usage": "KK Bentuk Masu（hapus ます） + つつも. Menyatakan tindakan atau perasaan yang bertentangan dengan kesadaran/kondisi yang ada.",
+    "example": {
+      "jp": "体に悪いと知りつつも、夜食を食べてしまった。",
+      "kana": "からだに わるいと しりつつも、やしょくを たべて しまった。",
+      "romaji": "Karada ni warui to shiritsutsu mo, yashoku o tabete shimatta.",
+      "id": "Meskipun tahu tidak baik bagi tubuh, saya terlanjur makan camilan malam."
+    },
+    "quiz": {
+      "question": "忙しいこととは思い____、連絡が遅れた。",
+      "options": [
+        "つつも",
+        "つつある",
+        "をもとに",
+        "に沿って"
+      ],
+      "answer": 0,
+      "explanation": "〜つつも menghubungkan fakta yang bertentangan dengan perbuatan di klausa utama."
+    }
+  },
+  {
+    "id": "n2-47",
+    "bunpou": "〜にかかわらず",
+    "romaji": "~ni kakawarazu",
+    "meaning": "Terlepas dari ~ / tidak peduli ~",
+    "usage": "KB / Bentuk Biasa（KS-na / KB + である・な） + にかかわらず. Menyatakan kondisi utama berlaku tanpa terpengaruh faktor yang disebutkan.",
+    "example": {
+      "jp": "雨天にかかわらず、イベントは予定通り開催する。",
+      "kana": "うてんに かかわらず、イベントは よていどおり かいさいする。",
+      "romaji": "Uten ni kakawarazu, ibento wa yoteidoori kaisai suru.",
+      "id": "Terlepas dari cuaca hujan, acara tetap digelar sesuai jadwal."
+    },
+    "quiz": {
+      "question": "経験の有無____、誰でも応募できます。",
+      "options": [
+        "にかかわらず",
+        "をもとに",
+        "に沿って",
+        "をめぐって"
+      ],
+      "answer": 0,
+      "explanation": "〜にかかわらず berarti tanpa memandang atau terpengaruh syarat tertentu."
+    }
+  },
+  {
+    "id": "n2-48",
+    "bunpou": "〜に伴って",
+    "romaji": "~ni tomonatte",
+    "meaning": "Seiring dengan ~ / bersamaan dengan ~",
+    "usage": "KB / KK Bentuk Kamus + に伴って / 〜に伴う + KB. Menyatakan perubahan kedua yang mengikuti perubahan pertama.",
+    "example": {
+      "jp": "技術の進歩に伴って、生活スタイルも変化した。",
+      "kana": "ぎじゅつの しんぽに ともなって、せいかつスタイルも へんかした。",
+      "romaji": "Gijutsu no shinpo ni tomonatte, seikatsu sutairu mo henka shita.",
+      "id": "Seiring kemajuan teknologi, gaya hidup pun ikut berubah."
+    },
+    "quiz": {
+      "question": "人口の増加____、交通渋滞が深刻になった。",
+      "options": [
+        "に伴って",
+        "に反して",
+        "どころか",
+        "ものなら"
+      ],
+      "answer": 0,
+      "explanation": "〜に伴って dipakai saat suatu perubahan diikuti dampak atau perubahan lain."
+    }
+  },
+  {
+    "id": "n2-49",
+    "bunpou": "〜に基づいて",
+    "romaji": "~ni motozuite",
+    "meaning": "Berdasarkan ~ / berlandaskan ~ (fakta, aturan, data)",
+    "usage": "KB + に基づいて / 〜に基づいた + KB. Menunjukkan landasan objektif, data, atau aturan resmi.",
+    "example": {
+      "jp": "最新のデータに基づいて、方針を決定した。",
+      "kana": "さいしんの データに もとづいて、ほうしんを けっていした。",
+      "romaji": "Saishin no deeta ni motozuite, houshin o kettei shita.",
+      "id": "Berdasarkan data terbaru, kebijakan tersebut ditetapkan."
+    },
+    "quiz": {
+      "question": "調査結果____、改善案をまとめた。",
+      "options": [
+        "に基づいて",
+        "にかかわらず",
+        "ばかりに",
+        "あげく"
+      ],
+      "answer": 0,
+      "explanation": "〜に基づいて dipakai untuk dasar data, aturan, atau bukti resmi."
+    }
+  },
+  {
+    "id": "n2-50",
+    "bunpou": "〜をきっかけに（〜をきっかけとして）",
+    "romaji": "~o kikkake ni",
+    "meaning": "Berawal dari ~ / sebagai pemicu ~",
+    "usage": "KB + をきっかけに（して）. Menunjukkan peristiwa atau momen awal yang memicu terjadinya perubahan atau kegiatan baru.",
+    "example": {
+      "jp": "日本映画を見たのをきっかけに、日本語を学び始めた。",
+      "kana": "にほんえいがを みた のを きっかけに、にほんごを まなびはじめた。",
+      "romaji": "Nihon eiga o mita no o kikkake ni, Nihongo o manabihajimeta.",
+      "id": "Berawal dari menonton film Jepang, saya mulai belajar bahasa Jepang."
+    },
+    "quiz": {
+      "question": "留学____、視野が大きく広がった。",
+      "options": [
+        "をきっかけに",
+        "にわたって",
+        "にかけては",
+        "ざるを得ない"
+      ],
+      "answer": 0,
+      "explanation": "〜をきっかけに menyatakan titik awal atau pemicu terjadinya sesuatu."
+    }
+  },
+  {
+    "id": "n2-51",
+    "bunpou": "〜に違いない / 〜に相違ない",
+    "romaji": "~ni chigai nai / ~ni soui nai",
+    "meaning": "Pasti ~ / tidak diragukan lagi bahwa ~",
+    "usage": "Bentuk Biasa（KS-na / KB tanpa だ） + に相違ない. Bentuk tulis/formal dari 〜にちがいない untuk menyatakan keyakinan kuat.",
+    "example": {
+      "jp": "犯人は現場の事情に詳しい人物に相違ない。",
+      "kana": "はんにんは げんばの じじょうに くわしい じんぶつに そういない。",
+      "romaji": "Hannin wa genba no jijou ni kuwashii jinbutsu ni soui nai.",
+      "id": "Pelakunya tidak diragukan lagi adalah orang yang memahami situasi di lokasi kejadian."
+    },
+    "quiz": {
+      "question": "この計画が失敗した原因は準備不足____。",
+      "options": [
+        "に相違ない",
+        "に先立って",
+        "を皮切りに",
+        "ばかりに"
+      ],
+      "answer": 0,
+      "explanation": "〜に相違ない menyatakan keyakinan tegas berdasarkan pertimbangan logis."
+    }
+  },
+  {
+    "id": "n2-52",
+    "bunpou": "〜に決まっている",
+    "romaji": "~ni kimatte iru",
+    "meaning": "Sudah pasti ~ / tentu saja ~",
+    "usage": "Bentuk Biasa（KS-na / KB tanpa だ） + に決まっている. Menyatakan dugaan subjektif pembicara yang diyakini mutlak.",
+    "example": {
+      "jp": "あんなに練習したのだから、彼のチームが勝つに決まっている。",
+      "kana": "あんなに れんしゅうした のだから、かれの チームが かつ に きまって いる。",
+      "romaji": "Anna ni renshuu shita no dakara, kare no chiimu ga katsu ni kimatte iru.",
+      "id": "Karena sudah berlatih sekeras itu, timnya sudah pasti menang."
+    },
+    "quiz": {
+      "question": "冬に薄着で出かけたら、風邪を引く____。",
+      "options": [
+        "に決まっている",
+        "わけがない",
+        "ことはない",
+        "ものなら"
+      ],
+      "answer": 0,
+      "explanation": "〜に決まっている menunjukkan keyakinan kuat atas akibat yang akan terjadi."
+    }
+  },
+  {
+    "id": "n2-53",
+    "bunpou": "〜かねない",
+    "romaji": "~kanenai",
+    "meaning": "Bisa-bisa ~ / ada kemungkinan buruk terjadi ~",
+    "usage": "KK Bentuk Masu（hapus ます） + かねない. Menyatakan kekhawatiran bahwa suatu hal negatif mungkin saja terjadi.",
+    "example": {
+      "jp": "そんなにスピードを出すと、事故を起こしかねない。",
+      "kana": "そんなに スピードを だすと、じこを おこしかねない。",
+      "romaji": "Sonna ni supiido o dasu to, jiko o okoshikanenai.",
+      "id": "Kalau mengebut seperti itu, bisa-bisa menyebabkan kecelakaan."
+    },
+    "quiz": {
+      "question": "無理を続けると、体を壊し____。",
+      "options": [
+        "かねない",
+        "かねる",
+        "ざるを得ない",
+        "っこない"
+      ],
+      "answer": 0,
+      "explanation": "〜かねない dipakai untuk memperingatkan kemungkinan munculnya dampak buruk."
+    }
+  },
+  {
+    "id": "n2-54",
+    "bunpou": "〜かねる",
+    "romaji": "~kaneru",
+    "meaning": "Sulit untuk ~ / berkeberatan ~ / tidak sanggup ~",
+    "usage": "KK Bentuk Masu（hapus ます） + かねる. Ungkapan sopan untuk menolak permintaan atau menyatakan ketidakmampuan karena alasan tertentu.",
+    "example": {
+      "jp": "個人情報については、お答えしかねます。",
+      "kana": "こじんじょうほうに ついては、おこたえしかねます。",
+      "romaji": "Kojin jouhou ni tsuite wa, okotae shikanemasu.",
+      "id": "Mengenai informasi pribadi, mohon maaf kami tidak dapat menjawabnya."
+    },
+    "quiz": {
+      "question": "そのご提案には賛成し____。",
+      "options": [
+        "かねます",
+        "かねません",
+        "つつあります",
+        "っこありません"
+      ],
+      "answer": 0,
+      "explanation": "賛成しかねます berarti 'sulit untuk menyetujui' secara sopan."
+    }
+  },
+  {
+    "id": "n2-55",
+    "bunpou": "〜っこない",
+    "romaji": "~kkonai",
+    "meaning": "Mustahil ~ / mana mungkin bisa ~",
+    "usage": "KK Bentuk Masu（hapus ます） + っこない. Menyatakan penyangkalan kuat dalam ragam percakapan santai.",
+    "example": {
+      "jp": "こんなに難しいパズル、10分で解けっこないよ。",
+      "kana": "こんなに むずかしい パズル、じゅっぷんで とけっこないよ。",
+      "romaji": "Konna ni muzukashii pazuru, juppun de tokekkonai yo.",
+      "id": "Teka-teki sesulit ini, mana mungkin bisa selesai dalam 10 menit."
+    },
+    "quiz": {
+      "question": "練習もせずに、プロに勝て____。",
+      "options": [
+        "っこない",
+        "かねない",
+        "つつある",
+        "に違いない"
+      ],
+      "answer": 0,
+      "explanation": "〜っこない dipakai dalam percakapan untuk menolak kemungkinan secara tegas."
+    }
+  },
+  {
+    "id": "n2-56",
+    "bunpou": "〜にほかならない",
+    "romaji": "~ni hoka naranai",
+    "meaning": "Tidak lain adalah ~ / semata-mata karena ~",
+    "usage": "KB + にほかならない. Menegaskan bahwa satu hal tertentu merupakan alasan utama atau hakikat sebenarnya.",
+    "example": {
+      "jp": "今回の成功は、チーム全員の努力の結果にほかならない。",
+      "kana": "こんかいの せいこうは、チーム ぜんいんの どりょくの けっかに ほかならない。",
+      "romaji": "Konkai no seikou wa, chiimu zen'in no doryoku no kekka ni hoka naranai.",
+      "id": "Keberhasilan kali ini tidak lain adalah hasil kerja keras seluruh anggota tim."
+    },
+    "quiz": {
+      "question": "彼が厳しく叱るのは、君の将来を思ってのこと____。",
+      "options": [
+        "にほかならない",
+        "を問わず",
+        "にかかわらず",
+        "に沿って"
+      ],
+      "answer": 0,
+      "explanation": "〜にほかならない menegaskan alasan atau inti persoalan secara kuat."
+    }
+  },
+  {
+    "id": "n2-57",
+    "bunpou": "〜にすぎない",
+    "romaji": "~ni suginai",
+    "meaning": "Hanyalah ~ / sekadar ~",
+    "usage": "KB / Bentuk Biasa（KS-na / KB tanpa だ） + にすぎない. Menekankan bahwa sesuatu tidak lebih dari sekadar hal kecil atau biasa.",
+    "example": {
+      "jp": "それは単なる噂にすぎない。",
+      "kana": "それは たんなる うわさに すぎない。",
+      "romaji": "Sore wa tannaru uwasa ni suginai.",
+      "id": "Itu hanyalah sekadar rumor belaka."
+    },
+    "quiz": {
+      "question": "私はまだ基礎を学んだ段階____。",
+      "options": [
+        "にすぎない",
+        "にほかならない",
+        "ざるを得ない",
+        "に決まっている"
+      ],
+      "answer": 0,
+      "explanation": "〜にすぎない merendahkan atau membatasi nilai/tingkatan sesuatu ('baru pada tahap dasar saja')."
+    }
+  },
+  {
+    "id": "n2-58",
+    "bunpou": "〜というものだ",
+    "romaji": "~to iu mono da",
+    "meaning": "Itulah yang namanya ~ / memang begitulah ~",
+    "usage": "Bentuk Biasa（KS-na / KB + だ） + というものだ. Menyatakan kesimpulan alami atau penilaian umum atas suatu situasi.",
+    "example": {
+      "jp": "失敗から学ぶことこそ、本当の成長というものだ。",
+      "kana": "しっぱいから まなぶ こと こそ、ほんとうの せいちょう と いう ものだ。",
+      "romaji": "Shippai kara manabu koto koso, hontou no seichou to iu mono da.",
+      "id": "Belajar dari kegagalan itulah yang dinamakan pertumbuhan sejati."
+    },
+    "quiz": {
+      "question": "困った時に助け合うのが友情____。",
+      "options": [
+        "というものだ",
+        "わけにはいかない",
+        "ばかりに",
+        "どころか"
+      ],
+      "answer": 0,
+      "explanation": "〜というものだ menegaskan definisi atau hakikat suatu hal."
+    }
+  },
+  {
+    "id": "n2-59",
+    "bunpou": "〜というものではない",
+    "romaji": "~to iu mono de wa nai",
+    "meaning": "Bukan berarti bahwa ~ / tidak semata-mata ~",
+    "usage": "Bentuk Biasa（KS-na / KB + だ） + というものではない. Menyangkal anggapan sederhana bahwa satu syarat saja sudah cukup.",
+    "example": {
+      "jp": "ただ長生きすれば幸せというものではない。",
+      "kana": "ただ ながいきすれば しあわせ と いう ものでは ない。",
+      "romaji": "Tada nagaiki sureba shiawase to iu mono de wa nai.",
+      "id": "Bukan berarti asal panjang umur saja pasti bahagia."
+    },
+    "quiz": {
+      "question": "値段が高ければ品質が良い____。",
+      "options": [
+        "というものではない",
+        "に相違ない",
+        "に決まっている",
+        "かねない"
+      ],
+      "answer": 0,
+      "explanation": "〜というものではない meluruskan cara pandang yang terlalu menyederhanakan keadaan."
+    }
+  },
+  {
+    "id": "n2-60",
+    "bunpou": "〜ないことには",
+    "romaji": "~nai koto ni wa",
+    "meaning": "Kalau tidak ~ maka tidak bisa ~",
+    "usage": "KK Bentuk Nai / KS-i（〜くない） / KS-na・KB（〜ではない） + ことには. Menjadikan terpenuhinya syarat pertama mutlak sebelum hasil terjadi.",
+    "example": {
+      "jp": "実際に使ってみないことには、使いやすさは分からない。",
+      "kana": "じっさいに つかって みない ことには、つかいやすさは わからない。",
+      "romaji": "Jissai ni tsukatte minai koto ni wa, tsukaiyasusa wa wakaranai.",
+      "id": "Kalau tidak mencoba menggunakannya langsung, kemudahan pakainya tidak akan diketahui."
+    },
+    "quiz": {
+      "question": "本人の話を聞か____、判断できない。",
+      "options": [
+        "ないことには",
+        "ざるを得ない",
+        "ばかりに",
+        "あげく"
+      ],
+      "answer": 0,
+      "explanation": "〜ないことには menyatakan syarat prasyarat yang harus terpenuhi lebih dulu."
+    }
+  },
+  {
+    "id": "n2-61",
+    "bunpou": "〜ことだから",
+    "romaji": "~koto dakara",
+    "meaning": "Karena (mengenal sifat/kebiasaan) ~ maka pasti ~",
+    "usage": "KB + の + ことだから. Membuat perkiraan berdasarkan karakter atau kebiasaan subjek yang sudah dikenal.",
+    "example": {
+      "jp": "真面目な田中さんのことだから、きっと時間通りに来るだろう。",
+      "kana": "まじめな たなかさんの ことだから、きっと じかんどおりに くる だろう。",
+      "romaji": "Majime na Tanaka-san no koto dakara, kitto jikandoori ni kuru darou.",
+      "id": "Karena Tanaka-san orangnya disiplin, dia pasti akan datang tepat waktu."
+    },
+    "quiz": {
+      "question": "ゲーム好きな弟____、週末はずっと部屋にいるはずだ。",
+      "options": [
+        "のことだから",
+        "に反して",
+        "を問わず",
+        "どころか"
+      ],
+      "answer": 0,
+      "explanation": "KB + のことだから dipakai saat menebak perilaku seseorang berdasarkan sifatnya."
+    }
+  },
+  {
+    "id": "n2-62",
+    "bunpou": "〜ことに（感情の強調）",
+    "romaji": "~koto ni",
+    "meaning": "Yang ~ adalah / sungguh ~ bahwa ~",
+    "usage": "KS-i / KS-na（〜な） / KK（〜た） + ことに. Diletakkan di awal kalimat untuk menekankan perasaan pembicara terhadap fakta berikutnya.",
+    "example": {
+      "jp": "嬉しいことに、第一志望の大学に合格した。",
+      "kana": "うれしい ことに、だいいちしぼうの だいがくに ごうかくした。",
+      "romaji": "Ureshii koto ni, daiichi shibou no daigaku ni goukaku shita.",
+      "id": "Yang menggembirakan adalah saya lulus di universitas pilihan pertama."
+    },
+    "quiz": {
+      "question": "残念____、明日のイベントは中止になった。",
+      "options": [
+        "なことに",
+        "のことに",
+        "ことにで",
+        "ことには"
+      ],
+      "answer": 0,
+      "explanation": "KS-na（残念） memakai な sebelum ことに ('yang disayangkan adalah...')."
+    }
+  },
+  {
+    "id": "n2-63",
+    "bunpou": "〜たところで",
+    "romaji": "~ta tokoro de",
+    "meaning": "Sekalipun sudah ~ tetap saja sia-sia / tidak mengubah keadaan",
+    "usage": "KK Bentuk Lampau（〜た） + ところで. Menyatakan bahwa melakukan suatu tindakan pun tidak akan membawa hasil yang diharapkan.",
+    "example": {
+      "jp": "今から急いで走ったところで、終電には間に合わない。",
+      "kana": "いまから いそいで はしった ところで、しゅうでんには まにあわない。",
+      "romaji": "Ima kara isoide hashitta tokoro de, shuuden ni wa maniawanai.",
+      "id": "Sekalipun berlari terburu-buru dari sekarang, tetap tidak akan terkejar kereta terakhir."
+    },
+    "quiz": {
+      "question": "過ぎたことを後悔し____、時間は戻らない。",
+      "options": [
+        "たところで",
+        "たばかりに",
+        "たあげく",
+        "たうえで"
+      ],
+      "answer": 0,
+      "explanation": "〜たところで menunjukkan tindakan yang sia-sia atau tidak berdampak."
+    }
+  },
+  {
+    "id": "n2-64",
+    "bunpou": "〜たうえで",
+    "romaji": "~ta ue de",
+    "meaning": "Setelah terlebih dahulu ~ barulah ~",
+    "usage": "KK Bentuk Lampau（〜た） / KB + の + うえで. Menyatakan langkah kedua diambil setelah menyelesaikan proses pertimbangan/persiapan pertama.",
+    "example": {
+      "jp": "家族とよく相談したうえで、返事をします。",
+      "kana": "かぞくと よく そうだんした うえで、へんじを します。",
+      "romaji": "Kazoku to yoku soudan shita ue de, henji o shimasu.",
+      "id": "Setelah berdiskusi matang dengan keluarga, barulah saya memberi jawaban."
+    },
+    "quiz": {
+      "question": "契約書の内容を確認し____、サインしてください。",
+      "options": [
+        "たうえで",
+        "たところで",
+        "たばかりに",
+        "たものなら"
+      ],
+      "answer": 0,
+      "explanation": "〜たうえで menekankan urutan tindakan yang dilakukan secara hati-hati."
+    }
+  },
+  {
+    "id": "n2-65",
+    "bunpou": "〜うえに",
+    "romaji": "~ue ni",
+    "meaning": "Selain ~, ditambah lagi ~",
+    "usage": "Bentuk Biasa（KS-na: 〜な / KB: 〜の） + うえに. Menambahkan keadaan atau sifat lain yang searah (sama-sama positif atau sama-sama negatif).",
+    "example": {
+      "jp": "この部屋は広い上に、日当たりもとても良い。",
+      "kana": "この へやは ひろい うえに、ひあたりも とても よい。",
+      "romaji": "Kono heya wa hiroi ue ni, hiatari mo totemo yoi.",
+      "id": "Kamar ini selain luas, pencahayaan mataharinya juga sangat bagus."
+    },
+    "quiz": {
+      "question": "道に迷った____、スマホの電池まで切れてしまった。",
+      "options": [
+        "うえに",
+        "うえで",
+        "ところで",
+        "ばかりに"
+      ],
+      "answer": 0,
+      "explanation": "〜うえに dipakai untuk menumpuk fakta atau kejadian yang sejalan."
+    }
+  },
+  {
+    "id": "n2-66",
+    "bunpou": "〜にこたえて",
+    "romaji": "~ni kotaete",
+    "meaning": "Menanggapi / memenuhi (harapan, permintaan, dukungan)",
+    "usage": "KB（期待・要望・声援） + にこたえて / 〜にこたえる + KB. Bertindak untuk memenuhi harapan atau permintaan pihak lain.",
+    "example": {
+      "jp": "ファンの期待にこたえて、選手は見事なプレーを見せた。",
+      "kana": "ファンの きたいに こたえて、せんしゅは みごとな プレーを みせた。",
+      "romaji": "Fan no kitai ni kotaete, senshu wa migoto na puree o miseta.",
+      "id": "Menjawab harapan para penggemar, atlet itu menampilkan permainan gemilang."
+    },
+    "quiz": {
+      "question": "利用者の要望____、新機能を追加した。",
+      "options": [
+        "にこたえて",
+        "に反して",
+        "にかかわらず",
+        "にすぎない"
+      ],
+      "answer": 0,
+      "explanation": "要望にこたえて berarti 'memenuhi permintaan/aspirasi'."
+    }
+  },
+  {
+    "id": "n2-67",
+    "bunpou": "〜に際して",
+    "romaji": "~ni saishite",
+    "meaning": "Pada kesempatan ~ / ketika akan ~ (momen penting)",
+    "usage": "KB / KK Bentuk Kamus + に際して / 〜に際し. Digunakan dalam situasi formal saat memulai acara, perjalanan, atau perubahan besar.",
+    "example": {
+      "jp": "卒業に際して、先生方へ感謝の言葉を述べた。",
+      "kana": "そつぎょうに さいして、せんせいがたへ かんしゃの ことばを のべた。",
+      "romaji": "Sotsugyou ni saishite, senseigata e kansha no kotoba o nobeta.",
+      "id": "Pada momen kelulusan, disampaikan kata-kata terima kasih kepada para guru."
+    },
+    "quiz": {
+      "question": "新店舗のオープン____、記念セールを実施します。",
+      "options": [
+        "に際して",
+        "にほかならない",
+        "にすぎない",
+        "っこない"
+      ],
+      "answer": 0,
+      "explanation": "〜に際して dipakai untuk momen khusus atau peristiwa formal."
+    }
+  },
+  {
+    "id": "n2-68",
+    "bunpou": "〜を問わず",
+    "romaji": "~o towazu",
+    "meaning": "Tanpa memandang ~ / terlepas dari ~",
+    "usage": "KB + を問わず. Menyatakan sesuatu berlaku tanpa membedakan kategori seperti usia, jenis kelamin, atau cuaca.",
+    "example": {
+      "jp": "この公園は昼夜を問わず、多くの人が訪れる。",
+      "kana": "この こうえんは ちゅうやを とわず、おおくの ひとが おとずれる。",
+      "romaji": "Kono kouen wa chuuya o towazu, ooku no hito ga otozureru.",
+      "id": "Taman ini dikunjungi banyak orang tanpa memandang siang maupun malam."
+    },
+    "quiz": {
+      "question": "国籍____、応募することができます。",
+      "options": [
+        "を問わず",
+        "をもとに",
+        "に沿って",
+        "にこたえて"
+      ],
+      "answer": 0,
+      "explanation": "〜を問わず berarti 'tanpa mempersoalkan/membedakan ~'."
+    }
+  },
+  {
+    "id": "n2-69",
+    "bunpou": "〜を契機に（〜を契機として）",
+    "romaji": "~o keiki ni",
+    "meaning": "Menjadikan ~ sebagai titik balik / momentum ~",
+    "usage": "KB + を契機に（して・として）. Gaya formal dari 〜をきっかけに untuk peristiwa penting yang memicu perubahan.",
+    "example": {
+      "jp": "東京オリンピックを契機に、交通網が整備された。",
+      "kana": "とうきょうオリンピックを けいきに、こうつうもうが せいびされた。",
+      "romaji": "Toukyou Orinpikku o keiki ni, koutsuumou ga seibi sareta.",
+      "id": "Menjadikan Olimpiade Tokyo sebagai momentum, jaringan transportasi pun ditata."
+    },
+    "quiz": {
+      "question": "災害____、防災意識が大きく高まった。",
+      "options": [
+        "を契機に",
+        "にすぎない",
+        "かねない",
+        "っこない"
+      ],
+      "answer": 0,
+      "explanation": "〜を契機に menunjukkan peristiwa besar yang menjadi awal perubahan."
+    }
+  },
+  {
+    "id": "n2-70",
+    "bunpou": "〜を問わず / 〜はともかく（〜はともかくとして）",
+    "romaji": "~wa tomokaku (to shite)",
+    "meaning": "Terlepas dari soal ~ (kesampingkan dulu) / yang jelas ~",
+    "usage": "KB + はともかく（として）. Mengesampingkan penilaian pada hal pertama untuk menyoroti poin utama berikutnya.",
+    "example": {
+      "jp": "値段はともかく、デザインがとても気に入った。",
+      "kana": "ねだんは ともかく、デザインが とても きにいった。",
+      "romaji": "Nedan wa tomokaku, dezain ga totemo ki ni itta.",
+      "id": "Soal harga dikesampingkan dulu, desainnya sangat saya sukai."
+    },
+    "quiz": {
+      "question": "勝敗____、全力を尽くすことが大切だ。",
+      "options": [
+        "はともかく",
+        "にほかならない",
+        "ざるを得ない",
+        "ばかりに"
+      ],
+      "answer": 0,
+      "explanation": "〜はともかく berarti mengesampingkan dulu aspek tersebut."
+    }
+  },
+  {
+    "id": "n2-71",
+    "bunpou": "〜はもちろん（〜はもちろんのこと）",
+    "romaji": "~wa mochiron (no koto)",
+    "meaning": "~ tentu saja, bahkan ~ juga",
+    "usage": "KB + はもちろん（のこと）〜も・まで. Menyebutkan hal yang sudah jelas berlaku lalu menambahkan cakupan yang lebih luas.",
+    "example": {
+      "jp": "彼は英語はもちろん、中国語や韓国語も話せる。",
+      "kana": "かれは えいごは もちろん、ちゅうごくごや かんこくごも はなせる。",
+      "romaji": "Kare wa eigo wa mochiron, Chuugokugo ya Kankokugo mo hanaseru.",
+      "id": "Dia bahasa Inggris tentu saja bisa, bahkan bahasa Mandarin dan Korea pun bisa berbicara."
+    },
+    "quiz": {
+      "question": "平日は____、週末も予約でいっぱいだ。",
+      "options": [
+        "もちろん",
+        "ばかりに",
+        "あげく",
+        "かねる"
+      ],
+      "answer": 0,
+      "explanation": "〜はもちろん〜も berarti 'tidak hanya ~ tentu saja, bahkan ~ juga'."
+    }
+  },
+  {
+    "id": "n2-72",
+    "bunpou": "〜のみならず",
+    "romaji": "~nomi narazu",
+    "meaning": "Tidak hanya ~, melainkan juga ~ (gaya tulis/formal)",
+    "usage": "KB / Bentuk Biasa（KS-na / KB tanpa だ） + のみならず. Padanan formal dari 〜だけでなく〜も.",
+    "example": {
+      "jp": "この問題は国内のみならず、海外でも注目されている。",
+      "kana": "この もんだいは こくない のみならず、かいがいでも ちゅうもくされて いる。",
+      "romaji": "Kono mondai wa kokunai nomi narazu, kaigai demo chuumoku sarete iru.",
+      "id": "Masalah ini tidak hanya mendapat perhatian di dalam negeri, melainkan juga di luar negeri."
+    },
+    "quiz": {
+      "question": "学生____、社会人にも役立つ講座だ。",
+      "options": [
+        "のみならず",
+        "にすぎない",
+        "っこない",
+        "かねない"
+      ],
+      "answer": 0,
+      "explanation": "〜のみならず menghubungkan dua lingkup yang sama-sama tercakup."
+    }
+  },
+  {
+    "id": "n2-73",
+    "bunpou": "〜に限り / 〜に限って",
+    "romaji": "~ni kagiri / ~ni kagitte",
+    "meaning": "Khusus pada ~ / justru di saat ~",
+    "usage": "KB + に限り / に限って. Menunjukkan pengecualian khusus atau kejadian apes yang justru muncul di saat penting.",
+    "example": {
+      "jp": "本日限りの特別価格でご提供します。",
+      "kana": "ほんじつ かぎりの とくべつかかくで ごていきょうします。",
+      "romaji": "Honjitsu kagiri no tokubetsu kakaku de goteikyou shimasu.",
+      "id": "Kami tawarkan dengan harga spesial khusus hari ini saja."
+    },
+    "quiz": {
+      "question": "傘を持っていない日____、急に雨が降る。",
+      "options": [
+        "に限って",
+        "にわたって",
+        "にかけては",
+        "に沿って"
+      ],
+      "answer": 0,
+      "explanation": "〜に限って dipakai ketika hal tidak menyenangkan justru terjadi pada waktu tertentu."
+    }
+  },
+  {
+    "id": "n2-74",
+    "bunpou": "〜とは限らない",
+    "romaji": "~to wa kagiranai",
+    "meaning": "Tidak selalu ~ / belum tentu ~",
+    "usage": "Bentuk Biasa + とは限らない. Menyangkal generalisasi bahwa semua kasus selalu berujung sama.",
+    "example": {
+      "jp": "有名な店が必ずしもおいしいとは限らない。",
+      "kana": "ゆうめいな みせが かならずしも おいしい とは かぎらない。",
+      "romaji": "Yuumei na mise ga kanarazushimo oishii to wa kagiranai.",
+      "id": "Restoran terkenal belum tentu selalu enak."
+    },
+    "quiz": {
+      "question": "努力すれば誰でも成功する____。",
+      "options": [
+        "とは限らない",
+        "に相違ない",
+        "に決まっている",
+        "にほかならない"
+      ],
+      "answer": 0,
+      "explanation": "〜とは限らない menunjukkan bahwa suatu hal tidak berlaku mutlak 100%."
+    }
+  },
+  {
+    "id": "n2-75",
+    "bunpou": "〜に先立ち / 〜に先立って",
+    "romaji": "~ni sakidachi / ~ni sakidatatte",
+    "meaning": "Mendahului ~ / sebelum dimulainya ~",
+    "usage": "KB + に先立ち / に先立って. Menyatakan tindakan persiapan atau pengumuman yang dilakukan sebelum acara utama.",
+    "example": {
+      "jp": "会議の開始に先立ち、資料が配布された。",
+      "kana": "かいぎの かいしに さきだち、しりょうが はいふされた。",
+      "romaji": "Kaigi no kaishi ni sakidachi, shiryou ga haifu sareta.",
+      "id": "Mendahului dimulainya rapat, materi dibagikan terlebih dahulu."
+    },
+    "quiz": {
+      "question": "映画の公開____、試写会が行われた。",
+      "options": [
+        "に先立って",
+        "に反して",
+        "にすぎない",
+        "かねない"
+      ],
+      "answer": 0,
+      "explanation": "〜に先立って menunjukkan kegiatan yang mendahului peristiwa utama."
+    }
+  },
+  {
+    "id": "n2-76",
+    "bunpou": "〜に代わって / 〜に代わり",
+    "romaji": "~ni kawatte / ~ni kawari",
+    "meaning": "Menggantikan ~ / atas nama ~",
+    "usage": "KB + に代わって / に代わり. Menggantikan peran, posisi, atau fungsi orang/benda lain.",
+    "example": {
+      "jp": "体調不良の部長に代わって、私が挨拶しました。",
+      "kana": "たいちょうふりょうの ぶちょうに かわって、わたしが あいさつしました。",
+      "romaji": "Taichou furyou no buchou ni kawatte, watashi ga aisatsu shimasu/shimashita.",
+      "id": "Menggantikan kepala bagian yang kurang sehat, saya menyampaikan sambutan."
+    },
+    "quiz": {
+      "question": "最近は現金____、キャッシュレス決済が増えている。",
+      "options": [
+        "に代わって",
+        "にこたえて",
+        "に際して",
+        "にほかならない"
+      ],
+      "answer": 0,
+      "explanation": "〜に代わって menyatakan pergeseran atau penggantian dari hal lama ke hal baru."
+    }
+  },
+  {
+    "id": "n2-77",
+    "bunpou": "〜を込めて",
+    "romaji": "~o komete",
+    "meaning": "Dengan penuh (perasaan / doa / harapan) ~",
+    "usage": "KB（感謝・愛・願い・心） + を込めて. Menunjukkan suatu tindakan dilakukan dengan mencurahkan perasaan tertentu.",
+    "example": {
+      "jp": "感謝の気持ちを込めて、手紙を書いた。",
+      "kana": "かんしゃの きもちを こめて、てがみを かいた。",
+      "romaji": "Kansha no kimochi o komete, tegami o kaita.",
+      "id": "Dengan penuh rasa terima kasih, saya menulis surat."
+    },
+    "quiz": {
+      "question": "平和への願い____、鐘を鳴らした。",
+      "options": [
+        "を込めて",
+        "を問わず",
+        "を契機に",
+        "をもとに"
+      ],
+      "answer": 0,
+      "explanation": "願いを込めて berarti 'dengan mencurahkan harapan/doa'."
+    }
+  },
+  {
+    "id": "n2-78",
+    "bunpou": "〜をはじめ（〜をはじめとする）",
+    "romaji": "~o hajime (to suru)",
+    "meaning": "Dimulai dari ~ sebagai contoh utama serta yang lainnya",
+    "usage": "KB + をはじめ / をはじめとして / をはじめとする + KB. Menyebutkan satu perwakilan paling menonjol di antara kelompok serupa.",
+    "example": {
+      "jp": "京都をはじめとする古都には、多くの観光客が訪れる。",
+      "kana": "きょうとを はじめとする ことには、おおくの かんこうきゃくが おとずれる。",
+      "romaji": "Kyouto o hajime to suru koto ni wa, ooku no kankoukyaku ga otozureru.",
+      "id": "Kota-kota tua yang dimulai dari Kyoto dikunjungi banyak wisatawan."
+    },
+    "quiz": {
+      "question": "東京____、大都市では交通網が発達している。",
+      "options": [
+        "をはじめ",
+        "にすぎない",
+        "かねない",
+        "っこない"
+      ],
+      "answer": 0,
+      "explanation": "〜をはじめ menyebutkan contoh utama dari suatu kategori."
+    }
+  },
+  {
+    "id": "n2-79",
+    "bunpou": "〜どころではない",
+    "romaji": "~dokoro de wa nai",
+    "meaning": "Jangankan sempat ~ / bukan waktunya untuk ~",
+    "usage": "KB / KK Bentuk Kamus / 〜ている + どころではない. Menyatakan kondisi sibuk, darurat, atau sulit sehingga mustahil melakukan hal yang disebut.",
+    "example": {
+      "jp": "仕事が忙しすぎて、旅行どころではない。",
+      "kana": "しごとが いそがしすぎて、りょこう どころでは ない。",
+      "romaji": "Shigoto ga isogashisugite, ryokou dokoro de wa nai.",
+      "id": "Pekerjaan terlalu sibuk, jangankan sempat berwisata (sama sekali tidak memungkinkan)."
+    },
+    "quiz": {
+      "question": "風邪で熱が高くて、遊ぶ____。",
+      "options": [
+        "どころではない",
+        "にほかならない",
+        "に相違ない",
+        "に決まっている"
+      ],
+      "answer": 0,
+      "explanation": "〜どころではない menggambarkan situasi yang membuat sesuatu tidak mungkin dilakukan."
+    }
+  },
+  {
+    "id": "n2-80",
+    "bunpou": "〜たばかりに / 〜てばかりはいられない",
+    "romaji": "~te bakari wa irarenai",
+    "meaning": "Tidak bisa terus-terusan hanya ~ saja",
+    "usage": "KK Bentuk-TE + ばかりはいられない. Menyadari bahwa seseorang harus segera bertindak dan tidak bisa terus berdiam diri/melakukan hal yang sama.",
+    "example": {
+      "jp": "試験が近いので、遊んでばかりはいられない。",
+      "kana": "しけんが ちかいので、あそんで ばかりは いられない。",
+      "romaji": "Shiken ga chikai node, asonde bakari wa irarenai.",
+      "id": "Karena ujian sudah dekat, tidak bisa terus-terusan bermain saja."
+    },
+    "quiz": {
+      "question": "いつまでも落ち込んで____、前を向こう。",
+      "options": [
+        "ばかりはいられない",
+        "にすぎない",
+        "かねない",
+        "っこない"
+      ],
+      "answer": 0,
+      "explanation": "〜てばかりはいられない mengungkapkan tekad untuk berhenti berlarut-larut."
+    }
+  }
+]

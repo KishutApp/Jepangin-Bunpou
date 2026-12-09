@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "n5-1",
+    "bunpou": "〜は〜です",
+    "romaji": "~wa ~desu",
+    "meaning": "~ adalah ~ (kalimat nominal sopan)",
+    "usage": "KB1 は KB2 です. Menetapkan identitas, status, atau sifat dasar subjek.",
+    "example": {
+      "jp": "私は学生です。",
+      "kana": "わたしは がくせいです。",
+      "romaji": "Watashi wa gakusei desu.",
+      "id": "Saya adalah pelajar/mahasiswa."
+    },
+    "quiz": {
+      "question": "Lengkapi kalimat berikut: 田中さん____先生です。",
+      "options": [
+        "は",
+        "を",
+        "に",
+        "で"
+      ],
+      "answer": 0,
+      "explanation": "Partikel は menandai topik kalimat utama."
+    }
+  },
+  {
+    "id": "n5-2",
+    "bunpou": "〜じゃありません / 〜ではありません",
+    "romaji": "~ja arimasen / ~de wa arimasen",
+    "meaning": "Bukan ~ (bentuk negatif sopan)",
+    "usage": "KB は KB じゃありません / ではありません. Menyatakan penyangkalan terhadap identitas atau status.",
+    "example": {
+      "jp": "これは本じゃありません。",
+      "kana": "これは ほん じゃありません。",
+      "romaji": "Kore wa hon ja arimasen.",
+      "id": "Ini bukan buku."
+    },
+    "quiz": {
+      "question": "彼は社員____。",
+      "options": [
+        "じゃありません",
+        "でした",
+        "ます",
+        "いです"
+      ],
+      "answer": 0,
+      "explanation": "〜じゃありません adalah bentuk negatif sopan untuk kata benda."
+    }
+  },
+  {
+    "id": "n5-3",
+    "bunpou": "〜か（疑問文）",
+    "romaji": "~ka",
+    "meaning": "Apakah ~? / ~ kah?",
+    "usage": "Kalimat + か. Mengubah pernyataan menjadi kalimat tanya.",
+    "example": {
+      "jp": "お元気ですか。",
+      "kana": "おげんきですか。",
+      "romaji": "Ogenki desu ka.",
+      "id": "Apakah Anda sehat / apa kabar?"
+    },
+    "quiz": {
+      "question": "これはあなたの傘です____？",
+      "options": [
+        "か",
+        "よ",
+        "ね",
+        "を"
+      ],
+      "answer": 0,
+      "explanation": "Partikel か di akhir kalimat menandai pertanyaan."
+    }
+  },
+  {
+    "id": "n5-4",
+    "bunpou": "〜の（所有・所属）",
+    "romaji": "~no",
+    "meaning": "Milik ~ / tentang ~ / asal ~",
+    "usage": "KB1 の KB2. Menghubungkan dua kata benda untuk menunjukkan kepemilikan, kategori, atau asal.",
+    "example": {
+      "jp": "これは私のカバンです。",
+      "kana": "これは わたしの カバンです。",
+      "romaji": "Kore wa watashi no kaban desu.",
+      "id": "Ini adalah tas milik saya."
+    },
+    "quiz": {
+      "question": "日本語____本を買いました。",
+      "options": [
+        "の",
+        "は",
+        "が",
+        "を"
+      ],
+      "answer": 0,
+      "explanation": "日本語の本 berarti 'buku bahasa Jepang'."
+    }
+  },
+  {
+    "id": "n5-5",
+    "bunpou": "これ・それ・あれ",
+    "romaji": "kore / sore / are",
+    "meaning": "Ini / itu (dekat lawan bicara) / itu (jauh dari keduanya)",
+    "usage": "これ・それ・あれ は KB です. Kata tunjuk benda yang berdiri sendiri tanpa diikuti kata benda.",
+    "example": {
+      "jp": "それは何ですか。",
+      "kana": "それは なんですか。",
+      "romaji": "Sore wa nan desu ka.",
+      "id": "Itu apa?"
+    },
+    "quiz": {
+      "question": "手元にある物を指すときは、どれを使いますか？",
+      "options": [
+        "これ",
+        "それ",
+        "あれ",
+        "そこ"
+      ],
+      "answer": 0,
+      "explanation": "これ dipakai untuk benda yang berada dekat dengan pembicara."
+    }
+  },
+  {
+    "id": "n5-6",
+    "bunpou": "この・その・あの",
+    "romaji": "kono / sono / ano",
+    "meaning": "~ ini / ~ itu (dekat lawan bicara) / ~ itu (jauh)",
+    "usage": "この・その・あの + KB. Kata tunjuk yang harus diikuti langsung oleh kata benda.",
+    "example": {
+      "jp": "この時計は高いです。",
+      "kana": "この とけいは たかいです。",
+      "romaji": "Kono tokei wa takai desu.",
+      "id": "Jam tangan ini mahal."
+    },
+    "quiz": {
+      "question": "____人はだれですか。",
+      "options": [
+        "あの",
+        "あれ",
+        "これ",
+        "ここ"
+      ],
+      "answer": 0,
+      "explanation": "Di depan kata benda 人 (orang), digunakan kata tunjuk あの."
+    }
+  },
+  {
+    "id": "n5-7",
+    "bunpou": "ここ・そこ・あそこ",
+    "romaji": "koko / soko / asoko",
+    "meaning": "Di sini / di situ / di sana",
+    "usage": "ここ・そこ・あそこ は KB（場所）です. Menunjukkan lokasi atau tempat.",
+    "example": {
+      "jp": "トイレはあそこです。",
+      "kana": "トイレは あそこです。",
+      "romaji": "Toire wa asoko desu.",
+      "id": "Toilet ada di sana."
+    },
+    "quiz": {
+      "question": "駅は____ですか。",
+      "options": [
+        "どこ",
+        "だれ",
+        "なに",
+        "いつ"
+      ],
+      "answer": 0,
+      "explanation": "どこ menanyakan lokasi atau tempat."
+    }
+  },
+  {
+    "id": "n5-8",
+    "bunpou": "〜に（時間・存在・目的地）",
+    "romaji": "~ni",
+    "meaning": "Pada (waktu) / di (keberadaan) / ke (tujuan)",
+    "usage": "KB + に. Menunjukkan titik waktu tertentu, tempat keberadaan dengan ある/いる, atau arah tujuan.",
+    "example": {
+      "jp": "毎朝7時に起きます。",
+      "kana": "まいあさ しちじに おきます。",
+      "romaji": "Maiasa shichiji ni okimasu.",
+      "id": "Setiap pagi saya bangun jam 7."
+    },
+    "quiz": {
+      "question": "机の上____本があります。",
+      "options": [
+        "に",
+        "を",
+        "と",
+        "から"
+      ],
+      "answer": 0,
+      "explanation": "Partikel に menunjukkan tempat keberadaan benda dengan あります."
+    }
+  },
+  {
+    "id": "n5-9",
+    "bunpou": "〜へ（方向）",
+    "romaji": "~e",
+    "meaning": "Ke arah ~ / menuju ~",
+    "usage": "KB（場所） + へ + 行く・来る・帰る. Menunjukkan arah pergerakan menuju suatu tempat.",
+    "example": {
+      "jp": "明日、学校へ行きます。",
+      "kana": "あした、がっこうへ いきます。",
+      "romaji": "Ashita, gakkou e ikimasu.",
+      "id": "Besok saya pergi ke sekolah."
+    },
+    "quiz": {
+      "question": "東京____行きます。",
+      "options": [
+        "へ",
+        "で",
+        "と",
+        "より"
+      ],
+      "answer": 0,
+      "explanation": "Partikel へ menandai arah tujuan perjalanan."
+    }
+  },
+  {
+    "id": "n5-10",
+    "bunpou": "〜を（目的語・通過）",
+    "romaji": "~o",
+    "meaning": "Menandai objek langsung tindakan / tempat yang dilalui",
+    "usage": "KB + を + KK Transitif. Menunjukkan sasaran langsung suatu perbuatan.",
+    "example": {
+      "jp": "パンを食べます。",
+      "kana": "パンを たべます。",
+      "romaji": "Pan o tabemasu.",
+      "id": "Saya makan roti."
+    },
+    "quiz": {
+      "question": "毎日、水____飲みます。",
+      "options": [
+        "を",
+        "は",
+        "に",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "Partikel を menandai objek yang diminum (水)."
+    }
+  },
+  {
+    "id": "n5-11",
+    "bunpou": "〜で（場所・手段・材料）",
+    "romaji": "~de",
+    "meaning": "Di (tempat aktivitas) / dengan (alat/kendaraan)",
+    "usage": "KB + で. Menunjukkan lokasi berlangsungnya kegiatan atau alat/transportasi yang dipakai.",
+    "example": {
+      "jp": "電車で会社へ行きます。",
+      "kana": "でんしゃで かいしゃへ いきます。",
+      "romaji": "Densha de kaisha e ikimasu.",
+      "id": "Saya pergi ke kantor dengan kereta."
+    },
+    "quiz": {
+      "question": "図書館____勉強します。",
+      "options": [
+        "で",
+        "に",
+        "へ",
+        "と"
+      ],
+      "answer": 0,
+      "explanation": "Partikel で menandai tempat terjadinya aktivitas (勉強する)."
+    }
+  },
+  {
+    "id": "n5-12",
+    "bunpou": "〜と（同伴・並列）",
+    "romaji": "~to",
+    "meaning": "Bersama ~ / dan ~",
+    "usage": "KB1 と KB2. Menghubungkan kata benda secara setara ('dan') atau menyatakan melakukan aktivitas bersama orang lain ('bersama').",
+    "example": {
+      "jp": "友達と映画を見ました。",
+      "kana": "ともだちと えいがを みました。",
+      "romaji": "Tomodachi to eiga o mimashita.",
+      "id": "Saya menonton film bersama teman."
+    },
+    "quiz": {
+      "question": "リンゴ____バナナを買いました。",
+      "options": [
+        "と",
+        "で",
+        "に",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "Partikel と menghubungkan dua kata benda (apel dan pisang)."
+    }
+  },
+  {
+    "id": "n5-13",
+    "bunpou": "〜から〜まで",
+    "romaji": "~kara ~made",
+    "meaning": "Dari ~ sampai ~",
+    "usage": "KB + から + KB + まで. Menunjukkan batas awal dan batas akhir waktu, tempat, atau rentang.",
+    "example": {
+      "jp": "9時から5時まで働きます。",
+      "kana": "くじから ごじまで はたらきます。",
+      "romaji": "Kuji kara goji made hatarakimasu.",
+      "id": "Saya bekerja dari jam 9 sampai jam 5."
+    },
+    "quiz": {
+      "question": "家____駅まで歩きます。",
+      "options": [
+        "から",
+        "と",
+        "で",
+        "を"
+      ],
+      "answer": 0,
+      "explanation": "から menandai titik awal ('dari rumah')."
+    }
+  },
+  {
+    "id": "n5-14",
+    "bunpou": "〜があります / 〜がいます",
+    "romaji": "~ga arimasu / ~ga imasu",
+    "meaning": "Ada ~ (benda mati/tumbuhan untuk あります; makhluk hidup untuk います)",
+    "usage": "KB（場所） に KB（モノ/ヒト・動物） が あります・います. Menyatakan keberadaan sesuatu.",
+    "example": {
+      "jp": "部屋に猫がいます。",
+      "kana": "へやに ねこが います。",
+      "romaji": "Heya ni neko ga imasu.",
+      "id": "Di kamar ada kucing."
+    },
+    "quiz": {
+      "question": "教室に机と椅子が____。",
+      "options": [
+        "あります",
+        "います",
+        "いきます",
+        "きます"
+      ],
+      "answer": 0,
+      "explanation": "Meja dan kursi adalah benda mati sehingga memakai あります."
+    }
+  },
+  {
+    "id": "n5-15",
+    "bunpou": "〜ませんか（誘い）",
+    "romaji": "~masen ka",
+    "meaning": "Bagaimana kalau ~? / maukah ~? (ajakan sopan)",
+    "usage": "KK Bentuk Masen + か. Mengajak orang lain melakukan sesuatu bersama secara sopan.",
+    "example": {
+      "jp": "一緒に昼ご飯を食べませんか。",
+      "kana": "いっしょに ひるごはんを たべませんか。",
+      "romaji": "Issho ni hirugohan o tabemasen ka.",
+      "id": "Bagaimana kalau makan siang bersama?"
+    },
+    "quiz": {
+      "question": "週末、海へ行き____？",
+      "options": [
+        "ませんか",
+        "ましたか",
+        "ませんでした",
+        "ています"
+      ],
+      "answer": 0,
+      "explanation": "〜ませんか dipakai untuk mengajak secara sopan."
+    }
+  },
+  {
+    "id": "n5-16",
+    "bunpou": "〜ましょう（誘い・提案）",
+    "romaji": "~mashou",
+    "meaning": "Mari ~ / ayo ~",
+    "usage": "KK Bentuk Mashou. Mengajak melakukan sesuatu bersama atau menawarkan bantuan.",
+    "example": {
+      "jp": "ちょっと休みましょう。",
+      "kana": "ちょっと やすみましょう。",
+      "romaji": "Chotto yasumimashou.",
+      "id": "Mari istirahat sebentar."
+    },
+    "quiz": {
+      "question": "そろそろ始め____。",
+      "options": [
+        "ましょう",
+        "ませんでした",
+        "ないで",
+        "なくて"
+      ],
+      "answer": 0,
+      "explanation": "始めましょう berarti 'mari kita mulai'."
+    }
+  },
+  {
+    "id": "n5-17",
+    "bunpou": "〜てください（依頼）",
+    "romaji": "~te kudasai",
+    "meaning": "Tolong ~ / silakan ~",
+    "usage": "KK Bentuk-TE + ください. Meminta atau menyilakan seseorang melakukan sesuatu secara sopan.",
+    "example": {
+      "jp": "ここに名前を書いてください。",
+      "kana": "ここに なまえを かいて ください。",
+      "romaji": "Koko ni namae o kaite kudasai.",
+      "id": "Tolong tulis nama di sini."
+    },
+    "quiz": {
+      "question": "窓を開け____。",
+      "options": [
+        "てください",
+        "てもいいです",
+        "てはいけません",
+        "ていました"
+      ],
+      "answer": 0,
+      "explanation": "開ける → 開けて + ください berarti 'tolong buka jendelanya'."
+    }
+  },
+  {
+    "id": "n5-18",
+    "bunpou": "〜てもいいですか（許可）",
+    "romaji": "~temo ii desu ka",
+    "meaning": "Apakah boleh ~?",
+    "usage": "KK Bentuk-TE + もいいですか. Meminta izin untuk melakukan suatu tindakan.",
+    "example": {
+      "jp": "ペンを借りてもいいですか。",
+      "kana": "ペンを かりても いいですか。",
+      "romaji": "Pen o karitemo ii desu ka.",
+      "id": "Apakah boleh meminjam pulpen?"
+    },
+    "quiz": {
+      "question": "座っ____ですか？",
+      "options": [
+        "てもいい",
+        "てはいけません",
+        "てみました",
+        "ておきます"
+      ],
+      "answer": 0,
+      "explanation": "座ってもいいですか menanyakan izin untuk duduk."
+    }
+  },
+  {
+    "id": "n5-19",
+    "bunpou": "〜てはいけません（禁止）",
+    "romaji": "~te wa ikemasen",
+    "meaning": "Tidak boleh ~ / dilarang ~",
+    "usage": "KK Bentuk-TE + はいけません. Menyatakan larangan atau aturan yang tidak boleh dilakukan.",
+    "example": {
+      "jp": "ここでタバコを吸ってはいけません。",
+      "kana": "ここで タバコを すっては いけません。",
+      "romaji": "Koko de tabako o sutte wa ikemasen.",
+      "id": "Di sini dilarang merokok."
+    },
+    "quiz": {
+      "question": "教室でスマホを使っ____。",
+      "options": [
+        "てはいけません",
+        "てもいいです",
+        "てみます",
+        "ておきます"
+      ],
+      "answer": 0,
+      "explanation": "〜てはいけません menyatakan larangan."
+    }
+  },
+  {
+    "id": "n5-20",
+    "bunpou": "〜ている（進行・状態）",
+    "romaji": "~te iru",
+    "meaning": "Sedang ~ / berada dalam kondisi ~",
+    "usage": "KK Bentuk-TE + います. Menyatakan aksi yang sedang berlangsung atau kondisi yang bertahan.",
+    "example": {
+      "jp": "今、日本語を勉強しています。",
+      "kana": "いま、にほんごを べんきょうして います。",
+      "romaji": "Ima, nihongo o benkyou shite imasu.",
+      "id": "Sekarang saya sedang belajar bahasa Jepang."
+    },
+    "quiz": {
+      "question": "田中さんは今、電話をしてい____。",
+      "options": [
+        "ます",
+        "ません",
+        "ました",
+        "ましょう"
+      ],
+      "answer": 0,
+      "explanation": "電話をしています berarti 'sedang menelepon'."
+    }
+  },
+  {
+    "id": "n5-21",
+    "bunpou": "〜てから（順序）",
+    "romaji": "~te kara",
+    "meaning": "Setelah ~",
+    "usage": "KK Bentuk-TE + から. Menunjukkan urutan kejadian di mana aksi berikutnya dilakukan setelah aksi pertama selesai.",
+    "example": {
+      "jp": "シャワーを浴びてから、寝ます。",
+      "kana": "シャワーを あびてから、ねます。",
+      "romaji": "Shawaa o abite kara, nemasu.",
+      "id": "Setelah mandi shower, saya tidur."
+    },
+    "quiz": {
+      "question": "手を洗っ____、ご飯を食べます。",
+      "options": [
+        "てから",
+        "ながら",
+        "ても",
+        "ので"
+      ],
+      "answer": 0,
+      "explanation": "手を洗ってから berarti 'setelah mencuci tangan'."
+    }
+  },
+  {
+    "id": "n5-22",
+    "bunpou": "〜が（逆接・接続）",
+    "romaji": "~ga",
+    "meaning": "Tetapi ~ / namun ~",
+    "usage": "Kalimat 1 が、Kalimat 2. Menghubungkan dua klausa yang bertentangan atau menjadi pengantar kalimat berikutnya.",
+    "example": {
+      "jp": "この部屋は狭いですが、きれいです。",
+      "kana": "この へやは せまいですが、きれいです。",
+      "romaji": "Kono heya wa semai desu ga, kirei desu.",
+      "id": "Kamar ini sempit, tetapi bersih."
+    },
+    "quiz": {
+      "question": "日本語は少し難しいです____、おもしろいです。",
+      "options": [
+        "が",
+        "を",
+        "に",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "Partikel が menghubungkan pernyataan yang kontras ('sulit, tetapi menarik')."
+    }
+  },
+  {
+    "id": "n5-23",
+    "bunpou": "〜から（理由）",
+    "romaji": "~kara",
+    "meaning": "Karena ~ / sebab ~",
+    "usage": "Kalimat alasan + から. Menyatakan alasan atau penyebab sebelum pernyataan hasil.",
+    "example": {
+      "jp": "時間がないですから、タクシーで行きます。",
+      "kana": "じかんが ないですから、タクシーで いきます。",
+      "romaji": "Jikan ga nai desu kara, takushii de ikimasu.",
+      "id": "Karena tidak ada waktu, saya pergi naik taksi."
+    },
+    "quiz": {
+      "question": "暑い____、窓を開けます。",
+      "options": [
+        "から",
+        "まで",
+        "と",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "暑いから berarti 'karena panas'."
+    }
+  },
+  {
+    "id": "n5-24",
+    "bunpou": "〜より〜ほうが〜（比較）",
+    "romaji": "~yori ~hou ga",
+    "meaning": "~ lebih ~ daripada ~",
+    "usage": "KB1 より KB2 のほうが KS です. Membandingkan dua hal dengan menyatakan bahwa KB2 lebih unggul pada sifat tertentu.",
+    "example": {
+      "jp": "電車よりバスのほうが安いです。",
+      "kana": "でんしゃより バスの ほうが やすいです。",
+      "romaji": "Densha yori basu no hou ga yasui desu.",
+      "id": "Bus lebih murah daripada kereta."
+    },
+    "quiz": {
+      "question": "りんご____みかんのほうが好きです。",
+      "options": [
+        "より",
+        "から",
+        "まで",
+        "で"
+      ],
+      "answer": 0,
+      "explanation": "〜より〜のほうが dipakai untuk membandingkan dua pilihan."
+    }
+  },
+  {
+    "id": "n5-25",
+    "bunpou": "〜が一番〜（最上級）",
+    "romaji": "~ga ichiban",
+    "meaning": "Paling ~ di antara semua",
+    "usage": "KB / グループの中で + 〜が一番 + KS です. Menyatakan tingkat paling tinggi atau paling disukai.",
+    "example": {
+      "jp": "季節の中で、春が一番好きです。",
+      "kana": "きせつの なかで、はるが いちばん すきです。",
+      "romaji": "Kisetsu no naka de, haru ga ichiban suki desu.",
+      "id": "Di antara musim-musim, saya paling suka musim semi."
+    },
+    "quiz": {
+      "question": "このクラスで、だれ____一番背が高いですか？",
+      "options": [
+        "が",
+        "を",
+        "に",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "だれが一番〜 menanyakan siapa yang paling ~."
+    }
+  },
+  {
+    "id": "n5-26",
+    "bunpou": "〜たいです（希望）",
+    "romaji": "~tai desu",
+    "meaning": "Ingin ~ / mau ~",
+    "usage": "KK Bentuk Masu（hapus ます） + たいです. Menyatakan keinginan pribadi untuk melakukan sesuatu.",
+    "example": {
+      "jp": "日本へ旅行に行きたいです。",
+      "kana": "にほんへ りょこうに いきたいです。",
+      "romaji": "Nihon e ryokou ni ikitai desu.",
+      "id": "Saya ingin pergi berwisata ke Jepang."
+    },
+    "quiz": {
+      "question": "おいしいラーメンを食べ____。",
+      "options": [
+        "たいです",
+        "ませんでした",
+        "ましょう",
+        "てください"
+      ],
+      "answer": 0,
+      "explanation": "食べる → 食べ + たいです berarti 'ingin makan'."
+    }
+  },
+  {
+    "id": "n5-27",
+    "bunpou": "〜が好きです / 〜が嫌いです",
+    "romaji": "~ga suki desu / ~ga kirai desu",
+    "meaning": "Suka ~ / tidak suka (benci) ~",
+    "usage": "KB が 好きです / 嫌いです. Menyatakan rasa suka atau tidak suka terhadap benda, aktivitas, atau hal tertentu.",
+    "example": {
+      "jp": "私は音楽が好きです。",
+      "kana": "わたしは おんがくが すきです。",
+      "romaji": "Watashi wa ongaku ga suki desu.",
+      "id": "Saya suka musik."
+    },
+    "quiz": {
+      "question": "辛い食べ物____好きじゃありません。",
+      "options": [
+        "は",
+        "を",
+        "へ",
+        "と"
+      ],
+      "answer": 0,
+      "explanation": "Dalam kalimat negatif 好きじゃありません, sering memakai は (辛い食べ物は好きじゃありません)."
+    }
+  },
+  {
+    "id": "n5-28",
+    "bunpou": "〜上手です / 〜下手です",
+    "romaji": "~ga jouzu desu / ~ga heta desu",
+    "meaning": "Pandai/mahir ~ / kurang pandai ~",
+    "usage": "KB が 上手です / 下手です. Menilai tingkat keterampilan terhadap suatu bidang atau aktivitas.",
+    "example": {
+      "jp": "鈴木さんは料理が上手です。",
+      "kana": "すずきさんは りょうりが じょうずです。",
+      "romaji": "Suzuki-san wa ryouri ga jouzu desu.",
+      "id": "Saudara Suzuki pandai memasak."
+    },
+    "quiz": {
+      "question": "私は絵を描くのが____。",
+      "options": [
+        "下手です",
+        "高いです",
+        "広いです",
+        "古いです"
+      ],
+      "answer": 0,
+      "explanation": "下手です menyatakan kurang mahir atau belum jago."
+    }
+  },
+  {
+    "id": "n5-29",
+    "bunpou": "〜があります（用事・予定）",
+    "romaji": "~ga arimasu",
+    "meaning": "Ada (acara/urusan/janji)",
+    "usage": "KB（用事・予定・約束・試験） が あります. Menyatakan adanya agenda, urusan, atau pertemuan.",
+    "example": {
+      "jp": "今日、用事があります。",
+      "kana": "きょう、ようじが あります。",
+      "romaji": "Kyou, youji ga arimasu.",
+      "id": "Hari ini ada urusan."
+    },
+    "quiz": {
+      "question": "来週、テスト____あります。",
+      "options": [
+        "が",
+        "を",
+        "へ",
+        "と"
+      ],
+      "answer": 0,
+      "explanation": "テストがあります berarti 'ada tes/ujian'."
+    }
+  },
+  {
+    "id": "n5-30",
+    "bunpou": "〜ませんか？と誘う返事（はい・すみません）",
+    "romaji": "~masen ka (henji)",
+    "meaning": "Menerima atau menolak ajakan secara sopan",
+    "usage": "ええ、いいですね（menerima） / ちょっと…（menolak halus）. Pola respons natural setelah ajakan 〜ませんか atau 〜ましょう.",
+    "example": {
+      "jp": "「一緒にコーヒーを飲みませんか？」「ええ、いいですね。」",
+      "kana": "「いっしょに コーヒーを のみませんか？」「ええ、いいですね。」",
+      "romaji": "'Issho ni koohii o nomimasen ka?' 'Ee, ii desu ne.'",
+      "id": "'Bagaimana kalau minum kopi bersama?' 'Ya, kedengarannya bagus.'"
+    },
+    "quiz": {
+      "question": "Ajakan '映画を見ませんか？' yang ingin ditolak secara halus paling natural dijawab dengan...",
+      "options": [
+        "すみません、今日はちょっと……",
+        "はい、見ませんでした",
+        "いいえ、見ます",
+        "ありがとう、見ました"
+      ],
+      "answer": 0,
+      "explanation": "Menolak ajakan dalam bahasa Jepang umumnya memakai ungkapan halus seperti すみません、今日はちょっと……."
+    }
+  },
+  {
+    "id": "n5-31",
+    "bunpou": "〜がほしいです（願望）",
+    "romaji": "~ga hoshii desu",
+    "meaning": "Ingin (memiliki suatu benda) ~",
+    "usage": "KB が ほしいです（negatif: ほしくないです）. Menyatakan keinginan pembicara terhadap suatu benda.",
+    "example": {
+      "jp": "新しいパソコンがほしいです。",
+      "kana": "あたらしい パソコンが ほしいです。",
+      "romaji": "Atarashii pasokon ga hoshii desu.",
+      "id": "Saya ingin komputer baru."
+    },
+    "quiz": {
+      "question": "今、一番何が____ですか？",
+      "options": [
+        "ほしい",
+        "たい",
+        "すき",
+        "じょうず"
+      ],
+      "answer": 0,
+      "explanation": "Untuk menanyakan benda yang diinginkan, digunakan がほしいですか."
+    }
+  },
+  {
+    "id": "n5-32",
+    "bunpou": "〜をください（注文・依頼）",
+    "romaji": "~o kudasai",
+    "meaning": "Tolong beri saya ~ / pesan ~",
+    "usage": "KB を ください. Dipakai saat memesan makanan/minuman atau meminta benda.",
+    "example": {
+      "jp": "すみません、水をください。",
+      "kana": "すみません、みずを ください。",
+      "romaji": "Sumimasen, mizu o kudasai.",
+      "id": "Permisi, minta air putih."
+    },
+    "quiz": {
+      "question": "コーヒーを二つ____。",
+      "options": [
+        "ください",
+        "あります",
+        "います",
+        "します"
+      ],
+      "answer": 0,
+      "explanation": "KB + をください digunakan untuk memesan atau meminta barang."
+    }
+  },
+  {
+    "id": "n5-33",
+    "bunpou": "〜に（頻度・割合）",
+    "romaji": "~ni",
+    "meaning": "Dalam (jangka waktu) sebanyak ~ kali",
+    "usage": "KB（期間） に KB（回数） + KK. Menyatakan frekuensi kejadian dalam periode waktu tertentu.",
+    "example": {
+      "jp": "一週間に二回、ジムへ行きます。",
+      "kana": "いっしゅうかんに にかい、ジムへ いきます。",
+      "romaji": "Isshuukan ni nikai, jimu e ikimasu.",
+      "id": "Dalam seminggu saya pergi ke gym dua kali."
+    },
+    "quiz": {
+      "question": "一ヶ月____一回、映画を見ます。",
+      "options": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "Partikel に dipakai di antara rentang waktu dan frekuensi."
+    }
+  },
+  {
+    "id": "n5-34",
+    "bunpou": "〜で（範囲・合計）",
+    "romaji": "~de",
+    "meaning": "Dalam lingkup ~ / total keseluruhan ~",
+    "usage": "KB（グループ・場所・数量） + で. Menunjukkan batasan kelompok atau total harga/jumlah.",
+    "example": {
+      "jp": "全部で千円です。",
+      "kana": "ぜんぶで せんえんです。",
+      "romaji": "Zenbu de sen-en desu.",
+      "id": "Semuanya total 1.000 yen."
+    },
+    "quiz": {
+      "question": "クラス____一番背が高い人はだれですか？",
+      "options": [
+        "で",
+        "を",
+        "へ",
+        "と"
+      ],
+      "answer": 0,
+      "explanation": "Partikel で membatasi lingkup perbandingan ('di dalam kelas')."
+    }
+  },
+  {
+    "id": "n5-35",
+    "bunpou": "〜や〜など（列挙）",
+    "romaji": "~ya ~nado",
+    "meaning": "~ dan ~, dan lain-lain",
+    "usage": "KB1 や KB2 など. Menyebutkan beberapa contoh benda secara tidak menyeluruh.",
+    "example": {
+      "jp": "机の上に本やペンなどがあります。",
+      "kana": "つくえの うえに ほんや ペンなどが あります。",
+      "romaji": "Tsukue no ue ni hon ya pen nado ga arimasu.",
+      "id": "Di atas meja ada buku, pulpen, dan lain-lain."
+    },
+    "quiz": {
+      "question": "スーパーで肉____野菜などを買いました。",
+      "options": [
+        "や",
+        "に",
+        "を",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "〜や〜など dipakai untuk menyebutkan beberapa contoh benda."
+    }
+  },
+  {
+    "id": "n5-36",
+    "bunpou": "〜も（同様・追加）",
+    "romaji": "~mo",
+    "meaning": "Juga ~ / pun ~",
+    "usage": "KB + も. Menggantikan は atau が untuk menyatakan kesamaan dengan pernyataan sebelumnya.",
+    "example": {
+      "jp": "私も日本人じゃありません。",
+      "kana": "わたしも にほんじん じゃありません。",
+      "romaji": "Watashi mo Nihonjin ja arimasen.",
+      "id": "Saya juga bukan orang Jepang."
+    },
+    "quiz": {
+      "question": "A: 私は学生です。 B: わたし____学生です。",
+      "options": [
+        "も",
+        "を",
+        "に",
+        "で"
+      ],
+      "answer": 0,
+      "explanation": "Partikel も berarti 'juga'."
+    }
+  },
+  {
+    "id": "n5-37",
+    "bunpou": "〜ね / 〜よ（終助詞）",
+    "romaji": "~ne / ~yo",
+    "meaning": "~ ya kan (konfirmasi) / ~ lho (penekanan informasi)",
+    "usage": "Kalimat + ね / よ. Partikel akhir kalimat untuk meminta persetujuan (ね) atau memberi tahu informasi baru (よ).",
+    "example": {
+      "jp": "今日はいい天気ですね。",
+      "kana": "きょうは いい てんきですね。",
+      "romaji": "Kyou wa ii tenki desu ne.",
+      "id": "Hari ini cuacanya cerah ya."
+    },
+    "quiz": {
+      "question": "この電車は東京へ行きます____。（memberi tahu lawan bicara）",
+      "options": [
+        "よ",
+        "か",
+        "を",
+        "に"
+      ],
+      "answer": 0,
+      "explanation": "Partikel よ dipakai saat menyampaikan informasi yang belum diketahui lawan bicara."
+    }
+  },
+  {
+    "id": "n5-38",
+    "bunpou": "〜ませんか（提案・申し出）",
+    "romaji": "~mashou ka",
+    "meaning": "Bagaimana kalau saya bantu ~? / mari kita ~?",
+    "usage": "KK Bentuk Mashou + か. Menawarkan bantuan kepada orang lain atau mengajak bersama.",
+    "example": {
+      "jp": "荷物を持ちましょうか。",
+      "kana": "にもつを もちましょうか。",
+      "romaji": "Nimotsu o mochimashou ka.",
+      "id": "Bagaimana kalau saya bawakan barangnya?"
+    },
+    "quiz": {
+      "question": "窓を開け____か？",
+      "options": [
+        "ましょう",
+        "ませんでした",
+        "ています",
+        "てください"
+      ],
+      "answer": 0,
+      "explanation": "〜ましょうか digunakan untuk menawarkan bantuan secara sopan."
+    }
+  },
+  {
+    "id": "n5-39",
+    "bunpou": "〜ないでください（否定の依頼）",
+    "romaji": "~naide kudasai",
+    "meaning": "Tolong jangan ~",
+    "usage": "KK Bentuk Nai + でください. Meminta seseorang untuk tidak melakukan suatu tindakan.",
+    "example": {
+      "jp": "ここで写真を撮らないでください。",
+      "kana": "ここで しゃしんを とらないで ください。",
+      "romaji": "Koko de shashin o toranaide kudasai.",
+      "id": "Tolong jangan mengambil foto di sini."
+    },
+    "quiz": {
+      "question": "心配し____ください。",
+      "options": [
+        "ないで",
+        "なくて",
+        "て",
+        "ながら"
+      ],
+      "answer": 0,
+      "explanation": "する → しないで + ください berarti 'tolong jangan khawatir'."
+    }
+  },
+  {
+    "id": "n5-40",
+    "bunpou": "〜の（名詞化・代用）",
+    "romaji": "~no",
+    "meaning": "Yang ~ (pengganti kata benda yang sudah jelas)",
+    "usage": "KS-i / KS-na（〜な） + の. Menggantikan kata benda yang sudah disebut sebelumnya agar tidak berulang.",
+    "example": {
+      "jp": "もっと大きいのがほしいです。",
+      "kana": "もっと おおきいの が ほしいです。",
+      "romaji": "Motto ookii no ga hoshii desu.",
+      "id": "Saya ingin yang lebih besar."
+    },
+    "quiz": {
+      "question": "このカバンは重いから、軽い____を買います。",
+      "options": [
+        "の",
+        "に",
+        "を",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "軽いの menggantikan 軽いカバン ('tas yang ringan')."
+    }
+  },
+  {
+    "id": "n5-41",
+    "bunpou": "〜のが好きです / 〜のが上手です",
+    "romaji": "~no ga suki desu / ~no ga jouzu desu",
+    "meaning": "Suka melakukan ~ / pandai melakukan ~",
+    "usage": "KK Bentuk Kamus + のが 好きです / 上手です / 下手です. Mengubah kata kerja menjadi frasa kata benda.",
+    "example": {
+      "jp": "私は絵を描くのが好きです。",
+      "kana": "わたしは えを かくのが すきです。",
+      "romaji": "Watashi wa e o kaku no ga suki desu.",
+      "id": "Saya suka menggambar."
+    },
+    "quiz": {
+      "question": "彼は歌を歌う____上手です。",
+      "options": [
+        "のが",
+        "のを",
+        "のに",
+        "ので"
+      ],
+      "answer": 0,
+      "explanation": "KK Bentuk Kamus + のが + 上手です menyatakan kemahiran melakukan aktivitas."
+    }
+  },
+  {
+    "id": "n5-42",
+    "bunpou": "〜前に（時間・動作）",
+    "romaji": "~mae ni",
+    "meaning": "Sebelum ~",
+    "usage": "KK Bentuk Kamus / KB + の / 期間 + 前に. Menunjukkan waktu sebelum suatu kegiatan atau rentang waktu lalu.",
+    "example": {
+      "jp": "食事の前に、手を洗います。",
+      "kana": "しょくじの まえに、てを あらいます。",
+      "romaji": "Shokuji no mae ni, te o araimasu.",
+      "id": "Sebelum makan, saya mencuci tangan."
+    },
+    "quiz": {
+      "question": "日本へ来る____、日本語を勉強しました。",
+      "options": [
+        "前に",
+        "後で",
+        "ながら",
+        "から"
+      ],
+      "answer": 0,
+      "explanation": "KK Bentuk Kamus + 前に berarti 'sebelum datang ke Jepang'."
+    }
+  },
+  {
+    "id": "n5-43",
+    "bunpou": "〜後で（時間・順序）",
+    "romaji": "~ato de",
+    "meaning": "Setelah ~ / sesudah ~",
+    "usage": "KK Bentuk Lampau（〜た） / KB + の + 後で. Menunjukkan tindakan yang dilakukan setelah kegiatan lain selesai.",
+    "example": {
+      "jp": "仕事の後で、飲みに行きませんか。",
+      "kana": "しごとの あとで、のみに いきませんか。",
+      "romaji": "Shigoto no ato de, nomi ni ikimasen ka.",
+      "id": "Setelah kerja, bagaimana kalau pergi minum?"
+    },
+    "quiz": {
+      "question": "映画を見た____、レストランで食事しました。",
+      "options": [
+        "後で",
+        "前に",
+        "ながら",
+        "より"
+      ],
+      "answer": 0,
+      "explanation": "KK Bentuk Lampau + 後で berarti 'setelah menonton film'."
+    }
+  },
+  {
+    "id": "n5-44",
+    "bunpou": "〜なります（変化）",
+    "romaji": "~narimasu",
+    "meaning": "Menjadi ~ (perubahan keadaan)",
+    "usage": "KS-i（〜く） / KS-na（〜に） / KB（〜に） + なります. Menyatakan perubahan sifat, musim, usia, atau status.",
+    "example": {
+      "jp": "だんだん暖かくなりました。",
+      "kana": "だんだん あたたかく なりました。",
+      "romaji": "Dandan atatakaku narimashita.",
+      "id": "Perlahan-lahan menjadi hangat."
+    },
+    "quiz": {
+      "question": "部屋がきれいに____。",
+      "options": [
+        "なりました",
+        "しました",
+        "あります",
+        "います"
+      ],
+      "answer": 0,
+      "explanation": "KS-na（きれい） + になります menyatakan perubahan keadaan menjadi bersih."
+    }
+  },
+  {
+    "id": "n5-45",
+    "bunpou": "〜します（人為的変化）",
+    "romaji": "~shimasu",
+    "meaning": "Membuat jadi ~ / mengatur menjadi ~",
+    "usage": "KS-i（〜く） / KS-na（〜に） / KB（〜に） + します. Menyatakan perubahan yang dilakukan secara sengaja oleh subjek.",
+    "example": {
+      "jp": "テレビの音を小さくします。",
+      "kana": "テレビの おとを ちいさく します。",
+      "romaji": "Terebi no oto o chiisaku shimasu.",
+      "id": "Saya mengecilkan suara TV."
+    },
+    "quiz": {
+      "question": "部屋を静か____してください。",
+      "options": [
+        "に",
+        "く",
+        "を",
+        "が"
+      ],
+      "answer": 0,
+      "explanation": "KS-na（静か） + にします berarti 'membuat menjadi tenang'."
+    }
+  },
+  {
+    "id": "n5-46",
+    "bunpou": "〜に行きます / 〜に来ます（目的）",
+    "romaji": "~ni ikimasu / ~ni kimasu",
+    "meaning": "Pergi untuk ~ / datang untuk ~",
+    "usage": "KK Bentuk Masu（hapus ます） / KB（動作性名詞） + に + 行く・来る・帰る. Menyatakan tujuan pergerakan.",
+    "example": {
+      "jp": "デパートへ靴を買いに行きます。",
+      "kana": "デパートへ くつを かいに いきます。",
+      "romaji": "Depaato e kutsu o kai ni ikimasu.",
+      "id": "Saya pergi ke department store untuk membeli sepatu."
+    },
+    "quiz": {
+      "question": "図書館へ本を借り____行きます。",
+      "options": [
+        "に",
+        "を",
+        "で",
+        "と"
+      ],
+      "answer": 0,
+      "explanation": "借ります → 借り + に行きます berarti 'pergi untuk meminjam'."
+    }
+  },
+  {
+    "id": "n5-47",
+    "bunpou": "〜くて / 〜で（形容詞・名詞の接続）",
+    "romaji": "~kute / ~de",
+    "meaning": "~ dan ~ (menghubungkan dua sifat atau keadaan)",
+    "usage": "KS-i（〜くて） / KS-na・KB（〜で）. Menghubungkan dua kata sifat atau kata benda dalam satu kalimat.",
+    "example": {
+      "jp": "このスマホは軽くて便利です。",
+      "kana": "この スマホは かるくて べんりです。",
+      "romaji": "Kono sumaho wa karukute benri desu.",
+      "id": "Ponsel ini ringan dan praktis."
+    },
+    "quiz": {
+      "question": "東京はにぎやか____、楽しい町です。",
+      "options": [
+        "で",
+        "くて",
+        "に",
+        "を"
+      ],
+      "answer": 0,
+      "explanation": "KS-na（にぎやか） memakai で saat disambungkan dengan sifat berikutnya."
+    }
+  },
+  {
+    "id": "n5-48",
+    "bunpou": "〜て、〜（動作の連続）",
+    "romaji": "~te, ~",
+    "meaning": "Melakukan ~, lalu ~",
+    "usage": "KK1 Bentuk-TE、KK2. Menghubungkan dua atau lebih tindakan yang terjadi berurutan.",
+    "example": {
+      "jp": "朝起きて、顔を洗って、朝ご飯を食べます。",
+      "kana": "あさ おきて、かおを あらって、あさごはんを たべます。",
+      "romaji": "Asa okite, kao o aratte, asagohan o tabemasu.",
+      "id": "Pagi hari bangun, mencuci muka, lalu makan sarapan."
+    },
+    "quiz": {
+      "question": "スーパーへ行って、野菜を____。",
+      "options": [
+        "買いました",
+        "買って",
+        "買う",
+        "買い"
+      ],
+      "answer": 0,
+      "explanation": "Kata kerja terakhir menentukan kala (waktu) keseluruhan kalimat."
+    }
+  },
+  {
+    "id": "n5-49",
+    "bunpou": "〜どうですか（感想・提案）",
+    "romaji": "~dou desu ka",
+    "meaning": "Bagaimana ~?",
+    "usage": "KB は どうですか. Menanyakan pendapat, kesan, atau menawarkan sesuatu secara ramah.",
+    "example": {
+      "jp": "日本の生活はどうですか。",
+      "kana": "にほんの せいかつは どうですか。",
+      "romaji": "Nihon no seikatsu wa dou desu ka.",
+      "id": "Bagaimana kehidupan di Jepang?"
+    },
+    "quiz": {
+      "question": "お茶は____ですか？",
+      "options": [
+        "どう",
+        "どれ",
+        "どこ",
+        "だれ"
+      ],
+      "answer": 0,
+      "explanation": "お茶はどうですか dipakai untuk menanyakan pendapat atau menawarkan teh."
+    }
+  },
+  {
+    "id": "n5-50",
+    "bunpou": "〜まだ〜ていません（未完了）",
+    "romaji": "mada ~te imasen",
+    "meaning": "Masih belum ~",
+    "usage": "まだ + KK Bentuk-TE + いません. Menyatakan suatu tindakan yang diharapkan sudah selesai ternyata belum dilakukan.",
+    "example": {
+      "jp": "まだ昼ご飯を食べていません。",
+      "kana": "まだ ひるごはんを たべて いません。",
+      "romaji": "Mada hirugohan o tabete imasen.",
+      "id": "Saya masih belum makan siang."
+    },
+    "quiz": {
+      "question": "A: もう宿題をしましたか？ B: いいえ、まだ____。",
+      "options": [
+        "していません",
+        "しました",
+        "します",
+        "しましょう"
+      ],
+      "answer": 0,
+      "explanation": "Jawaban negatif untuk pertanyaan もう〜ましたか memakai まだ〜ていません."
+    }
+  },
+  {
+    "id": "n5-51",
+    "bunpou": "〜でした / 〜じゃありませんでした（名詞の過去）",
+    "romaji": "~deshita / ~ja arimasen deshita",
+    "meaning": "Dulu adalah ~ / dulu bukan ~ (bentuk lampau kata benda)",
+    "usage": "KB + でした / じゃありませんでした. Menyatakan identitas, hari, cuaca, atau status pada waktu lampau.",
+    "example": {
+      "jp": "昨日は日曜日でした。",
+      "kana": "きのうは にちようびでした。",
+      "romaji": "Kinou wa nichiyoubi deshita.",
+      "id": "Kemarin adalah hari Minggu."
+    },
+    "quiz": {
+      "question": "一昨日は雨____。",
+      "options": [
+        "じゃありませんでした",
+        "じゃありません",
+        "います",
+        "あります"
+      ],
+      "answer": 0,
+      "explanation": "Untuk menyangkal keadaan lampau (一昨日 = kemarin lusa), digunakan じゃありませんでした."
+    }
+  },
+  {
+    "id": "n5-52",
+    "bunpou": "〜かったです / 〜くなかったです（い形容詞の過去）",
+    "romaji": "~katta desu / ~kunakatta desu",
+    "meaning": "Dulu ~ / dulu tidak ~ (bentuk lampau kata sifat-i)",
+    "usage": "KS-i（hapus い） + かったです / くなかったです. Menyatakan sifat atau perasaan pada masa lampau.",
+    "example": {
+      "jp": "昨日のテストは難しかったです。",
+      "kana": "きのうの テストは むずかしかったです。",
+      "romaji": "Kinou no tesuto wa muzukashikatta desu.",
+      "id": "Tes kemarin sulit."
+    },
+    "quiz": {
+      "question": "旅行はあまり楽し____。",
+      "options": [
+        "くなかったです",
+        "くないです",
+        "じゃありません",
+        "でした"
+      ],
+      "answer": 0,
+      "explanation": "楽しい（tanoshii） bentuk lampau negatifnya adalah 楽しくなかったです."
+    }
+  },
+  {
+    "id": "n5-53",
+    "bunpou": "〜でした / 〜じゃありませんでした（な形容詞の過去）",
+    "romaji": "~deshita / ~ja arimasen deshita",
+    "meaning": "Dulu ~ / dulu tidak ~ (bentuk lampau kata sifat-na)",
+    "usage": "KS-na（tanpa な） + でした / じゃありませんでした. Menyatakan kondisi kata sifat-na pada masa lampau.",
+    "example": {
+      "jp": "先週はひまでした。",
+      "kana": "せんしゅうは ひまでした。",
+      "romaji": "Senshuu wa hima deshita.",
+      "id": "Minggu lalu saya senggang."
+    },
+    "quiz": {
+      "question": "昨日のパーティーはあまりにぎやか____。",
+      "options": [
+        "じゃありませんでした",
+        "くなかったです",
+        "ませんでした",
+        "ありませんでした"
+      ],
+      "answer": 0,
+      "explanation": "にぎやか adalah kata sifat-na sehingga bentuk lampau negatifnya memakai じゃありませんでした."
+    }
+  },
+  {
+    "id": "n5-54",
+    "bunpou": "〜ましょうか（申し出・提案）",
+    "romaji": "~mashou ka",
+    "meaning": "Bolehkah saya bantu ~? / bagaimana kalau kita ~?",
+    "usage": "KK Bentuk Mashou + か. Menawarkan bantuan kepada lawan bicara atau mengusulkan kegiatan bersama.",
+    "example": {
+      "jp": "傘を貸しましょうか。",
+      "kana": "かさを かしましょうか。",
+      "romaji": "Kasa o kashimashou ka.",
+      "id": "Bagaimana kalau saya pinjami payung?"
+    },
+    "quiz": {
+      "question": "重そうですね。手伝い____か？",
+      "options": [
+        "ましょう",
+        "ました",
+        "ません",
+        "ています"
+      ],
+      "answer": 0,
+      "explanation": "手伝いましょうか dipakai untuk menawarkan bantuan secara sopan."
+    }
+  },
+  {
+    "id": "n5-55",
+    "bunpou": "〜ています（職業・居住・状態）",
+    "romaji": "~te imasu",
+    "meaning": "Tinggal di ~ / bekerja di ~ / sudah menikah ~",
+    "usage": "KK Bentuk-TE + います. Menyatakan status berkelanjutan seperti tempat tinggal, pekerjaan, atau status keluarga.",
+    "example": {
+      "jp": "私はジャカルタに住んでいます。",
+      "kana": "わたしは ジャカルタに すんでいます。",
+      "romaji": "Watashi wa Jakaruta ni sunde imasu.",
+      "id": "Saya tinggal di Jakarta."
+    },
+    "quiz": {
+      "question": "山田さんは結婚して____。",
+      "options": [
+        "います",
+        "あります",
+        "いきます",
+        "きます"
+      ],
+      "answer": 0,
+      "explanation": "結婚しています menyatakan status sudah menikah."
+    }
+  },
+  {
+    "id": "n5-56",
+    "bunpou": "〜知っています / 〜知りません",
+    "romaji": "~shitte imasu / ~shirimasen",
+    "meaning": "Tahu / kenal ~ | tidak tahu / tidak kenal ~",
+    "usage": "KB / Kalimat + を 知っています（negatif: 知りません）. Menyatakan pengetahuan atau perkenalan dengan orang/informasi.",
+    "example": {
+      "jp": "田中さんの電話番号を知っていますか。",
+      "kana": "たなかさんの でんわばんごうを しっていますか。",
+      "romaji": "Tanaka-san no denwa bangou o shitte imasu ka.",
+      "id": "Apakah Anda tahu nomor telepon Saudara Tanaka?"
+    },
+    "quiz": {
+      "question": "A: あの人を知っていますか？ B: いいえ、____。",
+      "options": [
+        "知りません",
+        "知っていません",
+        "知ります",
+        "知りました"
+      ],
+      "answer": 0,
+      "explanation": "Bentuk negatif sopan yang alami dari 知っています adalah 知りません."
+    }
+  },
+  {
+    "id": "n5-57",
+    "bunpou": "〜をください（数量・物）",
+    "romaji": "~o kudasai",
+    "meaning": "Tolong beri saya ~",
+    "usage": "KB + を + 数量 + ください. Meminta benda dengan jumlah tertentu saat berbelanja atau memesan.",
+    "example": {
+      "jp": "切手を五枚ください。",
+      "kana": "きってを ごまい ください。",
+      "romaji": "Kitte o gomai kudasai.",
+      "id": "Tolong beri saya lima lembar prangko."
+    },
+    "quiz": {
+      "question": "りんごを三つ____。",
+      "options": [
+        "ください",
+        "あります",
+        "います",
+        "します"
+      ],
+      "answer": 0,
+      "explanation": "りんごを三つください berarti 'tolong beri saya tiga buah apel'."
+    }
+  },
+  {
+    "id": "n5-58",
+    "bunpou": "〜がわかります（理解・能力）",
+    "romaji": "~ga wakarimasu",
+    "meaning": "Mengerti ~ / paham ~",
+    "usage": "KB が わかります（negatif: わかりません）. Menyatakan pemahaman terhadap bahasa, pelajaran, atau penjelasan.",
+    "example": {
+      "jp": "私は少し日本語がわかります。",
+      "kana": "わたしは すこし にほんごが わかります。",
+      "romaji": "Watashi wa sukoshi nihongo ga wakarimasu.",
+      "id": "Saya sedikit mengerti bahasa Jepang."
+    },
+    "quiz": {
+      "question": "先生の質問____よくわかりませんでした。",
+      "options": [
+        "が",
+        "を",
+        "に",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "Kata kerja わかります mengambil partikel が untuk objek yang dipahami."
+    }
+  },
+  {
+    "id": "n5-59",
+    "bunpou": "〜があります（所有）",
+    "romaji": "~ga arimasu",
+    "meaning": "Mempunyai ~ / memiliki ~",
+    "usage": "KB1 は KB2 が あります. Menyatakan kepemilikan barang, waktu, atau uang.",
+    "example": {
+      "jp": "私は自転車があります。",
+      "kana": "わたしは じてんしゃが あります。",
+      "romaji": "Watashi wa jitensha ga arimasu.",
+      "id": "Saya mempunyai sepeda."
+    },
+    "quiz": {
+      "question": "今日はお金____あまりありません。",
+      "options": [
+        "が",
+        "を",
+        "へ",
+        "と"
+      ],
+      "answer": 0,
+      "explanation": "お金がありません berarti 'tidak punya uang'."
+    }
+  },
+  {
+    "id": "n5-60",
+    "bunpou": "〜がいます（家族・人・ペット）",
+    "romaji": "~ga imasu",
+    "meaning": "Mempunyai (anggota keluarga / hewan peliharaan)",
+    "usage": "KB1 は KB2（人・動物） が います. Menyatakan keberadaan anggota keluarga atau hewan peliharaan yang dimiliki.",
+    "example": {
+      "jp": "私は兄が二人います。",
+      "kana": "わたしは あにが ふたり います。",
+      "romaji": "Watashi wa ani ga futari imasu.",
+      "id": "Saya mempunyai dua orang kakak laki-laki."
+    },
+    "quiz": {
+      "question": "弟が一人____。",
+      "options": [
+        "います",
+        "あります",
+        "します",
+        "なります"
+      ],
+      "answer": 0,
+      "explanation": "Untuk orang atau makhluk hidup digunakan います."
+    }
+  },
+  {
+    "id": "n5-61",
+    "bunpou": "〜へ〜に行きます（目的の移動）",
+    "romaji": "~e ~ni ikimasu",
+    "meaning": "Pergi ke (tempat) untuk (tujuan)",
+    "usage": "KB（場所） へ KK Bentuk Masu（hapus ます） に 行く・来る. Menyebutkan tempat tujuan sekaligus aktivitas yang akan dilakukan.",
+    "example": {
+      "jp": "レストランへご飯を食べに行きます。",
+      "kana": "レストランへ ごはんを たべに いきます。",
+      "romaji": "Resutoran e gohan o tabe ni ikimasu.",
+      "id": "Saya pergi ke restoran untuk makan."
+    },
+    "quiz": {
+      "question": "公園へ散歩____行きます。",
+      "options": [
+        "に",
+        "を",
+        "で",
+        "と"
+      ],
+      "answer": 0,
+      "explanation": "Kata benda aktivitas seperti 散歩 + に行きます menyatakan tujuan pergi."
+    }
+  },
+  {
+    "id": "n5-62",
+    "bunpou": "〜と〜とどちらが〜ですか（二択比較）",
+    "romaji": "~to ~to dochira ga ~desu ka",
+    "meaning": "Antara ~ dan ~, mana yang lebih ~?",
+    "usage": "KB1 と KB2 と どちらが KS ですか. Membandingkan dua pilihan dalam bentuk pertanyaan.",
+    "example": {
+      "jp": "コーヒーと紅茶とどちらが好きですか。",
+      "kana": "コーヒーと こうちゃと どちらが すきですか。",
+      "romaji": "Koohii to koucha to dochira ga suki desu ka.",
+      "id": "Antara kopi dan teh hitam, mana yang lebih Anda suka?"
+    },
+    "quiz": {
+      "question": "夏と冬と____が好きですか？",
+      "options": [
+        "どちら",
+        "どれ",
+        "どこ",
+        "だれ"
+      ],
+      "answer": 0,
+      "explanation": "Untuk memilih antara dua hal digunakan どちら."
+    }
+  },
+  {
+    "id": "n5-63",
+    "bunpou": "〜の中で〜が一番〜（グループ内最上級）",
+    "romaji": "~no naka de ~ga ichiban",
+    "meaning": "Di dalam/di antara ~, yang paling ~ adalah ~",
+    "usage": "KB（グループ） の中で KB が 一番 KS です. Menentukan yang paling unggul dari suatu kelompok atau kategori.",
+    "example": {
+      "jp": "スポーツの中で、サッカーが一番好きです。",
+      "kana": "スポーツの なかで、サッカーが いちばん すきです。",
+      "romaji": "Supootsu no naka de, sakkaa ga ichiban suki desu.",
+      "id": "Di antara olahraga, saya paling suka sepak bola."
+    },
+    "quiz": {
+      "question": "果物____中で、マンゴーが一番好きです。",
+      "options": [
+        "の",
+        "に",
+        "を",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "KB + の中で berarti 'di dalam / di antara kategori ~'."
+    }
+  },
+  {
+    "id": "n5-64",
+    "bunpou": "〜くらい / 〜ぐらい（概算）",
+    "romaji": "~kurai / ~gurai",
+    "meaning": "Kira-kira ~ / sekitar ~",
+    "usage": "数量・期間 + くらい・ぐらい. Menyatakan perkiraan durasi, jarak, harga, atau jumlah.",
+    "example": {
+      "jp": "家から駅まで15分ぐらいかかります。",
+      "kana": "いえから えきまで じゅうごふん ぐらい かかります。",
+      "romaji": "Ie kara eki made juugofun gurai kakarimasu.",
+      "id": "Dari rumah sampai stasiun memakan waktu sekitar 15 menit."
+    },
+    "quiz": {
+      "question": "毎日、2時間____日本語を勉強します。",
+      "options": [
+        "ぐらい",
+        "ごろ",
+        "から",
+        "より"
+      ],
+      "answer": 0,
+      "explanation": "Untuk durasi waktu (2 jam) digunakan ぐらい, sedangkan titik jam memakai ごろ."
+    }
+  },
+  {
+    "id": "n5-65",
+    "bunpou": "〜ごろ（時点の概算）",
+    "romaji": "~goro",
+    "meaning": "Sekitar pukul/waktu ~",
+    "usage": "時点（時間・曜日・月） + ごろ. Menyatakan perkiraan titik waktu tertentu.",
+    "example": {
+      "jp": "毎晩11時ごろ寝ます。",
+      "kana": "まいばん じゅういちじ ごろ ねます。",
+      "romaji": "Maiban juuichiji goro nemasu.",
+      "id": "Setiap malam saya tidur sekitar pukul 11."
+    },
+    "quiz": {
+      "question": "明日、何時____来ますか？",
+      "options": [
+        "ごろ",
+        "ぐらい",
+        "まで",
+        "より"
+      ],
+      "answer": 0,
+      "explanation": "何時ごろ menanyakan perkiraan jam ('sekitar jam berapa')."
+    }
+  },
+  {
+    "id": "n5-66",
+    "bunpou": "〜だけ（限定）",
+    "romaji": "~dake",
+    "meaning": "Hanya ~ / cuma ~",
+    "usage": "KB / 数量 + だけ. Membatasi jumlah, ruang lingkup, atau pilihan.",
+    "example": {
+      "jp": "日曜日だけ休みます。",
+      "kana": "にちようび だけ やすみます。",
+      "romaji": "Nichiyoubi dake yasumimasu.",
+      "id": "Saya libur hanya pada hari Minggu."
+    },
+    "quiz": {
+      "question": "水____飲みます。",
+      "options": [
+        "だけ",
+        "しか",
+        "より",
+        "ごろ"
+      ],
+      "answer": 0,
+      "explanation": "〜だけ dipakai bersama predikat positif ('hanya minum air')."
+    }
+  },
+  {
+    "id": "n5-67",
+    "bunpou": "〜しか〜ません（否定を伴う限定）",
+    "romaji": "~shika ~masen",
+    "meaning": "Hanya ~ (tidak ada yang lain)",
+    "usage": "KB / 数量 + しか + KK Bentuk Negatif. Menyatakan jumlah yang sedikit atau terbatas dengan nuansa kurang/terbatas.",
+    "example": {
+      "jp": "財布に千円しかありません。",
+      "kana": "さいふに せんえん しか ありません。",
+      "romaji": "Saifu ni sen-en shika arimasen.",
+      "id": "Di dompet hanya ada 1.000 yen."
+    },
+    "quiz": {
+      "question": "ひらがな____書けません。",
+      "options": [
+        "しか",
+        "だけ",
+        "も",
+        "と"
+      ],
+      "answer": 0,
+      "explanation": "Predikat negatif 書けません berpasangan dengan しか ('hanya bisa menulis hiragana')."
+    }
+  },
+  {
+    "id": "n5-68",
+    "bunpou": "〜に（変化の結果・選択）",
+    "romaji": "~ni",
+    "meaning": "Menjadi ~ / memilih ~",
+    "usage": "KB + にします / なります. Menunjukkan hasil pilihan (saat memesan/menentukan) atau hasil perubahan.",
+    "example": {
+      "jp": "私はカレーにします。",
+      "kana": "わたしは カレーに します。",
+      "romaji": "Watashi wa karee ni shimasu.",
+      "id": "Saya pilih kari saja."
+    },
+    "quiz": {
+      "question": "飲み物はコーヒー____します。",
+      "options": [
+        "に",
+        "を",
+        "で",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "KB + にします dipakai ketika menentukan pilihan."
+    }
+  },
+  {
+    "id": "n5-69",
+    "bunpou": "〜で（手段・言語・材料）",
+    "romaji": "~de",
+    "meaning": "Dengan (bahasa / alat / bahan)",
+    "usage": "KB + で. Menunjukkan alat, bahasa yang digunakan, atau bahan pembuatan.",
+    "example": {
+      "jp": "日本語で手紙を書きました。",
+      "kana": "にほんごで てがみを かきました。",
+      "romaji": "Nihongo de tegami o kakimashita.",
+      "id": "Saya menulis surat dalam bahasa Jepang."
+    },
+    "quiz": {
+      "question": "はし____ご飯を食べます。",
+      "options": [
+        "で",
+        "に",
+        "を",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "はしで berarti 'menggunakan sumpit'."
+    }
+  },
+  {
+    "id": "n5-70",
+    "bunpou": "〜に（対象・相手）",
+    "romaji": "~ni",
+    "meaning": "Kepada ~ / bertemu dengan ~",
+    "usage": "KB（人） + に + 会う・電話する・あげる・教える. Menandai orang yang menjadi tujuan atau lawan interaksi.",
+    "example": {
+      "jp": "昨日、駅で友達に会いました。",
+      "kana": "きのう、えきで ともだちに あいました。",
+      "romaji": "Kinou, eki de tomodachi ni aimashita.",
+      "id": "Kemarin saya bertemu teman di stasiun."
+    },
+    "quiz": {
+      "question": "母____電話をかけます。",
+      "options": [
+        "に",
+        "を",
+        "で",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "Partikel に menandai pihak yang ditelepon."
+    }
+  },
+  {
+    "id": "n5-71",
+    "bunpou": "〜から（受け取り・起点）",
+    "romaji": "~kara",
+    "meaning": "Dari ~ (pemberi / sumber)",
+    "usage": "KB（人・機関） + から + もらう・習う・借りる. Menunjukkan asal pemberi barang, informasi, atau pinjaman.",
+    "example": {
+      "jp": "誕生日に友達からプレゼントをもらいました。",
+      "kana": "たんじょうびに ともだちから プレゼントを もらいました。",
+      "romaji": "Tanjoubi ni tomodachi kara purezento o moraimashita.",
+      "id": "Pada hari ulang tahun saya menerima hadiah dari teman."
+    },
+    "quiz": {
+      "question": "先生____日本語を習います。",
+      "options": [
+        "から",
+        "まで",
+        "へ",
+        "を"
+      ],
+      "answer": 0,
+      "explanation": "先生から習います berarti 'belajar dari guru'."
+    }
+  },
+  {
+    "id": "n5-72",
+    "bunpou": "〜あげます / 〜もらいます（物の授受）",
+    "romaji": "~agemasu / ~moraimasu",
+    "meaning": "Memberi ~ / menerima ~",
+    "usage": "KB（人） に KB（物） を あげます / もらいます. Menyatakan aktivitas memberi dan menerima benda.",
+    "example": {
+      "jp": "私は妹に花をあげました。",
+      "kana": "わたしは いもうとに はなを あげました。",
+      "romaji": "Watashi wa imouto ni hana o agemashita.",
+      "id": "Saya memberi bunga kepada adik perempuan."
+    },
+    "quiz": {
+      "question": "私は田中さんに本を____。",
+      "options": [
+        "もらいました",
+        "くれました",
+        "あります",
+        "います"
+      ],
+      "answer": 0,
+      "explanation": "Ketika subjeknya 私は ('saya'), digunakan もらいました ('saya menerima buku dari Tanaka')."
+    }
+  },
+  {
+    "id": "n5-73",
+    "bunpou": "〜くれます（相手から自分への授受）",
+    "romaji": "~kuremasu",
+    "meaning": "Memberi (kepada saya / pihak kita)",
+    "usage": "KB（人） は 私に KB（物） を くれます. Menyatakan orang lain memberikan sesuatu kepada pembicara.",
+    "example": {
+      "jp": "父が私に時計をくれました。",
+      "kana": "ちちが わたしに とけいを くれました。",
+      "romaji": "Chichi ga watashi ni tokei o kuremashita.",
+      "id": "Ayah membelikan/memberikan jam tangan kepada saya."
+    },
+    "quiz": {
+      "question": "友達が私にお土産を____。",
+      "options": [
+        "くれました",
+        "あげました",
+        "もらいました",
+        "しました"
+      ],
+      "answer": 0,
+      "explanation": "Karena pemberi adalah 友達 dan penerima adalah 私に, dipakai くれました."
+    }
+  },
+  {
+    "id": "n5-74",
+    "bunpou": "〜て、〜て（形容詞・名詞の3つ以上の接続）",
+    "romaji": "~te, ~te",
+    "meaning": "~, ~, dan ~ (merangkai beberapa sifat)",
+    "usage": "KS-i（〜くて） / KS-na・KB（〜で）. Menggabungkan beberapa ciri atau deskripsi dalam satu kalimat.",
+    "example": {
+      "jp": "この店は安くて、おいしくて、便利です。",
+      "kana": "この みせは やすくて、おいしくて、べんりです。",
+      "romaji": "Kono mise wa yasukute, oishikute, benri desu.",
+      "id": "Toko ini murah, enak, dan praktis."
+    },
+    "quiz": {
+      "question": "マリアさんは親切____、きれいです。",
+      "options": [
+        "で",
+        "くて",
+        "に",
+        "を"
+      ],
+      "answer": 0,
+      "explanation": "親切 adalah kata sifat-na sehingga bentuk sambungnya adalah 親切で."
+    }
+  },
+  {
+    "id": "n5-75",
+    "bunpou": "〜すぎる（過度）",
+    "romaji": "~sugiru",
+    "meaning": "Terlalu ~ / berlebihan ~",
+    "usage": "KK Bentuk Masu（hapus ます） / KS-i（hapus い） / KS-na + すぎる. Menyatakan tingkat atau jumlah yang melampaui batas wajar.",
+    "example": {
+      "jp": "昨日、ご飯を食べすぎました。",
+      "kana": "きのう、ごはんを たべすぎました。",
+      "romaji": "Kinou, gohan o tabesugimashita.",
+      "id": "Kemarin saya makan terlalu banyak."
+    },
+    "quiz": {
+      "question": "この部屋は暑____。",
+      "options": [
+        "すぎます",
+        "すぎるです",
+        "すぎますだ",
+        "すぎでした"
+      ],
+      "answer": 0,
+      "explanation": "暑い（hapus い） + すぎます berarti 'terlalu panas'."
+    }
+  },
+  {
+    "id": "n5-76",
+    "bunpou": "〜やすい / 〜にくい（難易度・傾向）",
+    "romaji": "~yasui / ~nikui",
+    "meaning": "Mudah di-~ / sulit di-~",
+    "usage": "KK Bentuk Masu（hapus ます） + やすい / にくい. Menyatakan kemudahan atau kesulitan melakukan suatu tindakan.",
+    "example": {
+      "jp": "このペンはとても書きやすいです。",
+      "kana": "この ペンは とても かきやすいです。",
+      "romaji": "Kono pen wa totemo kakiyasui desu.",
+      "id": "Pulpen ini sangat enak/mudah dipakai menulis."
+    },
+    "quiz": {
+      "question": "この漢字は覚え____です。",
+      "options": [
+        "やすい",
+        "やすくて",
+        "やすに",
+        "やすだ"
+      ],
+      "answer": 0,
+      "explanation": "覚えます → 覚え + やすい berarti 'mudah dihafal'."
+    }
+  },
+  {
+    "id": "n5-77",
+    "bunpou": "〜方がわかりません（方法）",
+    "romaji": "~kata ga wakarimasen",
+    "meaning": "Tidak tahu cara me-~",
+    "usage": "KK Bentuk Masu（hapus ます） + 方（かた）. Menyatakan cara atau metode melakukan sesuatu.",
+    "example": {
+      "jp": "この機械の使い方がわかりません。",
+      "kana": "この きかいの つかいかたが わかりません。",
+      "romaji": "Kono kikai no tsukaikata ga wakarimasen.",
+      "id": "Saya tidak tahu cara menggunakan mesin ini."
+    },
+    "quiz": {
+      "question": "この漢字の読み____を教えてください。",
+      "options": [
+        "方",
+        "こと",
+        "もの",
+        "ところ"
+      ],
+      "answer": 0,
+      "explanation": "読み方（yomikata） berarti 'cara membaca'."
+    }
+  },
+  {
+    "id": "n5-78",
+    "bunpou": "〜ながら（同時動作）",
+    "romaji": "~nagara",
+    "meaning": "Sambil ~",
+    "usage": "KK Bentuk Masu（hapus ます） + ながら. Melakukan dua tindakan pada waktu yang bersamaan.",
+    "example": {
+      "jp": "コーヒーを飲みながら、新聞を読みます。",
+      "kana": "コーヒーを のみながら、しんぶんを よみます。",
+      "romaji": "Koohii o nominagara, shinbun o yomimasu.",
+      "id": "Sambil minum kopi, saya membaca koran."
+    },
+    "quiz": {
+      "question": "音楽を聴き____、走ります。",
+      "options": [
+        "ながら",
+        "てから",
+        "ても",
+        "ので"
+      ],
+      "answer": 0,
+      "explanation": "聴きながら berarti 'sambil mendengarkan'."
+    }
+  },
+  {
+    "id": "n5-79",
+    "bunpou": "〜とき（時間・場面）",
+    "romaji": "~toki",
+    "meaning": "Ketika ~ / saat ~",
+    "usage": "KK / KS-i / KS-na（〜な） / KB（〜の） + とき. Menunjukkan waktu atau situasi terjadinya sesuatu.",
+    "example": {
+      "jp": "ひまなとき、本を読みます。",
+      "kana": "ひまな とき、ほんを よみます。",
+      "romaji": "Hima na toki, hon o yomimasu.",
+      "id": "Saat senggang, saya membaca buku."
+    },
+    "quiz": {
+      "question": "子ども____とき、よく公園で遊びました。",
+      "options": [
+        "の",
+        "な",
+        "に",
+        "を"
+      ],
+      "answer": 0,
+      "explanation": "Kata benda 子ども memakai の sebelum とき (子どものとき = waktu kecil)."
+    }
+  },
+  {
+    "id": "n5-80",
+    "bunpou": "〜と（道案内・操作の結果）",
+    "romaji": "~to",
+    "meaning": "Kalau ~ maka ~ (petunjuk jalan / hasil pasti)",
+    "usage": "KK Bentuk Kamus / Bentuk Nai + と. Dipakai untuk memberi petunjuk arah atau hasil yang selalu terjadi.",
+    "example": {
+      "jp": "まっすぐ行くと、右に銀行があります。",
+      "kana": "まっすぐ いくと、みぎに ぎんこうが あります。",
+      "romaji": "Massugu iku to, migi ni ginkou ga arimasu.",
+      "id": "Kalau berjalan lurus, di sebelah kanan ada bank."
+    },
+    "quiz": {
+      "question": "この角を右へ曲がる____、駅が見えます。",
+      "options": [
+        "と",
+        "から",
+        "まで",
+        "より"
+      ],
+      "answer": 0,
+      "explanation": "〜と dipakai dalam petunjuk arah untuk menunjukkan hasil setelah berbelok."
+    }
+  }
+]

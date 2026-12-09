@@ -1,0 +1,1402 @@
+[
+  {
+    "bunpouId": "n5-01",
+    "questions": [
+      {
+        "id": "n5-01-q1",
+        "question": "ここで 写真を 撮って（ ）いいですか。",
+        "kana": "ここで しゃしんを とって（ ）いいですか。",
+        "options": [
+          "は",
+          "も",
+          "が",
+          "を"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: も. Meminta izin menggunakan pola 〜てもいいです memakai partikel も."
+      },
+      {
+        "id": "n5-01-q2",
+        "question": "教室で 水を（ ）もいいですよ。",
+        "kana": "きょうしつで みずを（ ）もいいですよ。",
+        "options": [
+          "飲む",
+          "飲んだ",
+          "飲んで",
+          "飲まない"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: 飲んで. Di depan もいいです digunakan kata kerja bentuk Te."
+      },
+      {
+        "id": "n5-01-q3",
+        "question": "「この 辞書を 借りても いいですか。」「はい、（ ）。」",
+        "kana": "「この じしょを かりても いいですか。」「はい、（ ）。」",
+        "options": [
+          "だめです",
+          "いけません",
+          "ありません",
+          "いいですよ"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: いいですよ. Respons mengizinkan secara sopan pada kalimat tanya 〜てもいいですか adalah 「はい、いいですよ」."
+      },
+      {
+        "id": "n5-01-q4",
+        "question": "明日 休んで（ ）いいですか。",
+        "kana": "あした やすんで（ ）いいですか。",
+        "options": [
+          "も",
+          "に",
+          "で",
+          "へ"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: も. Pola bakunya adalah [Bentuk Te] + もいいです."
+      },
+      {
+        "id": "n5-01-q5",
+        "question": "この 部屋に 入って（ ）いいですか。",
+        "kana": "この へやに はいって（ ）いいですか。",
+        "options": [
+          "と",
+          "も",
+          "から",
+          "まで"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: も. Partikel も melekat pada bentuk Te sebelum いいです untuk menyatakan izin."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-02",
+    "questions": [
+      {
+        "id": "n5-02-q1",
+        "question": "図書館で 大きな 声で 話して（ ）いけません。",
+        "kana": "としょかんで おおきな こえで はなして（ ）いけません。",
+        "options": [
+          "も",
+          "は",
+          "が",
+          "に"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: は. Larangan menggunakan pola 〜てはいけません memakai partikel は."
+      },
+      {
+        "id": "n5-02-q2",
+        "question": "ここで タバコを 吸って（ ）いけません。",
+        "kana": "ここで タバコを すって（ ）いけません。",
+        "options": [
+          "で",
+          "を",
+          "と",
+          "は"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: は. Rumusnya adalah [Bentuk Te] + はいけません untuk menyatakan tidak boleh."
+      },
+      {
+        "id": "n5-02-q3",
+        "question": "夜 遅く 電話を（ ）はいけません。",
+        "kana": "よる おそく でんわを（ ）はいけません。",
+        "options": [
+          "かける",
+          "かけて",
+          "かけた",
+          "かけない"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: かけて. Kata kerja 電話をかける diubah ke bentuk Te menjadi 電話をかけて."
+      },
+      {
+        "id": "n5-02-q4",
+        "question": "教室で お菓子を 食べて（ ）いけません。",
+        "kana": "きょうしつで おかしを たべて（ ）いけません。",
+        "options": [
+          "の",
+          "へ",
+          "は",
+          "より"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: は. Partikel は wajib mengikuti bentuk Te pada pola larangan 〜てはいけません."
+      },
+      {
+        "id": "n5-02-q5",
+        "question": "この ボタンを押して（ ）いけません。",
+        "kana": "この ボタンを押して（ ）いけません。",
+        "options": [
+          "は",
+          "が",
+          "と",
+          "まで"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: は. 押してはいけません berarti dilarang menekan tombol ini."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-03",
+    "questions": [
+      {
+        "id": "n5-03-q1",
+        "question": "今、田中さんは 日本語を 勉強（ ）。",
+        "kana": "いま、たなかさんは にほんごを べんきょう（ ）。",
+        "options": [
+          "しました",
+          "します",
+          "しています",
+          "しません"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: しています. Kata 今 (sekarang) menunjukkan aksi yang sedang berlangsung, sehingga memakai 勉強しています."
+      },
+      {
+        "id": "n5-03-q2",
+        "question": "私は 毎朝 コーヒーを（ ）。",
+        "kana": "わたしは まいあさ コーヒーを（ ）。",
+        "options": [
+          "飲みます",
+          "飲みました",
+          "飲まないで",
+          "飲んでいます"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: 飲んでいます. 〜ています juga menyatakan kebiasaan rutin sehari-hari seperti 飲んでいます."
+      },
+      {
+        "id": "n5-03-q3",
+        "question": "ミラーさんは 東京に（ ）。",
+        "kana": "ミラーさんは とうきょうに（ ）。",
+        "options": [
+          "住んでいます",
+          "住みます",
+          "住みました",
+          "住まない"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: 住んでいます. Keadaan atau status tinggal di suatu tempat dinyatakan dengan 住んでいます."
+      },
+      {
+        "id": "n5-03-q4",
+        "question": "外で 雨が（ ）います。",
+        "kana": "そとで あめが（ ）います。",
+        "options": [
+          "降る",
+          "降って",
+          "降った",
+          "降ら"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: 降って. Pola 〜ています memerlukan bentuk Te: 降っています (sedang turun hujan)."
+      },
+      {
+        "id": "n5-03-q5",
+        "question": "兄は 銀行で（ ）。",
+        "kana": "あには ぎんこうで（ ）。",
+        "options": [
+          "働きます",
+          "働いた",
+          "働いています",
+          "働かない"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: 働いています. Pekerjaan atau aktivitas yang sedang dijalani memakai 働いています."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-04",
+    "questions": [
+      {
+        "id": "n5-04-q1",
+        "question": "私は 日本へ（ ）たいです。",
+        "kana": "わたしは にほんへ（ ）たいです。",
+        "options": [
+          "行く",
+          "行った",
+          "行って",
+          "行き"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: 行き. 〜たいです disambungkan dengan bentuk Masu tanpa ます (行き + たいです)."
+      },
+      {
+        "id": "n5-04-q2",
+        "question": "週末に 映画を（ ）たいです。",
+        "kana": "しゅうまつに えいがを（ ）たいです。",
+        "options": [
+          "見",
+          "見る",
+          "見た",
+          "見て"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: 見. Bentuk dasar 見る tanpa ます adalah 見, menjadi 見たいです."
+      },
+      {
+        "id": "n5-04-q3",
+        "question": "何か 冷たい ものが（ ）たいです。",
+        "kana": "なにか つめたい ものが（ ）たいです。",
+        "options": [
+          "飲む",
+          "飲み",
+          "飲んだ",
+          "飲め"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: 飲み. 飲む tanpa ます adalah 飲み, lalu ditambah たいです (ingin minum)."
+      },
+      {
+        "id": "n5-04-q4",
+        "question": "今日は 何も 食べ（ ）です。",
+        "kana": "きょうは なにも たべ（ ）です。",
+        "options": [
+          "たいない",
+          "たくない",
+          "たかった",
+          "たくないね"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: たくない. Bentuk negatif dari 〜たいです adalah 〜たくないです (tidak ingin)."
+      },
+      {
+        "id": "n5-04-q5",
+        "question": "子どもの とき 宇宙飛行士に なり（ ）。",
+        "kana": "こどもの とき うちゅうひこうしに なり（ ）。",
+        "options": [
+          "たくない",
+          "たいです",
+          "たかった",
+          "たかったです"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: たかった. Keinginan di masa lampau pada anak kalimat memakai bentuk lampau たかった."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-05",
+    "questions": [
+      {
+        "id": "n5-05-q1",
+        "question": "ここで 写真を 撮ら（ ）ください。",
+        "kana": "ここで しゃしんを とら（ ）ください。",
+        "options": [
+          "なくて",
+          "ないで",
+          "ないでと",
+          "なくては"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ないで. Meminta agar tidak melakukan sesuatu menggunakan [Bentuk Nai tanpa い] + でください."
+      },
+      {
+        "id": "n5-05-q2",
+        "question": "教室で 騒が（ ）ください。",
+        "kana": "きょうしつで さわが（ ）ください。",
+        "options": [
+          "なくて",
+          "ない",
+          "なく",
+          "ないで"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: ないで. 騒がない diubah menjadi 騒がないでください (tolong jangan ribut)."
+      },
+      {
+        "id": "n5-05-q3",
+        "question": "忘れないで（ ）ね。",
+        "kana": "わすれないで（ ）ね。",
+        "options": [
+          "ください",
+          "いけません",
+          "もいい",
+          "ましょう"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: ください. Pola permintaan sopan negatif adalah 〜ないでください."
+      },
+      {
+        "id": "n5-05-q4",
+        "question": "その 鍵に 触ら（ ）ください。",
+        "kana": "その かぎに さわら（ ）ください。",
+        "options": [
+          "なくて",
+          "ないで",
+          "ないでで",
+          "ないでを"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ないで. 触らない menjadi 触らないでください (tolong jangan sentuh)."
+      },
+      {
+        "id": "n5-05-q5",
+        "question": "心配し（ ）ください。大丈夫です。",
+        "kana": "しんぱいし（ ）ください。だいじょうぶです。",
+        "options": [
+          "なくて",
+          "なく",
+          "ないで",
+          "ない"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: ないで. 心配しない diubah menjadi 心配しないでください (jangan khawatir)."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-06",
+    "questions": [
+      {
+        "id": "n5-06-q1",
+        "question": "私は 寿司を 食べた（ ）があります。",
+        "kana": "わたしは すしを たべた（ ）があります。",
+        "options": [
+          "もの",
+          "こと",
+          "とき",
+          "ところ"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: こと. Pengalaman masa lalu dinyatakan dengan [Bentuk Ta] + ことがあります."
+      },
+      {
+        "id": "n5-06-q2",
+        "question": "富士山に（ ）ことがありますか。",
+        "kana": "ふじさんに（ ）ことがありますか。",
+        "options": [
+          "登る",
+          "登って",
+          "登った",
+          "登らない"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: 登った. Sebelum ことがあります harus memakai kata kerja bentuk Ta (登った)."
+      },
+      {
+        "id": "n5-06-q3",
+        "question": "京都へ 行った ことが（ ）。",
+        "kana": "きょうとへ いった ことが（ ）。",
+        "options": [
+          "いません",
+          "じゃありません",
+          "ないです",
+          "ありません"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: ありません. Bentuk negatif sopan dari あります untuk menyatakan belum pernah adalah ありません."
+      },
+      {
+        "id": "n5-06-q4",
+        "question": "着物を（ ）ことがあります。",
+        "kana": "きものを（ ）ことがあります。",
+        "options": [
+          "着た",
+          "着る",
+          "着て",
+          "着ない"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: 着た. 着る dalam bentuk Ta adalah 着た, sehingga menjadi 着たことがあります."
+      },
+      {
+        "id": "n5-06-q5",
+        "question": "北海道に 行った（ ）はありません。",
+        "kana": "ほっかいどうに いった（ ）はありません。",
+        "options": [
+          "ひと",
+          "こと",
+          "ほう",
+          "ため"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: こと. Struktur lengkapnya adalah [Bentuk Ta] + ことはありません (tidak pernah)."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-07",
+    "questions": [
+      {
+        "id": "n5-07-q1",
+        "question": "日曜日は 音楽を 聞いたり、本を（ ）します。",
+        "kana": "にちようびは おんがくを きいたり、ほんを（ ）します。",
+        "options": [
+          "読む",
+          "読んで",
+          "読んだり",
+          "読んだ"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: 読んだり. Contoh kegiatan berpasangan memakai pola 〜たり〜たりします (読んだり)."
+      },
+      {
+        "id": "n5-07-q2",
+        "question": "休みの 日は 掃除を したり、洗濯を（ ）。",
+        "kana": "やすみの ひは そうじを したり、せんたくを（ ）。",
+        "options": [
+          "します",
+          "しました",
+          "しています",
+          "したりします"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: したりします. Bentuk 〜たり mengikuti bentuk Ta (したり + します)."
+      },
+      {
+        "id": "n5-07-q3",
+        "question": "きのうは 買い物に（ ）、映画を 見たり しました。",
+        "kana": "きのうは かいものに（ ）、えいがを みたり しました。",
+        "options": [
+          "行ったり",
+          "行く",
+          "行って",
+          "行った"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: 行ったり. 行く diubah ke bentuk Ta menjadi 行った, lalu ditambah り menjadi 行ったり."
+      },
+      {
+        "id": "n5-07-q4",
+        "question": "文の 時制は 最後の 動詞で（ ）。",
+        "kana": "ぶんの じせいは さいごの どうしで（ ）。",
+        "options": [
+          "したり",
+          "します",
+          "ある",
+          "いる"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: します. Bentuk waktu lampau atau kini mengikuti kata kerja terakhir (します / しました)."
+      },
+      {
+        "id": "n5-07-q5",
+        "question": "友だちと 話したり、お茶を（ ）しました。",
+        "kana": "ともだちと はなしたり、おちゃを（ ）しました。",
+        "options": [
+          "飲む",
+          "飲んで",
+          "飲んだり",
+          "飲んだ"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: 飲んだり. 飲む → 飲んだ → 飲んだり untuk menyebutkan kegiatan sampingan lainnya."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-08",
+    "questions": [
+      {
+        "id": "n5-08-q1",
+        "question": "明日は 雨が 降る（ ）。",
+        "kana": "あしたは あめが ふる（ ）。",
+        "options": [
+          "でした",
+          "かもしれません",
+          "ています",
+          "てもいいです"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: かもしれません. Kemungkinan yang belum pasti (mungkin hujan) memakai かもしれません."
+      },
+      {
+        "id": "n5-08-q2",
+        "question": "この 料理は おいしい（ ）。",
+        "kana": "この りょうりは おいしい（ ）。",
+        "options": [
+          "でした",
+          "だ",
+          "ではない",
+          "でしょう"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: でしょう. 〜でしょう dipakai untuk menyatakan dugaan atau perkiraan yang cukup yakin."
+      },
+      {
+        "id": "n5-08-q3",
+        "question": "佐藤さんは 今日 休む（ ）。",
+        "kana": "さとうさんは きょう やすむ（ ）。",
+        "options": [
+          "ください",
+          "かもしれません",
+          "てはいけません",
+          "たいです"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: かもしれません. Kata kerja bentuk kamus 休む langsung diikuti かもしれません."
+      },
+      {
+        "id": "n5-08-q4",
+        "question": "電車は もう 着いた（ ）。",
+        "kana": "でんしゃは もう ついた（ ）。",
+        "options": [
+          "でしょう",
+          "でした",
+          "ではない",
+          "て"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: でしょう. 着いたでしょう menyatakan perkiraan bahwa kereta mungkin sudah tiba."
+      },
+      {
+        "id": "n5-08-q5",
+        "question": "試験は 難しい（ ）。",
+        "kana": "しけんは むずかしい（ ）。",
+        "options": [
+          "だかもしれません",
+          "かもしれません",
+          "でしたかもしれません",
+          "てかもしれません"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: かもしれません. Kata sifat-i (難しい) langsung dihubungkan dengan かもしれません tanpa だ."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-09",
+    "questions": [
+      {
+        "id": "n5-09-q1",
+        "question": "寝る（ ）、歯を 磨きます。",
+        "kana": "ねる（ ）、はを みがきます。",
+        "options": [
+          "てから",
+          "前に",
+          "ながら",
+          "ように"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: 前に. Menggosok gigi dilakukan sebelum tidur, sehingga memakai [Bentuk Kamus] + 前に."
+      },
+      {
+        "id": "n5-09-q2",
+        "question": "手を（ ）から、ご飯を 食べます。",
+        "kana": "てを（ ）から、ごはんを たべます。",
+        "options": [
+          "洗う",
+          "洗った",
+          "洗って",
+          "洗わない"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: 洗って. Urutan kejadian [A lalu B] menggunakan [Bentuk Te] + から (洗ってから)."
+      },
+      {
+        "id": "n5-09-q3",
+        "question": "日本へ 行く（ ）、ひらがなを 覚えました。",
+        "kana": "にほんへ いく（ ）、ひらがなを おぼえました。",
+        "options": [
+          "てから",
+          "までに",
+          "と",
+          "前に"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: 前に. Menghafal hiragana dilakukan sebelum pergi ke Jepang (行く前に)."
+      },
+      {
+        "id": "n5-09-q4",
+        "question": "宿題を（ ）から、テレビを 見ます。",
+        "kana": "しゅくだいを（ ）から、テレビを みます。",
+        "options": [
+          "して",
+          "する",
+          "した",
+          "しない"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: して. Bentuk Te dari する adalah して, sehingga menjadi してから."
+      },
+      {
+        "id": "n5-09-q5",
+        "question": "食事の（ ）に、手を 洗います。",
+        "kana": "しょくじの（ ）に、てを あらいます。",
+        "options": [
+          "あと",
+          "前",
+          "なか",
+          "うえ"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: 前. Jika memakai kata benda (食事), pola yang digunakan adalah [Kata Benda] + の前に."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-10",
+    "questions": [
+      {
+        "id": "n5-10-q1",
+        "question": "山田さんは 料理を 作る（ ）上手です。",
+        "kana": "やまださんは りょうりを つくる（ ）じょうずです。",
+        "options": [
+          "のは",
+          "のを",
+          "のが",
+          "のに"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: のが. Mengubah kalimat atau kata kerja menjadi nomina di depan 上手です menggunakan のが."
+      },
+      {
+        "id": "n5-10-q2",
+        "question": "私は 写真を撮る（ ）好きです。",
+        "kana": "わたしは しゃしんをとる（ ）すきです。",
+        "options": [
+          "のは",
+          "のを",
+          "のへ",
+          "のが"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: のが. Pola menyatakan menyukai aktivitas tertentu memakai [Bentuk Kamus] + のが好きです."
+      },
+      {
+        "id": "n5-10-q3",
+        "question": "歌を（ ）のが とても 上手ですね。",
+        "kana": "うたを（ ）のが とても じょうずですね。",
+        "options": [
+          "歌う",
+          "歌って",
+          "歌った",
+          "歌わない"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: 歌う. Di depan のが上手です digunakan kata kerja bentuk kamus (歌う)."
+      },
+      {
+        "id": "n5-10-q4",
+        "question": "絵を かく（ ）好きじゃありません。",
+        "kana": "えを かく（ ）すきじゃありません。",
+        "options": [
+          "のが",
+          "のは",
+          "のを",
+          "のに"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: のは. Dalam kalimat penyangkalan atau kontras pada 好きじゃありません, partikel のが sering berganti menjadi のは."
+      },
+      {
+        "id": "n5-10-q5",
+        "question": "走る（ ）速い 人は だれですか。",
+        "kana": "はしる（ ）はやい ひとは だれですか。",
+        "options": [
+          "のを",
+          "のが",
+          "のに",
+          "のと"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: のが. Menjadikan aktivitas berlari sebagai subjek kata sifat 速い menggunakan のが."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-11",
+    "questions": [
+      {
+        "id": "n5-11-q1",
+        "question": "音楽を 聞き（ ）、宿題を します。",
+        "kana": "おんがくを きき（ ）、しゅくだいを します。",
+        "options": [
+          "前に",
+          "ながら",
+          "てから",
+          "ても"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ながら. Melakukan dua aksi bersamaan memakai [Bentuk Masu tanpa ます] + ながら (聞きながら)."
+      },
+      {
+        "id": "n5-11-q2",
+        "question": "テレビを（ ）ながら、朝ご飯を 食べます。",
+        "kana": "テレビを（ ）ながら、あさごはんを たべます。",
+        "options": [
+          "見る",
+          "見て",
+          "見",
+          "見た"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: 見. Bentuk Masu dari 見る adalah 見ます; tanpa ます menjadi 見 + ながら."
+      },
+      {
+        "id": "n5-11-q3",
+        "question": "いつも コーヒーを（ ）ながら、新聞を 読みます。",
+        "kana": "いつも コーヒーを（ ）ながら、しんぶんを よみます。",
+        "options": [
+          "飲む",
+          "飲んで",
+          "飲んだ",
+          "飲み"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: 飲み. 飲みます tanpa ます adalah 飲み, lalu diikuti ながら (sambil minum kopi)."
+      },
+      {
+        "id": "n5-11-q4",
+        "question": "アルバイトを し（ ）、大学で 勉強しています。",
+        "kana": "アルバイトを し（ ）、だいがくで べんきょうしています。",
+        "options": [
+          "ながら",
+          "までに",
+          "から",
+          "より"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: ながら. します tanpa ます adalah し, menjadi しながら (sambil bekerja paruh waktu)."
+      },
+      {
+        "id": "n5-11-q5",
+        "question": "歌を 歌い（ ）、掃除を しました。",
+        "kana": "うたを うたい（ ）、そうじを しました。",
+        "options": [
+          "ので",
+          "ながら",
+          "けど",
+          "たり"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ながら. 歌います tanpa ます adalah 歌い, menjadi 歌いながら (sambil bernyanyi)."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-12",
+    "questions": [
+      {
+        "id": "n5-12-q1",
+        "question": "頭が 痛いですから、早く（ ）ほうがいいです。",
+        "kana": "あたまが いたいですから、はやく（ ）ほうがいいです。",
+        "options": [
+          "寝て",
+          "寝ない",
+          "寝た",
+          "寝る"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: 寝た. Saran positif memakai [Bentuk Ta] + ほうがいいです (寝たほうがいいです)."
+      },
+      {
+        "id": "n5-12-q2",
+        "question": "明日は テストですから、あまり 夜更かし（ ）ほうがいいです。",
+        "kana": "あしたは テストですから、あまり よふかし（ ）ほうがいいです。",
+        "options": [
+          "する",
+          "して",
+          "した",
+          "しない"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: しない. Saran agar tidak melakukan sesuatu memakai [Bentuk Nai] + ほうがいいです (しないほうがいいです)."
+      },
+      {
+        "id": "n5-12-q3",
+        "question": "この 薬を 飲んだ（ ）ですよ。",
+        "kana": "この くすりを のんだ（ ）ですよ。",
+        "options": [
+          "ほうがいい",
+          "てもいい",
+          "てはいけない",
+          "ことがある"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: ほうがいい. 飲んだほうがいいですよ berarti sebaiknya minum obat ini."
+      },
+      {
+        "id": "n5-12-q4",
+        "question": "外は 寒いですから、コートを（ ）ほうがいいですよ。",
+        "kana": "そとは さむいですから、コートを（ ）ほうがいいですよ。",
+        "options": [
+          "着て",
+          "着た",
+          "着ない",
+          "着"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: 着た. Bentuk Ta dari 着る adalah 着た, menjadi 着たほうがいいですよ."
+      },
+      {
+        "id": "n5-12-q5",
+        "question": "体に 悪いですから、タバコは 吸わ（ ）ほうがいいです。",
+        "kana": "からだに わるいですから、タバコは すわ（ ）ほうがいいです。",
+        "options": [
+          "なくて",
+          "なく",
+          "ない",
+          "ないで"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: ない. Bentuk Nai dari 吸う adalah 吸わない, menjadi 吸わないほうがいいです."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-13",
+    "questions": [
+      {
+        "id": "n5-13-q1",
+        "question": "明日 早いから、今日 早く 寝（ ）。",
+        "kana": "あした はやいから、きょう はやく ね（ ）。",
+        "options": [
+          "てもいいです",
+          "ないでください",
+          "たいです",
+          "なければなりません"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: なければなりません. Keharusan memakai [Bentuk Nai tanpa い] + なければなりません."
+      },
+      {
+        "id": "n5-13-q2",
+        "question": "外国へ 行く ときは、パスポートを（ ）なければなりません。",
+        "kana": "がいこくへ いく ときは、パスポートを（ ）なければなりません。",
+        "options": [
+          "持た",
+          "持つ",
+          "持って",
+          "持った"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: 持た. 持たない tanpa い adalah 持た, diikuti なければなりません (harus membawa)."
+      },
+      {
+        "id": "n5-13-q3",
+        "question": "金曜日までに レポートを 出さ（ ）なりません。",
+        "kana": "きんようびまでに レポートを ださ（ ）なりません。",
+        "options": [
+          "ても",
+          "なければ",
+          "ないで",
+          "ながら"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: なければ. 出さない tanpa い menjadi 出さなければなりません (harus mengumpulkan)."
+      },
+      {
+        "id": "n5-13-q4",
+        "question": "毎日 薬を 飲ま（ ）。",
+        "kana": "まいにち くすりを のま（ ）。",
+        "options": [
+          "てもいいです",
+          "ないでください",
+          "なければなりません",
+          "たことがあります"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: なければなりません. 飲まない tanpa い menjadi 飲まなければなりません."
+      },
+      {
+        "id": "n5-13-q5",
+        "question": "もう 9時ですから、そろそろ（ ）なければなりません。",
+        "kana": "もう くじですから、そろそろ（ ）なければなりません。",
+        "options": [
+          "帰る",
+          "帰って",
+          "帰った",
+          "帰ら"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: 帰ら. 帰らない tanpa い adalah 帰ら, menjadi 帰らなければなりません."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-14",
+    "questions": [
+      {
+        "id": "n5-14-q1",
+        "question": "来月 京都へ（ ）つもりです。",
+        "kana": "らいげつ きょうとへ（ ）つもりです。",
+        "options": [
+          "行く",
+          "行って",
+          "行った",
+          "行き"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: 行く. Rencana atau niat masa depan memakai [Bentuk Kamus] + つもりです (行くつもりです)."
+      },
+      {
+        "id": "n5-14-q2",
+        "question": "今年は お酒を 飲ま（ ）つもりです。",
+        "kana": "ことしは おさけを のま（ ）つもりです。",
+        "options": [
+          "なく",
+          "ない",
+          "なくて",
+          "ないで"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ない. Niat untuk tidak melakukan sesuatu memakai [Bentuk Nai] + つもりです (飲まないつもりです)."
+      },
+      {
+        "id": "n5-14-q3",
+        "question": "夏休みに アルバイトを する（ ）。",
+        "kana": "なつやすみに アルバイトを する（ ）。",
+        "options": [
+          "ことがあります",
+          "ほうがいいです",
+          "つもりです",
+          "てはいけません"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: つもりです. するつもりです berarti berencana kerja paruh waktu."
+      },
+      {
+        "id": "n5-14-q4",
+        "question": "大学を 卒業したら、国へ（ ）つもりです。",
+        "kana": "だいがくを そつぎょうしたら、くにへ（ ）つもりです。",
+        "options": [
+          "帰って",
+          "帰った",
+          "帰り",
+          "帰る"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: 帰る. Bentuk kamus 帰る digunakan langsung sebelum つもりです."
+      },
+      {
+        "id": "n5-14-q5",
+        "question": "明日は どこへも 行か（ ）つもりです。",
+        "kana": "あしたは どこへも いか（ ）つもりです。",
+        "options": [
+          "ない",
+          "なく",
+          "なくて",
+          "ないで"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: ない. 行かないつもりです berarti berencana tidak pergi ke mana-mana besok."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-15",
+    "questions": [
+      {
+        "id": "n5-15-q1",
+        "question": "私は 友だちに 荷物を 持って（ ）。",
+        "kana": "わたしは ともだちに にもつを もって（ ）。",
+        "options": [
+          "あげました",
+          "もらいました",
+          "くれました",
+          "ください"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: もらいました. Subjek 私は menerima bantuan dari 友だちに, sehingga memakai てもらいました."
+      },
+      {
+        "id": "n5-15-q2",
+        "question": "田中さんは 私に 日本語を 教えて（ ）。",
+        "kana": "たなかさんは わたしに にほんごを おしえて（ ）。",
+        "options": [
+          "あげました",
+          "もらいました",
+          "くれました",
+          "ください"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: くれました. Orang lain (田中さん) melakukan kebaikan untuk pembicara (私に), memakai てくれました."
+      },
+      {
+        "id": "n5-15-q3",
+        "question": "私は 妹に 英語を 教えて（ ）。",
+        "kana": "わたしは いもうとに えいごを おしえて（ ）。",
+        "options": [
+          "もらいました",
+          "くれました",
+          "ください",
+          "あげました"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: あげました. Pembicara (私) memberikan bantuan kepada orang lain (妹に), memakai てあげました."
+      },
+      {
+        "id": "n5-15-q4",
+        "question": "先生に 漢字の 読み方を 聞いて（ ）。",
+        "kana": "せんせいに かんじの よみかたを きいて（ ）。",
+        "options": [
+          "もらいました",
+          "あげました",
+          "くれました",
+          "いけません"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: もらいました. 先生に 〜てもらいました berarti meminta atau menerima penjelasan dari guru."
+      },
+      {
+        "id": "n5-15-q5",
+        "question": "母が お弁当を 作って（ ）。",
+        "kana": "ははが おべんとうを つくって（ ）。",
+        "options": [
+          "あげました",
+          "くれました",
+          "もらいました",
+          "ながら"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: くれました. Ibu membuatkan bekal untuk pembicara, sehingga memakai 作ってくれました."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-16",
+    "questions": [
+      {
+        "id": "n5-16-q1",
+        "question": "雨が 降っている（ ）、出かけません。",
+        "kana": "あめが ふっている（ ）、でかけません。",
+        "options": [
+          "前に",
+          "ながら",
+          "ので",
+          "ても"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: ので. Menyatakan alasan atau sebab secara objektif memakai ので."
+      },
+      {
+        "id": "n5-16-q2",
+        "question": "今日は 暇な（ ）、映画を 見に 行きましょう。",
+        "kana": "きょうは ひまな（ ）、えいがを みに いきましょう。",
+        "options": [
+          "が",
+          "に",
+          "も",
+          "ので"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: ので. Kata sifat-na (暇) dihubungkan dengan な + ので (暇なので)."
+      },
+      {
+        "id": "n5-16-q3",
+        "question": "明日 休み（ ）、ゆっくり 寝ます。",
+        "kana": "あした やすみ（ ）、ゆっくり ねます。",
+        "options": [
+          "なので",
+          "ので",
+          "けど",
+          "から"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: なので. Kata benda (休み) diikuti なので (休みなので)."
+      },
+      {
+        "id": "n5-16-q4",
+        "question": "この 問題は 難しい（ ）、わかりません。",
+        "kana": "この もんだいは むずかしい（ ）、わかりません。",
+        "options": [
+          "ながら",
+          "ので",
+          "たり",
+          "ように"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ので. Kata sifat-i (難しい) langsung diikuti ので tanpa だ (難しいので)."
+      },
+      {
+        "id": "n5-16-q5",
+        "question": "電車が 遅れた（ ）、会社に 遅刻しました。",
+        "kana": "でんしゃが おくれた（ ）、かいしゃに ちこくしました。",
+        "options": [
+          "前に",
+          "ながら",
+          "ので",
+          "ても"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: ので. 遅れたので menunjukkan sebab keterlambatan kereta."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-17",
+    "questions": [
+      {
+        "id": "n5-17-q1",
+        "question": "雨が（ ）、私は 散歩に 行きます。",
+        "kana": "あめが（ ）、わたしは さんぽに いきます。",
+        "options": [
+          "降るも",
+          "降らないも",
+          "降るて",
+          "降っても"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: 降っても. Pengandaian bertentangan ('meskipun hujan') memakai [Bentuk Te] + も (降っても)."
+      },
+      {
+        "id": "n5-17-q2",
+        "question": "薬を 飲んで（ ）、まだ 熱が 下がりません。",
+        "kana": "くすりを のんで（ ）、まだ ねつが さがりません。",
+        "options": [
+          "も",
+          "に",
+          "で",
+          "を"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: も. 飲んでも berarti meskipun sudah minum obat."
+      },
+      {
+        "id": "n5-17-q3",
+        "question": "高く（ ）、この カメラを 買います。",
+        "kana": "たかく（ ）、この カメラを かいます。",
+        "options": [
+          "でも",
+          "ても",
+          "くて",
+          "なく"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ても. Kata sifat-i 高い diubah menjadi 高くても (meskipun mahal)."
+      },
+      {
+        "id": "n5-17-q4",
+        "question": "便利（ ）、家賃が 高ければ 住みません。",
+        "kana": "べんり（ ）、やちんが たかければ すみません。",
+        "options": [
+          "ても",
+          "ので",
+          "でも",
+          "ながら"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: でも. Kata sifat-na 便利 memakai でも menjadi 便利でも (meskipun praktis)."
+      },
+      {
+        "id": "n5-17-q5",
+        "question": "日曜日（ ）、仕事が あります。",
+        "kana": "にちようび（ ）、しごとが あります。",
+        "options": [
+          "ても",
+          "ので",
+          "ながら",
+          "でも"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: でも. Kata benda 日曜日 memakai でも menjadi 日曜日でも (meskipun hari Minggu)."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-18",
+    "questions": [
+      {
+        "id": "n5-18-q1",
+        "question": "私は 漢字を（ ）ことが できます。",
+        "kana": "わたしは かんじを（ ）ことが できます。",
+        "options": [
+          "読む",
+          "読んで",
+          "読んだ",
+          "読まない"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: 読む. Kemampuan memakai [Bentuk Kamus] + ことができます (読むことができます)."
+      },
+      {
+        "id": "n5-18-q2",
+        "question": "ミラーさんは ピアノを 弾く（ ）できます。",
+        "kana": "ミラーさんは ピアノを ひく（ ）できます。",
+        "options": [
+          "ものを",
+          "ことが",
+          "ときが",
+          "ところが"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ことが. Pola bakunya adalah [Bentuk Kamus] + ことができます."
+      },
+      {
+        "id": "n5-18-q3",
+        "question": "ここで 車を 止める ことが（ ）。",
+        "kana": "ここで くるまを とめる ことが（ ）。",
+        "options": [
+          "します",
+          "あります",
+          "できます",
+          "います"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: できます. 止めることができます berarti bisa memarkir mobil di sini."
+      },
+      {
+        "id": "n5-18-q4",
+        "question": "私は まだ 日本語で 新聞を 読む ことが（ ）。",
+        "kana": "わたしは まだ にほんごで しんぶんを よむ ことが（ ）。",
+        "options": [
+          "いきません",
+          "なりません",
+          "ありません",
+          "できません"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: できません. Bentuk negatif dari できます adalah できません (belum bisa)."
+      },
+      {
+        "id": "n5-18-q5",
+        "question": "日本の 料理を（ ）ことが できますか。",
+        "kana": "にほんの りょうりを（ ）ことが できますか。",
+        "options": [
+          "作る",
+          "作って",
+          "作った",
+          "作らない"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: 作る. Sebelum ことができます digunakan kata kerja bentuk kamus 作る."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-19",
+    "questions": [
+      {
+        "id": "n5-19-q1",
+        "question": "最近、漢字が 読める（ ）なりました。",
+        "kana": "さいきん、かんじが よめる（ ）なりました。",
+        "options": [
+          "そうに",
+          "ように",
+          "みたいに",
+          "ようにと"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ように. Perubahan kemampuan atau kebiasaan memakai 〜ようになる / 〜ようになりました."
+      },
+      {
+        "id": "n5-19-q2",
+        "question": "毎日 練習して、泳げる（ ）なった。",
+        "kana": "まいにち れんしゅうして、およげる（ ）なった。",
+        "options": [
+          "そうに",
+          "ために",
+          "ように",
+          "ので"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: ように. 泳げるようになった berarti akhirnya menjadi bisa berenang."
+      },
+      {
+        "id": "n5-19-q3",
+        "question": "子どもが 野菜を 食べる（ ）なりました。",
+        "kana": "こどもが やさいを たべる（ ）なりました。",
+        "options": [
+          "そうに",
+          "前に",
+          "ながら",
+          "ように"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: ように. 食べるようになりました menunjukkan perubahan kebiasaan menjadi mau makan sayur."
+      },
+      {
+        "id": "n5-19-q4",
+        "question": "前は 早く 起きられなかったが、今は 起きられる（ ）なった。",
+        "kana": "まえは はやく おきられなかったが、いまは おきられる（ ）なった。",
+        "options": [
+          "ように",
+          "そうに",
+          "ようにと",
+          "ほどに"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: ように. 起きられるようになった berarti sekarang menjadi bisa bangun pagi."
+      },
+      {
+        "id": "n5-19-q5",
+        "question": "日本語の ニュースが わかる（ ）なりましたか。",
+        "kana": "にほんごの ニュースが わかる（ ）なりましたか。",
+        "options": [
+          "そうに",
+          "ように",
+          "ために",
+          "ので"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ように. わかるようになりましたか menanyakan apakah sudah menjadi paham berita berbahasa Jepang."
+      }
+    ]
+  },
+  {
+    "bunpouId": "n5-20",
+    "questions": [
+      {
+        "id": "n5-20-q1",
+        "question": "電車（ ）新幹線の ほうが 速いです。",
+        "kana": "でんしゃ（ ）しんかんせんの ほうが はやいです。",
+        "options": [
+          "も",
+          "に",
+          "より",
+          "で"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: より. Perbandingan 'lebih ... daripada A' menggunakan Aより Bのほうが."
+      },
+      {
+        "id": "n5-20-q2",
+        "question": "夏と 冬と、どちら（ ）好きですか。",
+        "kana": "なつと ふゆと、どちら（ ）すきですか。",
+        "options": [
+          "を",
+          "に",
+          "で",
+          "が"
+        ],
+        "answer": 3,
+        "explanation": "Jawaban benar: が. Kalimat tanya pilihan dua hal memakai どちらが好きですか."
+      },
+      {
+        "id": "n5-20-q3",
+        "question": "りんごより みかんの ほうが（ ）です。",
+        "kana": "りんごより みかんの ほうが（ ）です。",
+        "options": [
+          "安い",
+          "安く",
+          "安くて",
+          "安かった"
+        ],
+        "answer": 0,
+        "explanation": "Jawaban benar: 安い. Kata sifat-i 安い langsung di depan です pada kalimat perbandingan."
+      },
+      {
+        "id": "n5-20-q4",
+        "question": "コーヒーより お茶の（ ）好きです。",
+        "kana": "コーヒーより おちゃの（ ）すきです。",
+        "options": [
+          "よりも",
+          "ほうが",
+          "までに",
+          "ばかり"
+        ],
+        "answer": 1,
+        "explanation": "Jawaban benar: ほうが. お茶のほうが好きです berarti lebih menyukai teh daripada kopi."
+      },
+      {
+        "id": "n5-20-q5",
+        "question": "バスより 地下鉄の ほうが 便利（ ）。",
+        "kana": "バスより ちかてつの ほうが べんり（ ）。",
+        "options": [
+          "な",
+          "に",
+          "です",
+          "で"
+        ],
+        "answer": 2,
+        "explanation": "Jawaban benar: です. Kata sifat-na 便利 diikuti です di akhir kalimat."
+      }
+    ]
+  }
+]
